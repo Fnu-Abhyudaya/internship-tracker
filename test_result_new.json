@@ -1,0 +1,357 @@
+{
+ "variant": "new",
+ "search_keywords": [
+  "intern",
+  "mechanical",
+  "engineer",
+  "design",
+  "hardware",
+  "manufacturing",
+  "equipment",
+  "cell",
+  "quality",
+  "grad",
+  "2027",
+  "career",
+  "early"
+ ],
+ "minutes": 7.6,
+ "raw": 502,
+ "final_rows": 502,
+ "timeouts": [
+  "Eaton"
+ ],
+ "issues": [
+  "AECOM: Failed",
+  "Altec: Failed",
+  "Audubon: Failed",
+  "CIRTEC Medical: Failed",
+  "Dyno Nobel: Partial",
+  "EMCOR Group: Failed",
+  "Eaton: Timed out",
+  "Fellow Products: Failed",
+  "Fresenius Medical Care: Failed",
+  "Hendrickson: Failed",
+  "Marvin: Failed",
+  "Modine: Failed",
+  "Nokia: Failed",
+  "SSOE Group: Failed",
+  "Tesla: Failed",
+  "WSP: Failed"
+ ],
+ "company_order_is_alphabetical": true,
+ "sample_rows": [
+  [
+   "1",
+   "Manufacturing Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Wilmington-Manufacturing-Engineer-MA-01887/1456504700/",
+   "Dec 7, 2026",
+   "Wilmington, MA, US, 01887"
+  ],
+  [
+   "2",
+   "Project Engineer II",
+   "AMETEK",
+   "https://jobs.ametek.com/job/El-Cajon-Project-Engineer-II-CA-92020/1409095100/",
+   "Dec 7, 2026",
+   "El Cajon, CA, US, 92020"
+  ],
+  [
+   "3",
+   "PCB Design Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Huntsville-PCB-Design-Engineer-AL-35808/1375376600/",
+   "Dec 6, 2026",
+   "Huntsville, AL, US, 35808"
+  ],
+  [
+   "4",
+   "Staff/Principal Digital Design Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Bangalore-StaffPrincipal-Digital-Design-Engineer-KA-560048/1428360000/",
+   "Dec 6, 2026",
+   "Bangalore, KA, IN, 560048"
+  ],
+  [
+   "5",
+   "Design Engineer, DC Motor Products",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Kent-Design-Engineer%2C-DC-Motor-Products-OH-44240/1438487200/",
+   "Dec 5, 2026",
+   "Kent, OH, US, 44240"
+  ],
+  [
+   "6",
+   "Electro-Mechanical Assembler",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Chandler-Electro-Mechanical-Assembler-AZ-85225/1448554600/",
+   "Dec 5, 2026",
+   "Chandler, AZ, US, 85225"
+  ],
+  [
+   "7",
+   "Mechanical Design Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Middleborough-Mechanical-Design-Engineer-MA-02346/1448642500/",
+   "Dec 5, 2026",
+   "Middleborough, MA, US, 02346"
+  ],
+  [
+   "8",
+   "Product Manager - Strategic Market Segment Leader",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Waterbury-Product-Manager-Strategic-Market-Segment-Leader-CT-06705/1428325200/",
+   "Dec 5, 2026",
+   "Waterbury, CT, US, 06705"
+  ],
+  [
+   "9",
+   "Product Manager",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Columbus-Product-Manager-OH-43085/1437810800/",
+   "Dec 4, 2026",
+   "Columbus, OH, US, 43085"
+  ],
+  [
+   "10",
+   "Project Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Milford-Project-Engineer-NH-03055/1427435000/",
+   "Dec 4, 2026",
+   "Milford, NH, US, 03055"
+  ],
+  [
+   "11",
+   "Senior Motor Design Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Woodstock-Senior-Motor-Design-Engineer-NY-12498/1383047800/",
+   "Dec 4, 2026",
+   "Woodstock, NY, US, 12498"
+  ],
+  [
+   "12",
+   "Production Technician",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Houston-Production-Technician-TX-77064/1447736800/",
+   "Dec 3, 2026",
+   "Houston, TX, US, 77064"
+  ],
+  [
+   "13",
+   "Production Technologist",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Richmond-Production-Technologist-V7A-5H8/1447735500/",
+   "Dec 3, 2026",
+   "Richmond, CA, V7A 5H8"
+  ],
+  [
+   "14",
+   "Senior Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Broken-Arrow-Senior-Mechanical-Engineer-OK-74012/1447697600/",
+   "Dec 3, 2026",
+   "Broken Arrow, OK, US, 74012"
+  ],
+  [
+   "15",
+   "Manufacturing Engineering Manager",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Garden-City-Manufacturing-Engineering-Manager-NY-11530/1443116800/",
+   "Dec 2, 2026",
+   "Garden City, NY, US, 11530"
+  ],
+  [
+   "16",
+   "Mechanical Designer - Laval",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Laval-Mechanical-Designer-Laval-Queb-H7V-0A3/1447243800/",
+   "Dec 2, 2026",
+   "Laval, Quebec, CA, H7V 0A3"
+  ],
+  [
+   "17",
+   "Quality Engineer (Compliance)",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Westerly-Quality-Engineer-%28Compliance%29-RI-02891/1407553700/",
+   "Dec 2, 2026",
+   "Westerly, RI, US, 02891"
+  ],
+  [
+   "18",
+   "Senior Staff Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Wilmington-Senior-Staff-Mechanical-Engineer-MA-01887/1344595900/",
+   "Dec 2, 2026",
+   "Wilmington, MA, US, 01887"
+  ],
+  [
+   "19",
+   "Supplier Quality Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Binghamton-Supplier-Quality-Engineer-NY-13905/1447244300/",
+   "Dec 2, 2026",
+   "Binghamton, NY, US, 13905"
+  ],
+  [
+   "20",
+   "Senior Manager, Mechanical Engineering",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Mount-Prospect-Senior-Manager%2C-Mechanical-Engineering-IL-60056/1426572100/",
+   "Nov 29, 2026",
+   "Mount Prospect, IL, US, 60056"
+  ],
+  [
+   "21",
+   "Product Manager - High Speed Imaging Systems",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Wayne-Product-Manager-High-Speed-Imaging-Systems-NJ-07470/1415769300/",
+   "Nov 28, 2026",
+   "Wayne, NJ, US, 07470"
+  ],
+  [
+   "22",
+   "Program Manager-Standard Products & Services",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Torrance-Program-Manager-Standard-Products-&-Services-CA-90502/1415525300/",
+   "Nov 27, 2026",
+   "Torrance, CA, US, 90502"
+  ],
+  [
+   "23",
+   "Senior Manufacturing Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Garden-City-Senior-Manufacturing-Engineer-NY-11530/1393901100/",
+   "Nov 27, 2026",
+   "Garden City, NY, US, 11530"
+  ],
+  [
+   "24",
+   "Electro-Mechanical Technician",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Largo-Electro-Mechanical-Technician-FL-33773/1434752400/",
+   "Nov 26, 2026",
+   "Largo, FL, US, 33773"
+  ],
+  [
+   "25",
+   "Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Columbus-Mechanical-Engineer-OH-43085/1424866500/",
+   "Nov 26, 2026",
+   "Columbus, OH, US, 43085"
+  ],
+  [
+   "26",
+   "Project Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/St_-Louis-Project-Engineer-MO-63114/1444255400/",
+   "Nov 25, 2026",
+   "St. Louis, MO, US, 63114"
+  ],
+  [
+   "27",
+   "Senior Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Keene-Senior-Mechanical-Engineer-NH-03431/1434372400/",
+   "Nov 25, 2026",
+   "Keene, NH, US, 03431"
+  ],
+  [
+   "28",
+   "Staff Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Suwanee-Staff-Mechanical-Engineer-GA-30024/1444233600/",
+   "Nov 25, 2026",
+   "Suwanee, GA, US, 30024"
+  ],
+  [
+   "29",
+   "Electro-Mechanical Technician",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Oak-Ridge-Electro-Mechanical-Technician-TN-37831/1453380000/",
+   "Nov 24, 2026",
+   "Oak Ridge, TN, US, 37831"
+  ],
+  [
+   "30",
+   "Manufacturing Engineer, Aerospace Industry",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Garden-City-Manufacturing-Engineer%2C-Aerospace-Industry-NY-11530/1443820500/",
+   "Nov 24, 2026",
+   "Garden City, NY, US, 11530"
+  ],
+  [
+   "31",
+   "Quality Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Garden-City-Quality-Engineer-NY-11530/1443820100/",
+   "Nov 24, 2026",
+   "Garden City, NY, US, 11530"
+  ],
+  [
+   "32",
+   "Manufacturing Engineer - Optics",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Rochester-Manufacturing-Engineer-Optics-NY-14623/1414059700/",
+   "Nov 23, 2026",
+   "Rochester, NY, US, 14623"
+  ],
+  [
+   "33",
+   "Manufacturing Engineering Technician 3rd Shift",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Waukegan-Manufacturing-Engineering-Technician-3rd-Shift-IL-60087-1826/1453042900/",
+   "Nov 23, 2026",
+   "Waukegan, IL, US, 60087-1826"
+  ],
+  [
+   "34",
+   "Mechanical Technician I",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Suwanee-Mechanical-Technician-I-GA-30024/1453035100/",
+   "Nov 23, 2026",
+   "Suwanee, GA, US, 30024"
+  ],
+  [
+   "35",
+   "Mechanical Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Bangalore-Mechanical-Engineer-KA-560048/1443407000/",
+   "Nov 22, 2026",
+   "Bangalore, KA, IN, 560048"
+  ],
+  [
+   "36",
+   "Quality Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Peabody-Quality-Engineer-MA-01960/1413968600/",
+   "Nov 22, 2026",
+   "Peabody, MA, US, 01960"
+  ],
+  [
+   "37",
+   "Design Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Westerly-Design-Engineer-RI-02891/1404231900/",
+   "Nov 21, 2026",
+   "Westerly, RI, US, 02891"
+  ],
+  [
+   "38",
+   "Mechanical Staff Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Oak-Ridge-Mechanical-Staff-Engineer-TN-37831/1433333300/",
+   "Nov 21, 2026",
+   "Oak Ridge, TN, US, 37831"
+  ],
+  [
+   "39",
+   "Process Engineer",
+   "AMETEK",
+   "https://jobs.ametek.com/job/Exton-Process-Engineer-PA-19341/1433699900/",
+   "Nov 21, 2026",
+   "Exton, PA, US, 19341"
+  ]
+ ]
+}
