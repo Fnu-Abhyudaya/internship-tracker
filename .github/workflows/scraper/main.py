@@ -215,17 +215,14 @@ def log_company_stats(stats):
 
 
 def sort_newest_first(postings):
-    """Sort by date_posted DESC; undated entries go to bottom."""
-    with_date = [p for p in postings if p.date_posted]
-    without_date = [p for p in postings if not p.date_posted]
-    with_date.sort(
-        key=lambda p: p.date_posted or '',
-        reverse=True
-    )
-    without_date.sort(
-        key=lambda p: (p.company.lower(), p.title.lower())
-    )
-    return with_date + without_date
+    """Sort companies A-Z; within a company, newest first
+    (undated entries at the bottom, then by title)."""
+    def key(p):
+        date = p.date_posted or ''
+        # Invert date characters so a plain ascending sort puts newest first
+        inv = ''.join(chr(0x10FFFF - ord(c)) for c in date)
+        return (p.company.lower(), 0 if date else 1, inv, p.title.lower())
+    return sorted(postings, key=key)
 
 
 def create_excel(postings, scan_issues=None):

@@ -41,6 +41,7 @@ ROLE_KEYWORDS = [
     'product', 'development',
     'fall', 'spring', 'summer',
     '2026', '2027', 'new',
+    'grad', 'career', 'early',
 ]
 
 
@@ -80,6 +81,10 @@ SEARCH_KEYWORDS = [
     'equipment',
     'cell',
     'quality',
+    'grad',
+    '2027',
+    'career',
+    'early',
 ]
 
 
