@@ -214,18 +214,31 @@ def log_company_stats(stats):
     logger.info("=" * 60)
 
 
+def _parse_date(text):
+    """Turn the different date formats sites use into a real date."""
+    if not text:
+        return None
+    text = str(text).strip()
+    for fmt, n in (('%Y-%m-%d', 10), ('%b %d, %Y', None),
+                   ('%B %d, %Y', None), ('%m/%d/%Y', None),
+                   ('%d %b %Y', None)):
+        try:
+            return datetime.strptime(text[:n] if n else text, fmt)
+        except ValueError:
+            continue
+    return None
+
+
 def sort_newest_first(postings):
-    """Sort by date_posted DESC; undated entries go to bottom."""
-    with_date = [p for p in postings if p.date_posted]
-    without_date = [p for p in postings if not p.date_posted]
-    with_date.sort(
-        key=lambda p: p.date_posted or '',
-        reverse=True
-    )
-    without_date.sort(
-        key=lambda p: (p.company.lower(), p.title.lower())
-    )
-    return with_date + without_date
+    """Sort companies A-Z; within a company, newest first
+    (undated entries at the bottom, then by title)."""
+    def key(p):
+        d = _parse_date(p.date_posted)
+        return (p.company.lower(),
+                0 if d else 1,
+                -(d.timestamp()) if d else 0,
+                p.title.lower())
+    return sorted(postings, key=key)
 
 
 def create_excel(postings, scan_issues=None):
