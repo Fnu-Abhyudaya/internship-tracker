@@ -214,14 +214,30 @@ def log_company_stats(stats):
     logger.info("=" * 60)
 
 
+def _parse_date(text):
+    """Turn the different date formats sites use into a real date."""
+    if not text:
+        return None
+    text = str(text).strip()
+    for fmt, n in (('%Y-%m-%d', 10), ('%b %d, %Y', None),
+                   ('%B %d, %Y', None), ('%m/%d/%Y', None),
+                   ('%d %b %Y', None)):
+        try:
+            return datetime.strptime(text[:n] if n else text, fmt)
+        except ValueError:
+            continue
+    return None
+
+
 def sort_newest_first(postings):
     """Sort companies A-Z; within a company, newest first
     (undated entries at the bottom, then by title)."""
     def key(p):
-        date = p.date_posted or ''
-        # Invert date characters so a plain ascending sort puts newest first
-        inv = ''.join(chr(0x10FFFF - ord(c)) for c in date)
-        return (p.company.lower(), 0 if date else 1, inv, p.title.lower())
+        d = _parse_date(p.date_posted)
+        return (p.company.lower(),
+                0 if d else 1,
+                -(d.timestamp()) if d else 0,
+                p.title.lower())
     return sorted(postings, key=key)
 
 

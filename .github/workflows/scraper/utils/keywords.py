@@ -43,6 +43,14 @@ ROLE_KEYWORDS = [
     '2026', '2027', 'new',
 ]
 
+# Whole-word style includes, so "Careers" (a site menu link),
+# "upgrade" or "gradient" don't count as matches.
+ROLE_PATTERNS = [
+    r'\bgrad',          # grad, graduate, graduating
+    r'\bcareer\b',      # early career, career program
+    r'\bearly\b',       # early career, early talent
+]
+
 
 # ===== ROLES TO EXCLUDE =====
 # Any role title containing these will be REJECTED,
@@ -80,6 +88,10 @@ SEARCH_KEYWORDS = [
     'equipment',
     'cell',
     'quality',
+    'grad',
+    '2027',
+    'career',
+    'early',
 ]
 
 
@@ -147,6 +159,10 @@ def matches_role_keywords(title: str) -> bool:
     # Then check inclusions
     for kw in ROLE_KEYWORDS:
         if kw in lower:
+            return True
+
+    for pattern in ROLE_PATTERNS:
+        if re.search(pattern, lower):
             return True
 
     return False
