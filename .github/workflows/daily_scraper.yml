@@ -1,42 +1,15 @@
 name: Daily Internship Scraper
 
 on:
-  # Target: email lands around 10:00 AM US Eastern every day.
-  # GitHub cron is UTC-only, so both the EDT and EST slots are listed
-  # and the "gate" job below lets only the one matching today's offset run.
-  # The scan takes ~7 min, so it starts at 9:52 AM Eastern.
-  schedule:
-    - cron: '52 13 * * *'   # 9:52 AM EDT (summer)
-    - cron: '52 14 * * *'   # 9:52 AM EST (winter)
+  # Started every day at 9:52 AM Eastern by a Claude scheduled task
+  # (GitHub's own cron schedule was running hours late).
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  gate:
-    runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.check.outputs.run }}
-    steps:
-      - id: check
-        run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then
-            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
-          fi
-          offset=$(TZ=America/New_York date +%z)
-          sched="${{ github.event.schedule }}"
-          if { [ "$offset" = "-0400" ] && [ "$sched" = "52 13 * * *" ]; } || \
-             { [ "$offset" = "-0500" ] && [ "$sched" = "52 14 * * *" ]; }; then
-            echo "run=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "Not the 10 AM Eastern slot today (offset $offset, schedule $sched); skipping."
-            echo "run=false" >> "$GITHUB_OUTPUT"
-          fi
-
   scrape-and-email:
-    needs: gate
-    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 60
 
