@@ -12,7 +12,9 @@ from .playwright_scraper import PlaywrightScraper
 from .successfactors_scraper import SuccessFactorsScraper
 from .adp_scraper import ADPScraper
 from .feed_scrapers import (
-    PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper
+    PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper,
+    EightfoldScraper, DirectEmployersScraper, SuccessFactorsApiScraper,
+    KnorrBremseScraper
 )
 
 
@@ -45,6 +47,10 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://calistacorp.wd1.myworkdayjobs.com/Yulista'},
         {'company': 'Insulet',
          'url': 'https://insulet.wd5.myworkdayjobs.com/insuletcareers'},
+        {'company': 'Fresenius Medical Care',
+         'url': 'https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme'},
+        {'company': 'ProMach',
+         'url': 'https://promachbuilt.wd108.myworkdayjobs.com/promach'},
     ]
     for cfg in workday_configs:
         scrapers.append(WorkdayScraper(
@@ -59,7 +65,6 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Scout Motors', 'token': 'scoutmotors'},
         {'company': 'DLR Group', 'token': 'dlrgroup'},
         {'company': 'Rugged Robotics', 'token': 'ruggedrobotics'},
-        {'company': 'Fellow Products', 'token': 'fellowproducts'},
         {'company': 'Salient Motion', 'token': 'salientmotion'},
         {'company': 'Amperesand', 'token': 'amperesand'},
         {'company': 'Figure', 'token': 'figureai'},
@@ -82,7 +87,7 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Ford',
          'url': 'https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Nokia',
-         'url': 'https://jobs.nokia.com/en/sites/CX_1/jobs'},
+         'url': 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Centrus Energy',
          'url': 'https://eese.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CentrusEnergyCareers/jobs'},
         {'company': 'EPTA Refrigeration',
@@ -116,6 +121,7 @@ def get_all_scrapers() -> List[BaseScraper]:
     ashby_configs = [
         {'company': 'Mariana Minerals', 'slug': 'marianaminerals'},
         {'company': 'Matic Robots', 'slug': 'Maticrobots'},
+        {'company': 'Fellow Products', 'slug': 'fellowproducts'},
     ]
     for cfg in ashby_configs:
         scrapers.append(AshbyScraper(
@@ -140,24 +146,22 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://jobs.bd.com/en/search-jobs/'},
         {'company': 'Tenneco',
          'url': 'https://jobs.tenneco.com/search/'},
-        {'company': 'Danfoss',
-         'url': 'https://jobs.danfoss.com/search/'},
         {'company': 'ASSA ABLOY',
          'url': 'https://assaabloy.jobs2web.com/search/'},
         {'company': 'Schaeffler',
          'url': 'https://jobs.schaeffler.com/search/'},
         {'company': 'ATS Automation',
          'url': 'https://jobs.atsautomation.com/search/'},
-        {'company': 'Fresenius Medical Care',
-         'url': 'https://jobs.freseniusmedicalcare.com/search/'},
         {'company': 'Sloan Valve',
          'url': 'https://jobs.sloan.com/search/'},
         {'company': 'Dana Inc',
          'url': 'https://jobs.dana.com/search/'},
-        {'company': 'AECOM',
-         'url': 'https://aecom.jobs/search/'},
         {'company': 'Landis+Gyr',
-         'url': 'https://careers.landisgyr.com/search/?optionsFacetsDD_country=US&optionsFacetsDD_customfield2=Intern'},
+         'url': 'https://careers.landisgyr.com/search/?optionsFacetsDD_country=US'},
+        {'company': 'ZF Group',
+         'url': 'https://jobs.zf.com/search/?optionsFacetsDD_country=US'},
+        {'company': 'Hyundai',
+         'url': 'https://careers-americas.hyundai.com/hatci/search/'},
         {'company': 'Lincoln Electric',
          'url': 'https://jobs.lincolnelectric.com/search/'},
     ]
@@ -169,43 +173,27 @@ def get_all_scrapers() -> List[BaseScraper]:
 
     # ===== PLAYWRIGHT (for JS-rendered sites) =====
     playwright_configs = [
-        {'company': 'Bendix (Knorr-Bremse)',
-         'url': 'https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=intern',
-         'wait': '.jobTitle, .jobs-list, [class*="job"]'},
-        {'company': 'Tesla',
-         'url': 'https://www.tesla.com/careers/search/?region=5&site=US&query=intern',
-         'wait': '[class*="result"]'},
         {'company': 'Apple',
-         'url': 'https://jobs.apple.com/en-us/search?location=united-states-USA&team=internships-STDNT-INTRN',
-         'wait': 'a[href*="/details/"]'},
-        {'company': 'AMD',
-         'url': 'https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&limit=100'},
+         'url': 'https://jobs.apple.com/en-us/search?location=united-states-USA&team=mechanical-engineering-HRDWR-ME&sort=newest',
+         'wait': 'a[href*="/details/"]',
+         'pattern': r'/details/\d+', 'strict': True},
         {'company': 'ASML',
-         'url': 'https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Internship'},
-        {'company': 'Altec',
-         'url': 'https://jobs.altec.com/search/intern/jobs/within/50/miles?location_country=United+States'},
-        {'company': 'Cummins',
-         'url': 'https://cummins.jobs/jobs/?location=united+states&q=intern'},
+         'url': 'https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Fix',
+         'pattern': r'/find-your-job/[^/?]+-j\d+', 'strict': True,
+         'next': 'button[aria-label="Next page"]:not([disabled])'},
         {'company': 'Veeco',
          'url': 'https://careers.veeco.com/'},
         {'company': 'HARMAN',
-         'url': 'https://jobsearch.harman.com/en_US/careers/SearchJobs/intern?2039=%5B60006%5D&2039_format=2669'},
-        {'company': 'Hyundai',
-         'url': 'https://careers-americas.hyundai.com/hatci/search/?q=intern'},
+         'url': 'https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobSort=postedDate&jobSortDirection=DESC&jobOffset=0',
+         'pattern': r'/JobDetail/', 'strict': True},
         {'company': 'Siemens Energy',
          'url': 'https://jobs.siemens-energy.com/en_US/jobs/Jobs/'},
-        {'company': 'Atlas Copco',
-         'url': 'https://www.atlascopco.com/en-in/jobs/job-overview?country=United%20States&keyword=intern'},
-        {'company': 'Applied Materials',
-         'url': 'https://careers.appliedmaterials.com/careers?query=intern&location=United+States'},
         {'company': 'The Boring Company',
          'url': 'https://www.boringcompany.com/careers'},
         {'company': 'Volvo Group',
          'url': 'https://jobs.volvogroup.com/?locale=en-EN'},
         {'company': 'ams-OSRAM',
          'url': 'https://jobs.ams-osram.com/en?locations.country=United%20States'},
-        {'company': 'ZF Group',
-         'url': 'https://jobs.zf.com/search/?optionsFacetsDD_shifttype=Internship+%2F+Co-Op&optionsFacetsDD_country=US'},
         {'company': 'ChargePoint',
          'url': 'https://www.chargepoint.com/en-gb/about/opportunities'},
         {'company': 'Agility Robotics',
@@ -216,24 +204,14 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://www.skyryse.com/jobs'},
         {'company': 'Lunar Energy',
          'url': 'https://www.lunarenergy.com/careers'},
-        {'company': 'Fortive',
-         'url': 'https://fortive.eightfold.ai/careers?query=intern&location=United+States'},
         {'company': 'Brunswick',
          'url': 'https://www.brunswick.com/careers/search-jobs'},
-        {'company': 'ITW',
-         'url': 'https://careers.itw.com/us/en/search-results?category=Internships'},
-        {'company': 'WSP',
-         'url': 'https://www.wsp.com/en-us/careers/job-opportunities?country=US'},
         {'company': 'Addium',
          'url': 'https://addium.bamboohr.com/careers'},
         {'company': 'Vantedge Medical',
          'url': 'https://recruiting.paylocity.com/recruiting/jobs/All/73eb21ac-b2c3-4172-930c-67b6252d5b8b/Vantedge-Medical-Group'},
         {'company': 'Halo Industries',
          'url': 'https://apply.workable.com/halo-industries/'},
-        {'company': 'ProMach',
-         'url': 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=intern'},
-        {'company': 'CIRTEC Medical',
-         'url': 'https://cirteccareers.ttcportals.com/search/jobs?q=intern'},
         {'company': 'Amperesand.io',
          'url': 'https://amperesand.io/careers'},
         {'company': 'Legence',
@@ -254,14 +232,10 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Shinkei',
          'url': 'https://careers.kula.ai/shinkei',
          'pattern': r'/shinkei/\d+-'},
-        {'company': 'Modine',
-         'url': 'https://careers.modine.com/go/InternCo-op/9564400/'},
         {'company': 'Jordan & Skala Engineers',
          'url': 'https://www.jordanskala.com/careers/current-openings/'},
         {'company': 'JTEKT North America',
          'url': 'https://jobs.dayforcehcm.com/JTEKT/CANDIDATEPORTAL'},
-        {'company': 'AprilAire',
-         'url': 'https://careers.aprilaire.com/jobs?page=1&sortBy=posted_date&descending=true'},
         {'company': 'EwingCole',
          'url': 'https://recruiting.paylocity.com/recruiting/jobs/All/51ea68bb-1bab-467d-89a7-f55fce6e8647/EwingCole-Inc'},
         {'company': 'Linewise',
@@ -290,6 +264,7 @@ def get_all_scrapers() -> List[BaseScraper]:
             wait_selector=cfg.get('wait'),
             job_link_pattern=cfg.get('pattern'),
             pattern_only=cfg.get('strict', False),
+            next_button=cfg.get('next'),
         ))
 
     # ===== ADP (myjobs sites and Workforce Now widgets) =====
@@ -315,6 +290,29 @@ def get_all_scrapers() -> List[BaseScraper]:
     # ===== OTHER PLATFORMS (see feed_scrapers.py) =====
     scrapers.append(PhenomScraper(
         'Cisco', 'https://careers.cisco.com/global/en/search-results'))
+    scrapers.append(PhenomScraper(
+        'ITW', 'https://careers.itw.com/us/en/search-results'))
+    scrapers.append(EightfoldScraper(
+        'Applied Materials', 'https://careers.appliedmaterials.com/careers',
+        domain='appliedmaterials.com'))
+    scrapers.append(EightfoldScraper(
+        'Fortive', 'https://fortive.eightfold.ai/careers',
+        domain='fortive.com'))
+    scrapers.append(DirectEmployersScraper(
+        'AECOM', 'https://aecom.jobs/'))
+    scrapers.append(DirectEmployersScraper(
+        'Cummins', 'https://cummins.jobs/'))
+    scrapers.append(SuccessFactorsApiScraper(
+        'Modine', 'https://careers.modine.com/'))
+    scrapers.append(SuccessFactorsApiScraper(
+        'Atlas Copco', 'https://www.jobs.atlascopcogroup.com/',
+        us_filter={'mfield3': ['United States']}))
+    scrapers.append(SuccessFactorsApiScraper(
+        'Danfoss', 'https://jobs.danfoss.com/', locale='en_GB',
+        us_filter={'jobLocationCountry': ['United States']}))
+    scrapers.append(KnorrBremseScraper(
+        'Bendix (Knorr-Bremse)',
+        'https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US'))
     scrapers.append(UKGReadyScraper(
         'Karma Automotive',
         'https://secure3.entertimeonline.com/ta/6119018.careers'))

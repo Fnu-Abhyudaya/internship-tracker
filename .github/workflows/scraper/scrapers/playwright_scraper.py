@@ -82,6 +82,8 @@ def _build_paginated_url(base_url: str, page_num: int) -> str:
          rf'\g<1>offset={(page_num - 1) * 25}'),
         (r'([?&])from=\d+',
          rf'\g<1>from={(page_num - 1) * 10}'),
+        (r'([?&])jobOffset=\d+',
+         rf'\g<1>jobOffset={(page_num - 1) * 20}'),
         (r'([?&])folderOffset=\d+',
          rf'\g<1>folderOffset={(page_num - 1) * 20}'),
     ]
@@ -118,6 +120,7 @@ class PlaywrightScraper(BaseScraper):
                  wait_selector=None,
                  job_link_pattern=None,
                  pattern_only=False,
+                 next_button=None,
                  filter_internships=True,
                  wait_seconds=4):
         super().__init__(company_name, base_url)
@@ -125,6 +128,10 @@ class PlaywrightScraper(BaseScraper):
         self.job_link_pattern = job_link_pattern
         # True = ignore every link that doesn't match job_link_pattern
         self.pattern_only = pattern_only
+        # For sites whose page 2+ only opens by clicking "next"
+        self.next_button = next_button
+        # Every job link met so far, whether or not it passed the filters
+        self._all_links = set()
         self.filter_internships = filter_internships
         self.wait_seconds = wait_seconds
 
@@ -152,6 +159,23 @@ class PlaywrightScraper(BaseScraper):
                 page_url = _build_paginated_url(
                     self.base_url, page_num
                 )
+
+                if self.next_button and page_num > 1:
+                    try:
+                        await page.locator(self.next_button).first.click(
+                            timeout=8000)
+                    except Exception:
+                        break       # no further pages
+                    await page.wait_for_timeout(self.wait_seconds * 1000)
+                    before = len(self._all_links)
+                    for r in self._parse_html(
+                            await page.content(), page.url):
+                        if r.url not in seen_urls:
+                            seen_urls.add(r.url)
+                            all_results.append(r)
+                    if len(self._all_links) == before:
+                        break
+                    continue
 
                 try:
                     response = await page.goto(
@@ -194,6 +218,7 @@ class PlaywrightScraper(BaseScraper):
                     await self._try_sort_by_date(page)
                     await page.wait_for_timeout(2000)
 
+                links_before = len(self._all_links)
                 html = await page.content()
                 page_results = self._parse_html(html, page.url)
 
@@ -211,8 +236,10 @@ class PlaywrightScraper(BaseScraper):
                     f"{new_count} new"
                 )
 
-                # If this page added 0 new postings, stop early
-                if new_count == 0 and page_num > 1:
+                # Stop once a page shows no job links we haven't met yet.
+                # (A page whose jobs just don't match is not the end.)
+                if page_num > 1 and \
+                        len(self._all_links) == links_before:
                     break
 
         except Exception as e:
@@ -303,6 +330,11 @@ class PlaywrightScraper(BaseScraper):
                 continue
 
             title = clean_text(link.get_text())
+            if self.pattern_only:
+                # Job cards that are one big link: use just the heading
+                head = link.find(['h2', 'h3', 'h4', 'h5'])
+                if head:
+                    title = clean_text(head.get_text())
             if title.lower().strip(' >→›»') in GENERIC_LINK_TEXT:
                 title = ''
             parent = link.find_parent(
@@ -332,6 +364,7 @@ class PlaywrightScraper(BaseScraper):
             if job_url in seen:
                 continue
             seen.add(job_url)
+            self._all_links.add(job_url)
 
             location = ''
             date_str = ''

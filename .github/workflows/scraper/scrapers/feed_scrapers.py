@@ -3,19 +3,28 @@
   * PhenomScraper   - Phenom career sites (e.g. careers.cisco.com)
   * UKGReadyScraper - UKG Ready boards (secure3.entertimeonline.com)
   * PaycorScraper   - Paycor boards (recruitingbypaycor.com)
+  * EightfoldScraper - Eightfold sites (Applied Materials, Fortive)
+  * DirectEmployersScraper - *.jobs sites (aecom.jobs, cummins.jobs)
+  * SuccessFactorsApiScraper - newer SuccessFactors sites that load jobs
+    after the page opens (Modine, Atlas Copco)
+  * KnorrBremseScraper - careers.knorr-bremse.com (Bendix)
   * HeadingListScraper - simple pages that list openings as plain
     headings with an "Apply" link instead of a link per job
 """
 
 import asyncio
+import html
+import json
 import logging
 import re
+from datetime import datetime, timezone
 from typing import List
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from bs4 import BeautifulSoup
 
 from .base_scraper import BaseScraper, JobPosting
+from .playwright_scraper import get_browser
 from ..utils.helpers import clean_text, normalize_url
 from ..utils.keywords import matches_role_keywords, is_us_location
 
@@ -147,11 +156,11 @@ class PaycorScraper(_FilteredScraper):
     """base_url is .../career/CareerHome.action?clientId=<id>"""
 
     async def collect(self):
-        html = await self.fetch(self.base_url)
-        if not html:
+        page_html = await self.fetch(self.base_url)
+        if not page_html:
             return []
         jobs, seen = [], set()
-        for link in BeautifulSoup(html, 'lxml').select(
+        for link in BeautifulSoup(page_html, 'lxml').select(
                 'a[href*="JobIntroduction.action"]'):
             url = normalize_url(self.base_url, link['href'])
             title = clean_text(link.get_text())
@@ -169,11 +178,11 @@ class HeadingListScraper(_FilteredScraper):
     """Reads headings that sit next to an "#apply" link."""
 
     async def collect(self):
-        html = await self.fetch(self.base_url)
-        if not html:
+        page_html = await self.fetch(self.base_url)
+        if not page_html:
             return []
         jobs = []
-        for link in BeautifulSoup(html, 'lxml').select('a[href$="#apply"]'):
+        for link in BeautifulSoup(page_html, 'lxml').select('a[href$="#apply"]'):
             heading = link.parent.find(['h2', 'h3', 'h4'])
             if not heading:
                 continue
@@ -186,3 +195,213 @@ class HeadingListScraper(_FilteredScraper):
                 url=f'{self.base_url}#{slug}', location='N/A',
             ))
         return jobs
+
+
+class EightfoldScraper(_FilteredScraper):
+    """Eightfold career sites; domain is the company's own web domain."""
+
+    MAX_PAGES = 25      # 10 jobs per page, newest first
+
+    def __init__(self, company_name, base_url, domain, **kw):
+        super().__init__(company_name, base_url, **kw)
+        self.domain = domain
+
+    async def collect(self):
+        parsed = urlparse(self.base_url)
+        host = f"{parsed.scheme}://{parsed.netloc}"
+        jobs, seen = [], set()
+        for _ in range(self.MAX_PAGES):
+            data = await self.fetch_json(
+                f'{host}/api/pcsx/search',
+                params={'domain': self.domain, 'query': '',
+                        'location': 'United States',
+                        'start': len(seen), 'sort_by': 'timestamp'},
+            )
+            if not data:
+                break
+            batch = (data.get('data') or {}).get('positions') or []
+            fresh = [j for j in batch if j.get('id') not in seen]
+            if not fresh:
+                break
+            for j in fresh:
+                seen.add(j.get('id'))
+                locs = (j.get('standardizedLocations')
+                        or j.get('locations') or [])
+                # Keep a US location if any of several is in the US
+                loc = next((x for x in locs if is_us_location(x)),
+                           locs[0] if locs else 'N/A')
+                ts = j.get('postedTs')
+                jobs.append(JobPosting(
+                    title=clean_text(j.get('name', '')),
+                    company=self.company_name,
+                    url=f"{host}{j.get('positionUrl')}",
+                    date_posted=datetime.fromtimestamp(
+                        ts, timezone.utc).strftime('%Y-%m-%d') if ts else None,
+                    location=loc,
+                ))
+        return jobs
+
+
+class DirectEmployersScraper(_FilteredScraper):
+    """base_url is the site's home page, e.g. https://aecom.jobs/"""
+
+    MAX_PAGES = 25      # 10 jobs per page, newest first
+
+    async def collect(self):
+        host = self.base_url.rstrip('/')
+        jobs = []
+        for page_num in range(1, self.MAX_PAGES + 1):
+            data = await self.fetch_json(
+                f'{host}/api/v1/solr/search',
+                params={'page': page_num, 'sort': 'date',
+                        'location': 'usa', 'num_items': 10},
+            )
+            batch = (data or {}).get('jobs') or []
+            for j in batch:
+                place = j.get('location_exact') or ''
+                place_slug = re.sub(
+                    r'[^a-z0-9]+', '-', place.lower()).strip('-') or 'usa'
+                jobs.append(JobPosting(
+                    title=clean_text(j.get('title_exact', '')),
+                    company=self.company_name,
+                    url=(f"{host}/{place_slug}/{j.get('title_slug')}/"
+                         f"{j.get('guid')}/job/"),
+                    date_posted=(j.get('date_new') or '')[:10] or None,
+                    location=f'{place}, US' if place else 'United States',
+                ))
+            if not batch or not (data.get('pagination') or {}).get(
+                    'has_more_pages'):
+                break
+        return jobs
+
+
+class SuccessFactorsApiScraper(_FilteredScraper):
+    """base_url is the site's home page. us_filter narrows the search to
+    US jobs on sites that offer such a filter."""
+
+    MAX_PAGES = 25      # 10 jobs per page, newest first
+
+    def __init__(self, company_name, base_url, us_filter=None,
+                 locale='en_US', **kw):
+        super().__init__(company_name, base_url, **kw)
+        self.locale = locale
+        self.us_filter = us_filter or {}
+
+    async def collect(self):
+        host = self.base_url.rstrip('/')
+        await self.create_session()
+        jobs, seen = [], set()
+        for page_num in range(self.MAX_PAGES):
+            await asyncio.sleep(self.rate_limit)
+            async with self.session.post(
+                f'{host}/services/recruiting/v1/jobs',
+                json={'locale': self.locale, 'pageNumber': page_num,
+                      'sortBy': 'date', 'keywords': '', 'location': '',
+                      'facetFilters': self.us_filter, 'brand': '',
+                      'skills': [], 'categoryId': 0, 'alertId': '',
+                      'rcmCandidateId': ''},
+            ) as resp:
+                if resp.status != 200:
+                    self.record_error(
+                        f'HTTP {resp.status} from {host} job search')
+                    break
+                data = await resp.json(content_type=None)
+            self.record_success()
+            batch = [r.get('response') or {}
+                     for r in data.get('jobSearchResult') or []]
+            if page_num == 0 and not batch:
+                self.record_error('The job search returned no jobs at all '
+                                  '(site layout may have changed)')
+            fresh = [j for j in batch if j.get('id') not in seen]
+            if not fresh:
+                break
+            for j in fresh:
+                seen.add(j.get('id'))
+                locs = [clean_text(re.sub(r'<[^>]+>', ' ', x))
+                        for x in j.get('jobLocationShort') or []]
+                try:
+                    posted = datetime.strptime(
+                        j.get('unifiedStandardStart') or '', '%m/%d/%y'
+                    ).strftime('%Y-%m-%d')
+                except ValueError:
+                    posted = None
+                slug = quote(html.unescape(
+                    j.get('unifiedUrlTitle') or j.get('urlTitle') or 'job'
+                ), safe='-_%')
+                jobs.append(JobPosting(
+                    title=clean_text(j.get('unifiedStandardTitle', '')),
+                    company=self.company_name,
+                    url=f"{host}/job/{slug}/{j.get('id')}-{self.locale}",
+                    date_posted=posted,
+                    location=next((x for x in locs if is_us_location(x)),
+                                  locs[0] if locs else
+                                  ('United States' if self.us_filter
+                                   else 'N/A')),
+                ))
+            if len(seen) >= int(data.get('totalJobs') or 0):
+                break
+        return jobs
+
+
+class KnorrBremseScraper(_FilteredScraper):
+    """Bendix jobs. The page keeps its job cards where a plain page read
+    can't see them, so let a browser open it and reuse its own job feed."""
+
+    FEED = 'recruiting-solutions.org/search'
+
+    async def collect(self):
+        browser = await get_browser()
+        context = await browser.new_context(
+            user_agent=self.headers['User-Agent'])
+        try:
+            page = await context.new_page()
+            feed = {}
+
+            def on_request(req):
+                if not feed and self.FEED in req.url \
+                        and req.method == 'POST':
+                    feed.update(url=req.url, headers={
+                        k: v for k, v in req.headers.items()
+                        if k.lower() not in ('host', 'content-length')
+                        and not k.startswith(':')})
+
+            page.on('request', on_request)
+            await page.goto(self.base_url, wait_until='domcontentloaded',
+                            timeout=45000)
+            for _ in range(30):
+                if feed:
+                    break
+                await page.wait_for_timeout(1000)
+            if not feed:
+                self.record_error('Page loaded but its job list never '
+                                  'appeared (site layout may have changed)')
+                return []
+            resp = await context.request.post(
+                feed['url'], headers=feed['headers'],
+                data=json.dumps({
+                    'count': True, 'search': '*', 'skip': 0, 'top': 500,
+                    'filter': "language eq 'en_US' and brand eq 'Bendix'",
+                    'orderby': 'datePosted desc'}))
+            if resp.status != 200:
+                self.record_error(f'HTTP {resp.status} from job feed: '
+                                  f'{(await resp.text())[:150]}')
+                return []
+            self.record_success()
+            jobs = []
+            for j in (await resp.json()).get('value') or []:
+                addr = (j.get('addresses') or [{}])[0]
+                jobs.append(JobPosting(
+                    title=clean_text(j.get('title', '')),
+                    company=self.company_name,
+                    url=j.get('link') or self.base_url,
+                    # Sent as milliseconds since 1970
+                    date_posted=datetime.fromtimestamp(
+                        j['datePosted'] / 1000, timezone.utc
+                    ).strftime('%Y-%m-%d') if j.get('datePosted') else None,
+                    location=', '.join(
+                        x for x in (addr.get('city'), addr.get('country'))
+                        if x) or 'N/A',
+                ))
+            return jobs
+        finally:
+            await context.close()
