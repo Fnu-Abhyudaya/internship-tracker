@@ -49,6 +49,21 @@ ROLE_PATTERNS = [
     r'\bgrad',          # grad, graduate, graduating
     r'\bcareer\b',      # early career, career program
     r'\bearly\b',       # early career, early talent
+    # New-grad level words, only when the title is also an engineering one
+    # (so "Entry Level Warehouse Associate" is not picked up)
+    r'\b(entry[- ]level|junior|jr|associate|trainee|rotation(al)?|campus|'
+    r'university|college|apprentice)\b.*\b(engineer|engineering|cad|drafter)\b',
+    r'\b(engineer|engineering|cad|drafter)\b.*\b(entry[- ]level|junior|jr|'
+    r'associate|trainee|rotation(al)?|campus|university|college|apprentice)\b',
+    r'\bengineer(ing)?,? (i|1)\b',               # Engineer I, Engineer 1
+    r'\bengineer[- ]in[- ]training\b', r'\beit\b',
+    # Common first jobs for mechanical graduates
+    r'\bapplications? engineer', r'\bfield engineer',
+    r'\bindustrial engineer', r'\bpackaging engineer',
+    r'\bcontinuous improvement engineer', r'\bnpi engineer',
+    r'\bcommissioning engineer', r'\benergy engineer',
+    r'\bpiping (engineer|designer)', r'\bcad (designer|technician|drafter)',
+    r'\bhvac designer', r'\bdrafter\b',
 ]
 
 
@@ -92,6 +107,8 @@ SEARCH_KEYWORDS = [
     '2027',
     'career',
     'early',
+    'entry level',
+    'rotational',
 ]
 
 
