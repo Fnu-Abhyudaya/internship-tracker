@@ -130,6 +130,8 @@ class PlaywrightScraper(BaseScraper):
         self.pattern_only = pattern_only
         # For sites whose page 2+ only opens by clicking "next"
         self.next_button = next_button
+        # Every job link met so far, whether or not it passed the filters
+        self._all_links = set()
         self.filter_internships = filter_internships
         self.wait_seconds = wait_seconds
 
@@ -165,14 +167,13 @@ class PlaywrightScraper(BaseScraper):
                     except Exception:
                         break       # no further pages
                     await page.wait_for_timeout(self.wait_seconds * 1000)
-                    before = len(seen_urls)
+                    before = len(self._all_links)
                     for r in self._parse_html(
                             await page.content(), page.url):
                         if r.url not in seen_urls:
                             seen_urls.add(r.url)
                             all_results.append(r)
-                    if len(seen_urls) == before and \
-                            not self.filter_internships:
+                    if len(self._all_links) == before:
                         break
                     continue
 
@@ -217,6 +218,7 @@ class PlaywrightScraper(BaseScraper):
                     await self._try_sort_by_date(page)
                     await page.wait_for_timeout(2000)
 
+                links_before = len(self._all_links)
                 html = await page.content()
                 page_results = self._parse_html(html, page.url)
 
@@ -234,8 +236,10 @@ class PlaywrightScraper(BaseScraper):
                     f"{new_count} new"
                 )
 
-                # If this page added 0 new postings, stop early
-                if new_count == 0 and page_num > 1:
+                # Stop once a page shows no job links we haven't met yet.
+                # (A page whose jobs just don't match is not the end.)
+                if page_num > 1 and \
+                        len(self._all_links) == links_before:
                     break
 
         except Exception as e:
@@ -360,6 +364,7 @@ class PlaywrightScraper(BaseScraper):
             if job_url in seen:
                 continue
             seen.add(job_url)
+            self._all_links.add(job_url)
 
             location = ''
             date_str = ''

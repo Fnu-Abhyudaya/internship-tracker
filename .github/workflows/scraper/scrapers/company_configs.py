@@ -184,7 +184,7 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Veeco',
          'url': 'https://careers.veeco.com/'},
         {'company': 'HARMAN',
-         'url': 'https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0',
+         'url': 'https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobSort=postedDate&jobSortDirection=DESC&jobOffset=0',
          'pattern': r'/JobDetail/', 'strict': True},
         {'company': 'Siemens Energy',
          'url': 'https://jobs.siemens-energy.com/en_US/jobs/Jobs/'},
