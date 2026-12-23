@@ -11,6 +11,9 @@ from .generic_scraper import GenericHTMLScraper, AshbyScraper
 from .playwright_scraper import PlaywrightScraper
 from .successfactors_scraper import SuccessFactorsScraper
 from .adp_scraper import ADPScraper
+from .feed_scrapers import (
+    PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper
+)
 
 
 def get_all_scrapers() -> List[BaseScraper]:
@@ -62,6 +65,10 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Figure', 'token': 'figureai'},
         {'company': 'DMC Engineering', 'token': 'dmcengineering'},
         {'company': 'Vast', 'token': 'vast'},
+        {'company': 'Zipline', 'token': 'flyzipline'},
+        # BlackSea Technologies' jobs are now posted by AEVEX
+        {'company': 'BlackSea Technologies (AEVEX)',
+         'token': 'aevexaerospace'},
     ]
     for cfg in greenhouse_configs:
         scrapers.append(GreenhouseScraper(
@@ -72,7 +79,7 @@ def get_all_scrapers() -> List[BaseScraper]:
 
     # ===== ORACLE HCM =====
     oracle_configs = [
-        {'company': 'Eaton',
+        {'company': 'Ford',
          'url': 'https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Nokia',
          'url': 'https://jobs.nokia.com/en/sites/CX_1/jobs'},
@@ -80,6 +87,14 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://eese.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CentrusEnergyCareers/jobs'},
         {'company': 'EPTA Refrigeration',
          'url': 'https://fa-eukp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
+        {'company': 'Vertiv',
+         'url': 'https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs'},
+        {'company': 'Amneal',
+         'url': 'https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs'},
+        {'company': 'Wells Enterprises',
+         'url': 'https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
+        {'company': 'Mycronic',
+         'url': 'https://ehtv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
     ]
     for cfg in oracle_configs:
         scrapers.append(OracleHCMScraper(
@@ -257,6 +272,16 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://quantum-computing-inc.alphastaff-hiring.com/'},
         {'company': 'Panasonic',
          'url': 'https://careers.na.panasonic.com/jobs?page=1&location=United%20States&woe=12&regionCode=US&stretchUnit=MILES&stretch=50&sortBy=posted_date&limit=100&categories=Engineering%7CManufacturing%7CProduction&keywords=mechanical&descending=true'},
+        # ----- Added Dec 2026 from bookmarks -----
+        {'company': 'Bristol Bay',
+         'url': 'https://jobs.dayforcehcm.com/bbch/BBCHCANDIDATEPORTAL',
+         'pattern': r'/BBCHCANDIDATEPORTAL/jobs/\d+', 'strict': True},
+        {'company': 'Amazon',
+         'url': 'https://atoz.amazon/en-us/jobs/search?q=mechanical&sort=RECENT&filters=%5B%7B%22filterName%22%3A%22country%22%2C%22filterValues%22%3A%5B%22USA%22%5D%7D%5D',
+         'pattern': r'/jobs/job/\d+', 'strict': True},
+        {'company': 'Omterra',
+         'url': 'https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&folderOffset=0',
+         'pattern': r'/FolderDetail/', 'strict': True},
     ]
     for cfg in playwright_configs:
         scrapers.append(PlaywrightScraper(
@@ -264,6 +289,7 @@ def get_all_scrapers() -> List[BaseScraper]:
             base_url=cfg['url'],
             wait_selector=cfg.get('wait'),
             job_link_pattern=cfg.get('pattern'),
+            pattern_only=cfg.get('strict', False),
         ))
 
     # ===== ADP (myjobs sites and Workforce Now widgets) =====
@@ -274,10 +300,31 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://myjobs.adp.com/auduboncorporatecareers/cx/job-listing'},
         {'company': 'Pelican Energy Consultants',
          'url': 'https://www.pelicanenergy.com/careers-employment'},
+        {'company': 'UG2',
+         'url': 'https://myjobs.adp.com/ug2/cx/job-listing'},
+        {'company': 'Advics',
+         'url': 'https://myjobs.adp.com/advicscareers/cx/job-listing'},
+        {'company': 'Modineer',
+         'url': 'https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&lang=en_US'},
     ]
     for cfg in adp_configs:
         scrapers.append(ADPScraper(
             company_name=cfg['company'], base_url=cfg['url']
         ))
+
+    # ===== OTHER PLATFORMS (see feed_scrapers.py) =====
+    scrapers.append(PhenomScraper(
+        'Cisco', 'https://careers.cisco.com/global/en/search-results'))
+    scrapers.append(UKGReadyScraper(
+        'Karma Automotive',
+        'https://secure3.entertimeonline.com/ta/6119018.careers'))
+    scrapers.append(PaycorScraper(
+        'Davies Engineering Group',
+        'https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d09f8b93be019fa434e4390702'))
+    scrapers.append(PaycorScraper(
+        'Bandit Industries',
+        'https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d06ad77017016ae5d5c083191d'))
+    scrapers.append(HeadingListScraper(
+        'PFC Brakes', 'https://pfcbrakes.com/careers/'))
 
     return scrapers
