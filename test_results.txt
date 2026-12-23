@@ -1,88 +1,507 @@
+found 19 of 19
+2026-12-23 19:52:50,810 - INFO - Scraping Zipline...
+2026-12-23 19:52:50,811 - INFO - Scraping BlackSea Technologies (AEVEX)...
+2026-12-23 19:52:50,811 - INFO - Scraping Ford...
+2026-12-23 19:52:50,811 - INFO - Scraping Vertiv...
+2026-12-23 19:52:50,811 - INFO - Scraping Amneal...
+2026-12-23 19:52:51,963 - INFO - [BlackSea Technologies (AEVEX)] Found 41 postings
+2026-12-23 19:52:51,964 - INFO - Filter results: kept 3, rejected 38 (keyword), rejected 0 (location)
+2026-12-23 19:52:51,964 - INFO - Within-run dedup: 3 -> 3
 
-######## https://davieseg.com/careers/ 200 https://davieseg.com/careers/ Careers – Davies Engineering Group
-FRAME https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d09f8b93be019fa434e4390702&parentUrl=https%3A%2F%2Fdavieseg.com%2Fcareers%2F&gns=
- <script src="https://recruitingbypaycor.com/career/node_modules/jquery/dist/jquery.min.js"></script> <script type="text/javascript"> // Make sure we do not conflict with a customer's jQuery library. $nQuery = jQuery.noConflict(true); $nQuery(window).on('beforeunload', function(){ window.parent.postMessage("IFRAME_BEFOREUNLOAD_EVENT","*"); }); </script> <script src="https://recruitingbypaycor.com/career/js/careerv3/sessionStore.js"></script> <script src="https://recruitingbypaycor.com/career/node_modules/urijs/src/URI.min.js"></script> <script type="text/javascript"> (function() { var hostedUrl, hostedSearch, iframeUrl, iframeSearch = {}, homeUrl = 'https://davieseg.com/careers/', descUrl = 'https://davieseg.com/careers/'; if (window.self !== window.top) return; // we are in an iframe, so do nothing // parse and build urls URI.escapeQuerySpace = false; //required to preserve + literals. Without this Google+ is turned in to 'Google ' hostedUrl = new URI(location.href); hostedSearch = hostedUrl.search(true); if (hostedSearch.m === 't') return; if (!(hostedSearch.clientId && hostedSearch.clientId.length) && !(hostedSearch.id && hostedSearch.id.length)) { return; // for job preview, no client id and job id present, so always go to newton host site, no matter it's iframe or not. } if (!(hostedSearch.id && hostedSearch.id.length)) iframeUrl = new URI(homeUrl); // no job id is present, so go to the home page else { // job id is present, so go to the job description or job apply page iframeUrl = new URI(descUrl); if (/^SubmitResume\.action/i.test(hostedUrl.filename(true))) iframeSearch.gnk = 'apply'; else iframeSearch.gnk = 'job'; iframeSearch.gni = hostedSearch.id; } if (hostedSearch.source && hostedSearch.source.length) iframeSearch.gns = hostedSearch.source; // need to delivery param "lang" to the "JobIntroduction.action" // when the param has value if (hostedSearch.lang && hostedSearch.lang.length) { iframeSearch.lang = hostedSearch.lang; } if (hostedSearch.qToken && hostedSearch.qToken.length) { iframeSearch.qToken = hostedSearch.qToken; } if (hostedSearch.applicant_guid && hostedSearch.applicant_guid.length) { iframeSearch.applicant_guid = hostedSearch.applicant_guid; } var query = ""; for(var key in iframeSearch){ var queryParameter = iframeSearch[key]; queryParameter = queryParameter.replace(/[+]/g, '%2B'); //replace +'s with %2B queryParameter = queryParameter.replace(/\s/g, '%20'); //replace spaces with %20 query += "&" + key + "=" + queryParameter; } query = query.substring(1); //remove the leading & iframeUrl.search(query); // redirect location.href = iframeUrl.toString(); }()); </script> <script type="text/javascript"> function formSubmitNoOverlay(fName){ if(fName) { document.forms[fName].submit(); } else { document.forms[0].submit(); } } function formSubmitToShowAllJobs() { document.getElementById("showAllJobs").value = "true"; formSubmitToSort('candidateHome', ''); } function formSubmitToSort(fName, sortField, sortFieldSecond, clickField, relatedSort) { if (sortField) { var descend = document.getElementById("descend").value; var descendSecond = document.getElementById("descendSecond").value; var clickFieldOld = document.getElementById("clickField").value; var sortFieldOld = document.getElementById("sortField").value; if (relatedSort) { if (clickField == sortField) { document.getElementById("descend").value = descend == 'true' ? 'false' : 'true'; } else { document.getElementById("descendSecond").value = descendSecond == 'true' ? '
-['Controls Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a78859ea154ad6201a1786f009c3d6a&source=&lang=en', 'Electrical Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a78839ea06420ea01a0a0dbc9097c8e&source=&lang=en', 'Electrical Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a78859ea154ad6201a178692c8e3a76&source=&lang=en', 'Electrical Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a7887a1a2397e2501a28a5297d93787&source=&lang=en', 'Electrical Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a78839ea1ccddec01a1d08e59a55697&source=&lang=en', 'Mechanical Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a7883a8a1f5f44e01a237361e505603&source=&lang=en', 'Senior Structural Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a7887a1a2397e2501a28a53825037ec&source=&lang=en', 'clicking here. => https://davieseg.com/careers/?gnk=apply', 'haga clic aqu\ufeffí. => https://davieseg.com/careers/?gnk=apply', ' => https://www.paycor.com/recruiting-software']
+## BlackSea Technologies (AEVEX) all=41 matching=3 ok=1 err=[]
+   Mechanical Engineer I | Baltimore, Maryland, United States | 2026-11-30 | https://job-boards.greenhouse.io/aevexaerospace/jobs/5477740008
+   Mechanical Engineer II | Baltimore, Maryland, United States | 2026-11-30 | https://job-boards.greenhouse.io/aevexaerospace/jobs/5471915008
+   Principal Aerospace Engineer | Tampa, Florida, United States | 2026-11-30 | https://job-boards.greenhouse.io/aevexaerospace/jobs/5207342008
+2026-12-23 19:52:51,964 - INFO - Scraping Wells Enterprises...
+2026-12-23 19:52:52,024 - INFO - [Zipline] Found 172 postings
+2026-12-23 19:52:52,026 - INFO - Filter results: kept 43, rejected 129 (keyword), rejected 0 (location)
+2026-12-23 19:52:52,026 - INFO - Within-run dedup: 43 -> 43
 
-######## https://banditchippers.com/careers/ 200 https://banditchippers.com/careers/ Bandit Employment Opportunities - Bandit Industries
-FRAME https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d06ad77017016ae5d5c083191d&parentUrl=https%3A%2F%2Fbanditchippers.com%2Fcareers%2F&gns=
- <script src="https://recruitingbypaycor.com/career/node_modules/jquery/dist/jquery.min.js"></script> <script type="text/javascript"> // Make sure we do not conflict with a customer's jQuery library. $nQuery = jQuery.noConflict(true); $nQuery(window).on('beforeunload', function(){ window.parent.postMessage("IFRAME_BEFOREUNLOAD_EVENT","*"); }); </script> <script src="https://recruitingbypaycor.com/career/js/careerv3/sessionStore.js"></script> <script src="https://recruitingbypaycor.com/career/node_modules/urijs/src/URI.min.js"></script> <script type="text/javascript"> (function() { var hostedUrl, hostedSearch, iframeUrl, iframeSearch = {}, homeUrl = 'http://banditchippers.com/corporate/careers/', descUrl = 'http://banditchippers.com/corporate/careers/'; if (window.self !== window.top) return; // we are in an iframe, so do nothing // parse and build urls URI.escapeQuerySpace = false; //required to preserve + literals. Without this Google+ is turned in to 'Google ' hostedUrl = new URI(location.href); hostedSearch = hostedUrl.search(true); if (hostedSearch.m === 't') return; if (!(hostedSearch.clientId && hostedSearch.clientId.length) && !(hostedSearch.id && hostedSearch.id.length)) { return; // for job preview, no client id and job id present, so always go to newton host site, no matter it's iframe or not. } if (!(hostedSearch.id && hostedSearch.id.length)) iframeUrl = new URI(homeUrl); // no job id is present, so go to the home page else { // job id is present, so go to the job description or job apply page iframeUrl = new URI(descUrl); if (/^SubmitResume\.action/i.test(hostedUrl.filename(true))) iframeSearch.gnk = 'apply'; else iframeSearch.gnk = 'job'; iframeSearch.gni = hostedSearch.id; } if (hostedSearch.source && hostedSearch.source.length) iframeSearch.gns = hostedSearch.source; // need to delivery param "lang" to the "JobIntroduction.action" // when the param has value if (hostedSearch.lang && hostedSearch.lang.length) { iframeSearch.lang = hostedSearch.lang; } if (hostedSearch.qToken && hostedSearch.qToken.length) { iframeSearch.qToken = hostedSearch.qToken; } if (hostedSearch.applicant_guid && hostedSearch.applicant_guid.length) { iframeSearch.applicant_guid = hostedSearch.applicant_guid; } var query = ""; for(var key in iframeSearch){ var queryParameter = iframeSearch[key]; queryParameter = queryParameter.replace(/[+]/g, '%2B'); //replace +'s with %2B queryParameter = queryParameter.replace(/\s/g, '%20'); //replace spaces with %20 query += "&" + key + "=" + queryParameter; } query = query.substring(1); //remove the leading & iframeUrl.search(query); // redirect location.href = iframeUrl.toString(); }()); </script> <script type="text/javascript"> function formSubmitNoOverlay(fName){ if(fName) { document.forms[fName].submit(); } else { document.forms[0].submit(); } } function formSubmitToShowAllJobs() { document.getElementById("showAllJobs").value = "true"; formSubmitToSort('candidateHome', ''); } function formSubmitToSort(fName, sortField, sortFieldSecond, clickField, relatedSort) { if (sortField) { var descend = document.getElementById("descend").value; var descendSecond = document.getElementById("descendSecond").value; var clickFieldOld = document.getElementById("clickField").value; var sortFieldOld = document.getElementById("sortField").value; if (relatedSort) { if (clickField == sortField) { document.getElementById("descend").value = descend == 'true' ? 'false' : 'true'; } else { document.getElementById("descendSecond").value
-['Systems Engineer => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a78859fa2397f4601a2515dda455c38&source=&lang=en', 'Maintenance Technician 2P-10P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7885aca18473fa01a1c70cb8fb0592&source=&lang=en', 'Truck Driver => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a78839fa2397dff01a25af8c8544ca7&source=&lang=en', 'Machine Operator - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7883a8a1f5f44e01a20e92d0373b3c&source=&lang=en', 'Material Coordinator => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7883a8a1f5f44e01a20e9389c53b86&source=&lang=en', 'Material Handler/Parts Prep - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7885ac9e6b0c1d019e6fe164893cf1&source=&lang=en', 'Painter - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7885a8a1f5f45301a20f2aeb9e2406&source=&lang=en', 'Quality Level 2 - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7887a8a18473d601a1b17788681f6a&source=&lang=en', 'Tank Checker - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7887aca1f5f45001a20f2c2a066480&source=&lang=en', 'Weld Training Program - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a78879e9fd3ba5c019fecdce4643bbe&source=&lang=en', 'Welder => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7885ac72e8b12a01735e18417b5839&source=&lang=en', 'Welding Technician - 6A-2P => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a7887a1a2397e2501a261ebf9c34688&source=&lang=en', 'Field Service Technician - 80% Travel Required => https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a78859e9d4aea68019d64522e1939bf&source=&lang=en', 'clicking here. => http://banditchippers.com/corporate/careers/?gnk=apply', ' => https://www.paycor.com/recruiting-software']
-REQ 200  <!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <link rel="stylesheet" href="https://recruitingbypaycor.com/career/css/careerv3/newton.css"> <style> /* Imported fonts */ @import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap'); /* Main Body Text */ #g
-REQ 200  <!DOCTYPE html> <html> <head> <meta charset="UTF-8"> <link rel="stylesheet" href="https://recruitingbypaycor.com/career/css/careerv3/newton.css"> <style> div#gnewtonSearchBtn { background: #FEC10C; color: white !important; text-decoration: none !important; } input#gnewtonKeyword { width: 264px !imp
+## Zipline all=172 matching=43 ok=1 err=[]
+   Director of Hardware Engineering - Dropbox | South San Francisco, California, USA | 2026-12-21 | https://www.zipline.com/open-roles/7809740003?gh_jid=7809740003
+   Production Workforce Development Lead | South San Francisco, California, USA | 2026-12-18 | https://www.zipline.com/open-roles/7826991003?gh_jid=7826991003
+   Aeroacoustics Engineer, New Products | South San Francisco, California, USA | 2026-12-17 | https://www.zipline.com/open-roles/8222820003?gh_jid=8222820003
+   Development Lead, Ground Charging Infrastructure  | Atlanta, Georgia, USA; Boston, Massachusetts, USA; Chicago, Illinois, USA; Dallas-Fort Worth, Texas, USA; Los Angeles, California, USA; New York, New York, USA; Phoenix, Arizona, USA; San Diego, California, USA; Seattle, Washington, USA; South San Francisco, California, USA | 2026-12-17 | https://www.zipline.com/open-roles/7816090003?gh_jid=7816090003
+   Development Manager, Ground Charging Infrastructure  | Atlanta, Georgia, USA; Chicago, Illinois, USA; Dallas-Fort Worth, Texas, USA; Las Vegas, Nevada, USA; Los Angeles, California, USA; Phoenix, Arizona, USA; San Antonio, Texas, USA; San Diego, California, USA; Seattle, Washington, USA; South San Francisco, California, USA | 2026-12-17 | https://www.zipline.com/open-roles/7817780003?gh_jid=7817780003
+   Field Systems Engineer Pipeline | South San Francisco, California, USA | 2026-12-17 | https://www.zipline.com/open-roles/7804736003?gh_jid=7804736003
+2026-12-23 19:52:52,026 - INFO - Scraping Mycronic...
+2026-12-23 19:53:10,361 - INFO - [Amneal] Found 84 postings
+2026-12-23 19:53:10,363 - INFO - Filter results: kept 11, rejected 73 (keyword), rejected 0 (location)
+2026-12-23 19:53:10,363 - INFO - Within-run dedup: 11 -> 11
 
-######## https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&folderOffset=0 200 https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMod Search jobs at Omterra | Omterra - Careers Marketplace
-LINKS 20
-  Mechanical Designer – Engineering Training & Acceleration | Reciprocat => https://jobs.omterra.com/en_US/jobs/FolderDetail/Mechanical-Designer-Engineering-Training-Acceleration-Reciprocating-Product-Line/308975
-  Shipping and Receiving Personnel => https://jobs.omterra.com/en_US/jobs/FolderDetail/Shipping-and-Receiving-Personnel/309707
-  Environmental Health and Safety Technician (P) => https://jobs.omterra.com/en_US/jobs/FolderDetail/Environmental-Health-and-Safety-Technician-P/309498
-  Manufacturing Tech Finishing Ultrasonic Testing 3rd Shift 10pm to 6:00 => https://jobs.omterra.com/en_US/jobs/FolderDetail/Manufacturing-Tech-Finishing-Ultrasonic-Testing-3rd-Shift-10pm-to-6-00am-P/309690
-['1 - 20 of 87 results']
-<article class="article article--result"> <details class="article--result--container"> <summary class="article__header" tabindex="-1"> <div class="article__header__text article__header__text--search-jobs" tabindex="-1"> <div class="article__header__text__heading"> <h3 class="article__header__text__title article__header__text__title--4"> <a class="article__header__focusable" href="https://jobs.omterra.com/en_US/jobs/FolderDetail/Mechanical-Designer-Engineering-Training-Acceleration-Reciprocating-Product-Line/308975"> Mechanical Designer – Engineering Training &amp; Acceleration | Reciprocating Product Line </a> </h3> <p class="article__header__text__subtitle article__header__text__location"> Painted Post, New York, United States </p> </div> <div class="article__header__text__icon" aria-label="Toggle details for Mechanical Designer – Engineering Training &amp; Acceleration | Reciprocating Product Line" tabindex="0"></div> </div> </summary> <div class="article__content" id="jobDetail-308975"> <p class="article__header__text__meta"> <span class="article__header__text__meta__item"><strong>Global Job Family:</strong> Engineering</span> <span class="article__header__text__meta__item"><strong>Ref #:</strong> 308975</span> <span class="article__header__text__meta__item"><strong>Date Posted:</strong> 21-Dec-2026</span> </p> <p class="article__header__text__description">A Snapshot of Your DayLaunch your mechanical design career in the GETAP program within the Reciprocating product line. For the first three years, you’ll receive extensive product and portfolio training with annual rotations between Valve Engineering, Product Engineering New Unit, and Product Enginee...</p> </div> </details> <div class="article--result--actions"> <a class="button button--secondary" href="https://job
+## Amneal all=84 matching=11 ok=13 err=[]
+   Director, Maintenance Engineering | Piscataway, NJ, United States | 2026-12-21 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9949
+   Senior Process Engineer - 2nd Shift - Tuesday - Saturday | Brookhaven, NY, United States | 2026-12-18 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9900
+   Manufacturing Product & Packaging Group Lead - Day Shift | Piscataway, NJ, United States | 2026-12-15 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9715
+   Supervisor, Facilities Engineering | Piscataway, NJ, United States | 2026-12-08 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9690
+   Associate Process Engineer - Night Shift | Piscataway, NJ, United States | 2026-12-02 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/8010
+   Manufacturing Product & Packaging Operator II | Piscataway, NJ, United States | 2026-11-30 | https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/9657
+2026-12-23 19:53:10,363 - INFO - Scraping Bristol Bay...
+2026-12-23 19:53:11,092 - INFO - [Wells Enterprises] Found 57 postings
+2026-12-23 19:53:11,093 - INFO - Filter results: kept 8, rejected 49 (keyword), rejected 0 (location)
+2026-12-23 19:53:11,093 - INFO - Within-run dedup: 8 -> 8
 
-######## https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&folderOffset=20 200 https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMod Search jobs at Omterra | Omterra - Careers Marketplace
-LINKS 20
-  Wind Technician - Newkirk, OK => https://jobs.omterra.com/en_US/jobs/FolderDetail/Wind-Technician-Newkirk-OK/308550
-  Manufacturing Technician Bench 3rd Shift M-F 10pm to 6am (P) => https://jobs.omterra.com/en_US/jobs/FolderDetail/Manufacturing-Technician-Bench-3rd-Shift-M-F-10pm-to-6am-P/308988
-  Manufacturing Technician Visual Borescope 2nd Shift M-F 2pm to 10:00pm => https://jobs.omterra.com/en_US/jobs/FolderDetail/Manufacturing-Technician-Visual-Borescope-2nd-Shift-M-F-2pm-to-10-00pm-P/308991
-  Manufacturing Technician Core Blue Light Sun-Thur 10pm to 6am (P) => https://jobs.omterra.com/en_US/jobs/FolderDetail/Manufacturing-Technician-Core-Blue-Light-Sun-Thur-10pm-to-6am-P/308996
-['21 - 40 of 87 results']
+## Wells Enterprises all=57 matching=8 ok=13 err=[]
+   Seasonal Production Operator | Henderson, NV, United States | 2026-12-17 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209887
+   Power & Automation Engineer | Le Mars, IA, United States | 2026-12-10 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209841
+   Project Engineer I | Le Mars, IA, United States | 2026-11-24 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209808
+   Production Operator - DICP | Dunkirk, NY, United States | 2026-11-23 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209804
+   Project Engineer Sr | Le Mars, IA, United States | 2026-11-13 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209700
+   Production Operator - DICP | Dunkirk, NY, United States | 2026-11-12 | https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2209791
+2026-12-23 19:53:11,093 - INFO - Scraping Amazon...
+2026-12-23 19:53:13,018 - INFO - [Vertiv] Found 54 postings
+2026-12-23 19:53:13,019 - INFO - Filter results: kept 3, rejected 51 (keyword), rejected 0 (location)
+2026-12-23 19:53:13,019 - INFO - Within-run dedup: 3 -> 3
 
-######## https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&folderOffset=180 200 https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMod Search jobs at Omterra | Omterra - Careers Marketplace
-LINKS 0
+## Vertiv all=54 matching=3 ok=13 err=[]
+   Production Line Trainer | Lincoln, NE, United States | 2026-12-22 | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293063
+   Global Product Specialist, Power | Delaware, OH, United States | 2026-12-22 | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20287550
+   CNC - Supervisor Production | Austin, TX, United States | 2026-11-03 | https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20285554
+2026-12-23 19:53:13,019 - INFO - Scraping Omterra...
+2026-12-23 19:53:13,650 - INFO - [Mycronic] Found 15 postings
+2026-12-23 19:53:13,651 - INFO - Filter results: kept 3, rejected 12 (keyword), rejected 0 (location)
+2026-12-23 19:53:13,651 - INFO - Within-run dedup: 3 -> 3
 
-['1 - 0 of 87 results']
+## Mycronic all=15 matching=3 ok=13 err=[]
+   Mechanical Engineer III | Tewksbury, Massachusetts, United States | 2026-12-22 | https://ehtv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/964
+   Quality Engineer | Tewksbury, Massachusetts, United States | 2026-11-12 | https://ehtv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/917
+   Manager, R&D Engineering | California, United States | 2026-10-22 | https://ehtv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/902
+2026-12-23 19:53:13,651 - INFO - Scraping Pelican Energy Consultants...
+2026-12-23 19:53:15,883 - INFO - [Pelican Energy Consultants] Found 12 postings
+2026-12-23 19:53:15,883 - INFO - Filter results: kept 1, rejected 11 (keyword), rejected 0 (location)
+2026-12-23 19:53:15,883 - INFO - Within-run dedup: 1 -> 1
 
-KARMA 200
-['job_requisitions', '_paging']
-28 {'_paging': {'offset': 1, 'size': 100, 'total': 28}}
-{"id": 855891075, "has_questionnaire": true, "job_title": "Quality Control Inspector - Body Shop", "location": {"address_line_1": "17100 N Perris Blvd", "country": "USA", "city": "Moreno Valley", "state": "CA", "zip": "92551"}, "base_pay_frequency": "YEAR", "job_categories": ["Manufacturing", "Qaulity ", "Body Shop"], "employee_type": {"id": 227715, "name": "Non-Exempt"}, "job_description": "Quality Control Inspector - Body Shop The Quality Control Inspector \u2013 Body Shop verifies stamped parts, subassemblies, and body-in-white assemblies at incoming, in-line, audit, and end-of-line control points. The inspector ensures that welds and other j...", "reapply_msg": "Thank you for your interest in KARMA AUTOMOTIVE, INC.. Our records indicate that you have already submitted an application for employment. Should your prior experience match our business needs, you will be contacted by a representative of our company.", "knockout_msg": "The goal of the questions that you have just answered is to help determine if this opportunity would be a good match for you and our company. At this time your qualifications do not match any of our positions. Your application will remain active for 30 days. Please do not reapply during this time period, as your application will register in the system as \"Already Applied\". Thank you for your interest in employment with us.", "allow_quick_apply": false, "is_remote_job": false}
-[(855891075, 'Quality Control Inspector - Body Shop'), (855880771, 'Metrology & Quality Technician'), (855870211, 'Body Shop Repair Technician'), (855870210, 'Paint Shop Repair Technician'), (855869248, 'Director, Engineering Program Management'), (855864515, 'Sr. Engineer II - PT Control System & Software'), (855863616, 'Paint Production Robot Operator'), (855854658, 'Sr. Manufacturing Engineer I - Vehicle Electrical Systems'), (855854657, 'Advanced Manufacturing Engineer'), (855845760, 'Engineer I - Quality'), (855836420, 'Technical Specialist - Vehicle Integration & Validation'), (855836419, 'Sr. Technical Specialist – HCU Controls Software & Hardware'), (855836418, 'Technical Specialist - Safety Restraints'), (855836417, 'Sr. Engineer II - Powertrain Systems'), (839092683, 'Principal Engineering Program Manager'), (839086026, 'Vice President, Operations'), (839080900, 'Lead Systems Engineer - ECM Integration'), (839080898, 'Engineer I - Battery Software'), (839080448, 'Principal Engineer – Embedded Systems & Security'), (839066706, 'Welder - Body Shop'), (839064645, 'Equipment & Automation Engineering Technician'), (839058633, 'General Assembly Repair Technician'), (822339986, 'Material Handler - Forklift Operator'), (822339983, 'Body Shop Craftsperson'), (822339982, 'Paint Shop Craftsperson'), (822339981, 'General Assembly Craftsperson'), (822324994, 'Sr. Engineer I - Battery Software'), (721621383, 'Sr. Engineer - ADAS Integration')]
+## Pelican Energy Consultants all=12 matching=1 ok=1 err=[]
+   Mechanical Drafter | Covington, LA | 2026-10-08 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ecaf208-0ecb-4b01-a7fe-60095fa096a4&ccId=9203505775391_3&jobId=92055
+2026-12-23 19:53:15,883 - INFO - Scraping UG2...
+2026-12-23 19:53:22,597 - INFO - [Ford] Found 118 postings
+2026-12-23 19:53:22,600 - INFO - Filter results: kept 38, rejected 80 (keyword), rejected 0 (location)
+2026-12-23 19:53:22,600 - INFO - Within-run dedup: 38 -> 38
 
-######## https://secure3.entertimeonline.com/ta/6119018.careers?lang=en-US 200 https://secure3.entertimeonline.com/ta/6119018.careers?lang=en-US Sign In / Register - Job Candidate Account
-TimeoutError('Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text("Metrology & Quality Technician").first\n')
+## Ford all=118 matching=38 ok=13 err=[]
+   Principal Product & Field Safety Engineer, Ford Energy | United States | 2026-12-23 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74188
+   Manufacturing Engineer - Fluid Fills | Dearborn, MI, United States | 2026-12-23 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75427
+   Calibration HIL Development Engineer | Dearborn, MI, United States | 2026-12-23 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75354
+   Senior Validation Engineer - DCE | Long Beach, CA, United States | 2026-12-22 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72386
+   CAE Model Development and Automation | Allen Park, MI, United States | 2026-12-22 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75071
+   Site Reliability Engineer, CoreOS | Redford, MI, United States | 2026-12-22 | https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73971
+2026-12-23 19:53:22,600 - INFO - Scraping Advics...
+2026-12-23 19:53:25,319 - INFO - [UG2] Found 122 postings
+2026-12-23 19:53:25,326 - INFO - Filter results: kept 1, rejected 121 (keyword), rejected 0 (location)
+2026-12-23 19:53:25,326 - INFO - Within-run dedup: 1 -> 1
 
-######## https://pfcbrakes.com/careers/ 200 https://pfcbrakes.com/careers/ Careers - PFC Brakes
-petitive. We are committed. We have initiative. We have passion.</p> <p>We are a team, always open to new players.</p> <p>If you’re interested in joining our team, please send us your resume along with a clear description of the type of role you want to play.</p> </div> </div> <div class="space-y-6"> <div class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] translate-y-[50px] opacity-0 taos-init !duration-[0ms] !delay-[0ms]" data-taos-offset="100" data-taos-class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] taos:translate-y-[50px] taos:opacity-0 taos-init"> <h3 class="text-xl font-bold uppercase"> CMX machinist 1st shift </h3> <a href="#apply" class="text-primary underline text-lg font-semibold uppercase"> Apply now </a> </div> <div class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] translate-y-[50px] opacity-0 taos-init !duration-[0ms] !delay-[0ms]" data-taos-offset="100" data-taos-class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] taos:translate-y-[50px] taos:opacity-0 taos-init"> <h3 class="text-xl font-bold uppercase"> 1st and 2nd shift machinist </h3> <a href="#apply" class="text-primary underline text-lg font-semibold uppercase"> Apply now </a> </div> <div class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] translate-y-[50px] opacity-0 taos-init !duration-[0ms] !delay-[0ms]" data-taos-offset="100" data-taos-class="flex flex-col md:flex-row justify-center md:justify-between items-center border-b border-gray-200 pb-4 duration-[300ms] taos:translate-y-[50px] taos:opacity-0 taos-init"> <h3 class="text-xl font-bold uppercase"> 1st and 2nd shift manufacturing personnel </h3> <a href="#apply" class="text-primary underline text-lg font-semibold uppercase"> Apply now </a> </div> </div> </div> </section> <section id="apply" class="contact-form relative prose overflow-hidden bg-white py-8 md:py-24 lg:py-30"> <div class="container mx-auto px-4 sm:px-6 lg:px-8 z-10 relative"> <div class="flex lg:flex-row-reverse flex-col-reverse gap-4 lg:gap-32"> <div class="w-full lg:w-3/5 bg-senary p-4 lg:p-14"> <div class="gf_browser_unknown gform_wrapper gform-theme gform-theme--foundation gform-theme--framework gform-theme--orbital" data-form-theme="orbital" data-form-index="0" id="gform_wrapper_2"><style>#gform_wrapper_2[data-form-index="0"].gform-theme{--gf-color-primary: #204ce5;--gf-color-primary-rgb: 32, 76, 229;--gf-color-primary-contrast: #fff;--gf-color-primary-contrast-rgb: 255, 255, 255;--gf-color-primary-darker: #001AB3;--gf-color-primary-lighter: #527EFF;--gf-color-secondary: #fff;--gf-color-secondary-rgb: 255, 255, 255;--gf-color-secondary-contrast: #112337;--gf-color-secondary-contrast-rgb: 17, 35, 55;--gf-color-secondary-darker: #F5F5F5;--gf-color-secondary-lighter: #FFFFFF;--gf-color-out-ctrl-light: rgba(17, 35, 55, 0.1);--gf-color-out-ctrl-light-rgb: 17, 35, 55;--gf-color-out-ctrl-light-darker: rgba(104, 110, 119, 0.35);--gf-color-out-ctrl-light-lighter: #F5F5F5;--gf-color-out-ctrl-dark: #585e6a;--gf-color-out-ctrl-dark-rgb: 88, 94, 106;--gf-color-out-ctrl-dark-darker: #112337;--gf-color-out-ctrl
+## UG2 all=122 matching=1 ok=2 err=[]
+   New Hire Onboarding Specialist | Boston, MA, USA | 2026-12-22 | https://myjobs.adp.com/ug2/cx/job-details?reqId=5001244807000
+2026-12-23 19:53:25,327 - INFO - Scraping Modineer...
+2026-12-23 19:53:26,214 - INFO - [Bristol Bay] Found 37 postings
+2026-12-23 19:53:26,215 - INFO - Filter results: kept 2, rejected 35 (keyword), rejected 0 (location)
+2026-12-23 19:53:26,215 - INFO - Within-run dedup: 2 -> 2
 
-######## https://careers.cisco.com/global/en/search-results?keywords=mechanical 200 https://careers.cisco.com/global/en/search-results?keywords=mechanical mechanical Job Openings - Cisco Careers
-LINKS 10
-  Hardware Engineering Technical Leader => https://careers.cisco.com/global/en/job/2013529/Hardware-Engineering-Technical-Leader
-  Senior Photonics Packaging Engineer - Acacia (Hybrid) => https://careers.cisco.com/global/en/job/2030641/Senior-Photonics-Packaging-Engineer-Acacia-Hybrid
-  Hardware Engineering Leader, Acacia => https://careers.cisco.com/global/en/job/2030145/Hardware-Engineering-Leader-Acacia
-  Senior Mechanical Engineer- (Hybrid) => https://careers.cisco.com/global/en/job/2027291/Senior-Mechanical-Engineer-Hybrid
-  Hardware (Power) Engineering Technical Leader => https://careers.cisco.com/global/en/job/2032353/Hardware-Power-Engineering-Technical-Leader
-  Manufacturing Quality Engineering Technical Leader => https://careers.cisco.com/global/en/job/2030128/Manufacturing-Quality-Engineering-Technical-Leader
-  Mechanical Engineer => https://careers.cisco.com/global/en/job/2031910/Mechanical-Engineer
-  Mechanical Engineer => https://careers.cisco.com/global/en/job/2026962/Mechanical-Engineer
-  Mechanical Engineer => https://careers.cisco.com/global/en/job/2026991/Mechanical-Engineer
-  Mechanical Product Engineer => https://careers.cisco.com/global/en/job/2016655/Mechanical-Product-Engineer
+## Bristol Bay all=37 matching=2 ok=3 err=[]
+   Mechanical Design Engineer Req# 6940 | N/A |  | https://jobs.dayforcehcm.com/en-US/bbch/BBCHCANDIDATEPORTAL/jobs/29747
+   Structural Engineer Req# 6894 | N/A |  | https://jobs.dayforcehcm.com/en-US/bbch/BBCHCANDIDATEPORTAL/jobs/28801
+2026-12-23 19:53:26,215 - INFO - Scraping Cisco...
+2026-12-23 19:53:29,600 - INFO - [Modineer] Found 47 postings
+2026-12-23 19:53:29,602 - INFO - Filter results: kept 15, rejected 32 (keyword), rejected 0 (location)
+2026-12-23 19:53:29,602 - INFO - Within-run dedup: 15 -> 15
 
-######## https://careers.cisco.com/global/en/search-results?keywords=mechanical&from=10&s=1 200 https://careers.cisco.com/global/en/search-results?keywords=mechanical&from=10&s=1 mechanical Job Openings - Cisco Careers
-LINKS 10
-  Mechanical Engineering Technical Leader => https://careers.cisco.com/global/en/job/2032028/Mechanical-Engineering-Technical-Leader
-  Mechanical Engineering Technical Leader => https://careers.cisco.com/global/en/job/2017582/Mechanical-Engineering-Technical-Leader
-  Mechanical Engineering Technical Leader | Datacenter, Telecom => https://careers.cisco.com/global/en/job/2017930/Mechanical-Engineering-Technical-Leader-Datacenter-Telecom
-  Thermal & Mechanical Technical Architect | Datacenter, Telecom (15+ Yr => https://careers.cisco.com/global/en/job/2017953/Thermal-Mechanical-Technical-Architect-Datacenter-Telecom-15-Yrs
-  AI Networking Hardware-Mechanical Technical Leader => https://careers.cisco.com/global/en/job/2026895/AI-Networking-Hardware-Mechanical-Technical-Leader
-  Sourcing Commodity Manager => https://careers.cisco.com/global/en/job/2029456/Sourcing-Commodity-Manager
-  Senior Thermal Engineering Technical Leader => https://careers.cisco.com/global/en/job/2017141/Senior-Thermal-Engineering-Technical-Leader
-  PCB Layout Engineer- Cisco Silicon One => https://careers.cisco.com/global/en/job/2029953/PCB-Layout-Engineer-Cisco-Silicon-One
-  Senior Component Engineer - Interconnect & Connector Components => https://careers.cisco.com/global/en/job/2018306/Senior-Component-Engineer-Interconnect-Connector-Components
-  Senior Component Engineer - Interconnect & Connector Components => https://careers.cisco.com/global/en/job/2016730/Senior-Component-Engineer-Interconnect-Connector-Components
-CISCO API 200
-28 28
-{"ml_skills": ["connector design", "system-level integration", "pcb attach technologies", "mechanical engineering", "electrical design", "signal integrity", "tolerance analysis", "plating", "validation testing", "materials selection", "fabrication methods", "leadership", "supplier relationship management", "quality control", "mentoring", "continuous improvement", "design of experiments", "fmea", "8d / corrective action", "cause-and-effect analysis", "thermal management", "liquid cooling", "test", "failure analysis", "pcb/pcba fabrication", "connector assembly techniques", "high-speed cable assemblies", "manufacturing"], "type": "Full time", "descriptionTeaser": "Take on the role of Hardware Engineering Technical Leader, driving the development and qualification of high-speed interconnect components for Cisco products. Lead multidisciplinary teams, mentor engineers, and ensure product quality through advanced design and system integration. Ideal for experienced engineers with a strong background in electromechanical and connector design.", "state": "California", "siteType": "external", "RemoteType": "Hybrid", "multi_category": ["Product and Engineering"], "reqId": "2013529", "city": "San Jose", "latitude": "37.33939", "multi_location": ["San Jose, California, United States of America", "Austin, Texas, United States of America", "Research Triangle Park, North Carolina, United States of America"], "address": "., San Jose, CA 95134, United States of America", "applyUrl": "https:/
-[('Hardware Engineering Technical Leader', '2026-11-02T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Senior Photonics Packaging Engineer - Acacia (Hybrid)', '2026-11-21T00:00:00.000+0000', 'Holmdel, New Jersey, United States of America'), ('Hardware Engineering Leader, Acacia', '2026-11-30T00:00:00.000+0000', 'Maynard, Massachusetts, United States of America'), ('Senior Mechanical Engineer- (Hybrid)', '2026-12-03T00:00:00.000+0000', 'Austin, Texas, United States of America'), ('Hardware (Power) Engineering Technical Leader', '2026-12-02T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Mechanical Engineering Technical Leader', '2026-12-01T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Mechanical Engineering Technical Leader', '2026-09-22T00:00:00.000+0000', 'San Jose, California, United States of America'), ('AI Networking Hardware-Mechanical Technical Leader', '2026-11-30T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Sourcing Commodity Manager', '2026-11-10T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Senior Thermal Engineering Technical Leader', '2026-11-30T00:00:00.000+0000', 'San Jose, California, United States of America'), ('Senior Hardware Board Design Engineer - High-Speed', '2026-10-20T00:00:00.000+0000', 'Milpitas, California, United States of America'), ('HW Engineer', '2026-03-26T00:00:00.000+0000', 'San Jose, California, United States of America')]
+## Modineer all=47 matching=15 ok=3 err=[]
+   Plant 10 - General Production - 2nd Shift | N/A | 2026-12-16 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92019
+   General Production - 2nd Shift | Elkhart, IN | 2026-12-07 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92020
+   Plant 10 - General Production - 3rd Shift | N/A | 2026-11-11 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92020
+   Plant 10 - General Production - 1st Shift | N/A | 2026-11-05 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92019
+   Production Supervisor | Aiken, SC | 2026-10-30 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92020
+   General Production - 1st Shift | Elkhart, IN | 2026-10-14 | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=582157cb-34cb-4bca-8237-ec7c1f3fd8d1&ccId=19000101_000001&jobId=92020
+2026-12-23 19:53:29,602 - INFO - Scraping Karma Automotive...
+2026-12-23 19:53:29,813 - INFO - [Advics] Found 26 postings
+2026-12-23 19:53:29,814 - INFO - Filter results: kept 6, rejected 20 (keyword), rejected 0 (location)
+2026-12-23 19:53:29,814 - INFO - Within-run dedup: 6 -> 6
 
-######## https://atoz.amazon/en-us/jobs/search?q=mechanical&sort=RECENT&filters=%5B%7B%22filterName%22%3A%22country%22%2C%22filterValues%22%3A%5B%22USA%22%5D%7D%5D&page=2 200 https://atoz.amazon/en-us/jobs/search?q=mechanical&sort=RECENT&filters=%5B%7B%22filterName%22%3A%22country%22%2C%22filte Amazon A to Z
-LINKS 8
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634190
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634179
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634192
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634189
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634188
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634187
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634185
-  Engineering Operation Technician => https://atoz.amazon/en-us/jobs/job/10634184
-<div data-test-component="StencilReactRow" class="css-vn2o3i el67hw60"><span style="flex: 1 1 0%; min-width: 0px;"><a data-test-component="StencilLink" href="/en-us/jobs/job/10634190" class="e14r8j250 css-1flr9nt">Engineering Operation Technician</a></span><span class="css-1d03b3v"><button data-test-component="StencilReactButton" aria-label="Save job Engineering Operation Technician" aria-expanded="false" aria-haspopup="true" type="button" class="e4s17lp0 css-l9wffy"><svg width="20px" height="20px" xmlns="http://www.w3.org/2000/svg" class="css-1l2y9t1" focusable="false" aria-hidden="true" data-test-component="StencilIconBookmarkSmall"><path fill-rule="evenodd" clip-rule="evenodd" d="M3 2C3 1.44772 3.44772 1 4 1H16C16.5523 1 17 1.44772 17 2V18C17 18.388 16.7755 18.741 16.4242 18.9056C16.0728 19.0702 15.6579 19.0166 15.3598 18.7682L10 14.3017L4.64018 18.7682C4.3421 19.0166 3.92723 19.0702 3.57584 18.9056C3.22446 18.741 3 18.388 3 18V2ZM5 3V15.865L9.35982 12.2318C9.73066 11.9227 10.2693 11.9227 10.6402 12.2318L15 15.865V3H5Z" fill="currentColor"></path></svg><div class="css-97o0c6 ed2f4l90">Save job Engineering Operation Technician</div></button><div class="css-1niuf7m e142opnv0" style="position: absolute; left: 0px; top: 0px;"></div><span role="status" aria-live="polite" class="css-1yjfidh"></span></span></div>
+## Advics all=26 matching=6 ok=1 err=[]
+   Mechanical Engineer | LaGrange, GA, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001230837306
+   Spring Machine Operator | LaGrange, GA, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001228537206
+   Production Operator | Lebanon, OH, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001171527400
+   Quality Engineer | Lebanon, OH, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001202452900
+   Manufacturing Process Engineer | LaGrange, GA, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001188107606
+   Manufacturing Engineer | Lebanon, OH, USA | None | https://myjobs.adp.com/advicscareers/cx/job-details?reqId=5001101338400
+2026-12-23 19:53:29,814 - INFO - Scraping Davies Engineering Group...
+2026-12-23 19:53:30,949 - INFO - [Karma Automotive] Found 28 postings
+2026-12-23 19:53:30,950 - INFO - Filter results: kept 4, rejected 24 (keyword), rejected 0 (location)
+2026-12-23 19:53:30,950 - INFO - Within-run dedup: 4 -> 4
+
+## Karma Automotive all=28 matching=4 ok=1 err=[]
+   Paint Production Robot Operator | Moreno Valley, CA, USA | None | https://secure3.entertimeonline.com/ta/6119018.careers?ShowJob=855863616
+   Advanced Manufacturing Engineer | Moreno Valley, CA, USA | None | https://secure3.entertimeonline.com/ta/6119018.careers?ShowJob=855854657
+   Lead Systems Engineer - ECM Integration | Irvine, CA, USA | None | https://secure3.entertimeonline.com/ta/6119018.careers?ShowJob=839080900
+   Equipment & Automation Engineering Technician | Moreno Valley, CA, USA | None | https://secure3.entertimeonline.com/ta/6119018.careers?ShowJob=839064645
+2026-12-23 19:53:30,950 - INFO - Scraping Bandit Industries...
+2026-12-23 19:53:30,978 - INFO - [Davies Engineering Group] Found 7 postings
+2026-12-23 19:53:30,979 - INFO - Filter results: kept 2, rejected 5 (keyword), rejected 0 (location)
+2026-12-23 19:53:30,979 - INFO - Within-run dedup: 2 -> 2
+
+## Davies Engineering Group all=7 matching=2 ok=1 err=[]
+   Mechanical Engineer | N/A | None | https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a7883a8a1f5f44e01a237361e505603&source=&lan
+   Senior Structural Engineer | N/A | None | https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d09f8b93be019fa434e4390702&id=8a7887a1a2397e2501a28a53825037ec&source=&lan
+2026-12-23 19:53:30,979 - INFO - Scraping PFC Brakes...
+2026-12-23 19:53:32,089 - INFO - [PFC Brakes] Found 3 postings
+2026-12-23 19:53:32,090 - INFO - Filter results: kept 0, rejected 3 (keyword), rejected 0 (location)
+2026-12-23 19:53:32,090 - INFO - Within-run dedup: 0 -> 0
+
+## PFC Brakes all=3 matching=0 ok=1 err=[]
+   CMX machinist 1st shift | N/A | None | https://pfcbrakes.com/careers/#cmx-machinist-1st-shift
+   1st and 2nd shift machinist | N/A | None | https://pfcbrakes.com/careers/#1st-and-2nd-shift-machinist
+   1st and 2nd shift manufacturing personnel | N/A | None | https://pfcbrakes.com/careers/#1st-and-2nd-shift-manufacturing-personnel
+2026-12-23 19:53:32,113 - INFO - [Bandit Industries] Found 13 postings
+2026-12-23 19:53:32,114 - INFO - Filter results: kept 1, rejected 12 (keyword), rejected 0 (location)
+2026-12-23 19:53:32,114 - INFO - Within-run dedup: 1 -> 1
+
+## Bandit Industries all=13 matching=1 ok=1 err=[]
+   Systems Engineer | N/A | None | https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d06ad77017016ae5d5c083191d&id=8a78859fa2397f4601a2515dda455c38&source=&lan
+2026-12-23 19:53:32,591 - INFO - [Cisco] Found 413 postings
+2026-12-23 19:53:32,599 - INFO - Filter results: kept 89, rejected 324 (keyword), rejected 0 (location)
+2026-12-23 19:53:32,599 - INFO - Within-run dedup: 89 -> 89
+
+## Cisco all=413 matching=89 ok=5 err=[]
+   Technical Leader, SRE/Go development | San Francisco, California, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2025037
+   Senior Engineering Product Manager (SecOps) | Research Triangle Park, North Carolina, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2031417
+   Quality Engineer | Austin, Texas, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2031856
+   Hardware Engineering Technical Leader | San Jose, California, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2027609
+   Photonic Test Engineer | Carlsbad, California, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2008454
+   Product Designer, Wireless Networking | San Francisco, California, United States of America | 2026-12-22 | https://careers.cisco.com/global/en/job/2032414
+2026-12-23 19:53:57,717 - INFO - [Omterra] Found 87 postings
+2026-12-23 19:53:57,720 - INFO - Filter results: kept 11, rejected 76 (keyword), rejected 0 (location)
+2026-12-23 19:53:57,720 - INFO - Within-run dedup: 11 -> 11
+
+## Omterra all=87 matching=11 ok=6 err=[]
+   Mechanical Designer – Engineering Training & Acceleration | Reciprocating P | Painted Post, New York, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Mechanical-Designer-Engineering-Training-Acceleration-Reciprocating-Product-Line/308975
+   Mechanical Engineer – GETAP, Engineering Training & Acceleration Program |  | Painted Post, New York, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Mechanical-Engineer-GETAP-Engineering-Training-Acceleration-Program-Reciprocating-Product-Line/309749
+   Production Supervisor -1st SHIFT, Weekdays (Mon-Thurs. 5:00AM - 3:30PM) | Fort Payne, Alabama, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Production-Supervisor-1st-SHIFT-Weekdays-Mon-Thurs-5-00AM-3-30PM/309527
+   Production Technician | Orlando, Florida, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Production-Technician/305421
+   Wind Technician - Newkirk, OK | Medford, Oklahoma, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Wind-Technician-Newkirk-OK/308550
+   Manufacturing Engineer | Fort Payne, Alabama, United States |  | https://jobs.omterra.com/en_US/jobs/FolderDetail/Manufacturing-Engineer/308680
+2026-12-23 19:53:58,627 - INFO - [Amazon] Found 80 postings
+2026-12-23 19:53:58,630 - INFO - Filter results: kept 29, rejected 51 (keyword), rejected 0 (location)
+2026-12-23 19:53:58,630 - INFO - Within-run dedup: 29 -> 29
+
+## Amazon all=80 matching=29 ok=10 err=[]
+   Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636953
+   Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636908
+   Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636904
+   Senior Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636324
+   Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636252
+   Mechatronics & Robotics Technician | N/A |  | https://atoz.amazon/en-us/jobs/job/10636251
+LINKCHECK 200 https://careers.cisco.com/global/en/job/2031910/Mechanical-Engineer Mechanical Engineer in Bangalore, India | Product and Engineering - Cisco Careers Skip to main content Careers Home Why Work Here Who We Hire Where We Work How We Hire Saved jobs (0) Global Login - Our OOO is on! ✨ Apply 24/7, and we’ll be in touch once we're back from holiday recharge on January 4. Mechanical Engineer Location: Bangalore, India Category: Product and Engineering Job ID: 2031910 undefined: Hybrid Save job Apply Now Share Job Description Meet the Team The Product Operations team plays a meaningful role in delivering Cisco’s next-generation hardware products on 
+LINKCHECK 200 https://secure3.entertimeonline.com/ta/6119018.careers?ShowJob=855854657&lang=en-US 6119018:Career Search Skip to Main Content Log in Advanced Manufacturing Engineer Show All Jobs Apply Show Map Location 17100 N Perris Blvd, Moreno Valley, CA, 92551, United States Job Category Engineering, Manufacturing Industry Automotive Employee Type Exempt Description Advanced Manufacturing Engineer The Advanced Manufacturing Engineer (AME) will be responsible for designing new process and manufacturing lines for current and future production and will oversee and manage projects with Karma’s contract manufacturi
+DATECHECK yesterday counts as recent? False
+2026-12-23 19:54:17,033 - INFO - Starting 116 scrapers...
+2026-12-23 19:54:17,035 - INFO - Scraping Stanley Black & Decker...
+2026-12-23 19:54:17,036 - INFO - Scraping Bose...
+2026-12-23 19:54:17,036 - INFO - Scraping Hargrove EPC...
+2026-12-23 19:54:17,036 - INFO - Scraping NVIDIA...
+2026-12-23 19:54:17,036 - INFO - Scraping Xylem...
+2026-12-23 19:54:26,309 - INFO - [Bose] Found 0 postings
+2026-12-23 19:54:26,310 - INFO - Scraping Nidec...
+2026-12-23 19:54:26,594 - INFO - [Hargrove EPC] Found 1 postings
+2026-12-23 19:54:26,595 - INFO - Scraping ResMed...
+2026-12-23 19:54:33,164 - INFO - [Xylem] Found 0 postings
+2026-12-23 19:54:33,165 - INFO - Scraping Taylor...
+2026-12-23 19:54:33,638 - INFO - [Stanley Black & Decker] Found 2 postings
+2026-12-23 19:54:33,638 - INFO - Scraping Terex...
+2026-12-23 19:54:40,601 - INFO - [ResMed] Found 1 postings
+2026-12-23 19:54:40,602 - INFO - Scraping STV Inc...
+2026-12-23 19:54:41,649 - INFO - [NVIDIA] Found 2 postings
+2026-12-23 19:54:41,649 - INFO - Scraping Calista/Yulista...
+2026-12-23 19:54:41,829 - INFO - [Nidec] Found 0 postings
+2026-12-23 19:54:41,830 - INFO - Scraping Insulet...
+2026-12-23 19:54:42,389 - INFO - [Taylor] Found 2 postings
+2026-12-23 19:54:42,390 - INFO - Scraping SharkNinja...
+2026-12-23 19:54:43,773 - INFO - [SharkNinja] Found 3 postings
+2026-12-23 19:54:43,774 - INFO - Scraping Axon...
+2026-12-23 19:54:45,055 - INFO - [Axon] Found 5 postings
+2026-12-23 19:54:45,056 - INFO - Scraping Neuralink...
+2026-12-23 19:54:45,239 - INFO - [Terex] Found 1 postings
+2026-12-23 19:54:45,239 - INFO - Scraping Scout Motors...
+2026-12-23 19:54:46,157 - INFO - [Neuralink] Found 0 postings
+2026-12-23 19:54:46,157 - INFO - Scraping DLR Group...
+2026-12-23 19:54:46,419 - INFO - [Scout Motors] Found 0 postings
+2026-12-23 19:54:46,419 - INFO - Scraping Rugged Robotics...
+2026-12-23 19:54:47,479 - INFO - [Rugged Robotics] Found 0 postings
+2026-12-23 19:54:47,479 - INFO - Scraping Fellow Products...
+2026-12-23 19:54:47,682 - INFO - [DLR Group] Found 0 postings
+2026-12-23 19:54:47,682 - INFO - Scraping Salient Motion...
+2026-12-23 19:54:48,528 - WARNING - [Fellow Products] HTTP 404
+2026-12-23 19:54:48,528 - INFO - [Fellow Products] Found 0 postings
+2026-12-23 19:54:48,529 - INFO - Scraping Amperesand...
+2026-12-23 19:54:48,777 - INFO - [Salient Motion] Found 0 postings
+2026-12-23 19:54:48,777 - INFO - Scraping Figure...
+2026-12-23 19:54:49,637 - INFO - [Amperesand] Found 1 postings
+2026-12-23 19:54:49,637 - INFO - Scraping DMC Engineering...
+2026-12-23 19:54:49,860 - INFO - [Figure] Found 0 postings
+2026-12-23 19:54:49,860 - INFO - Scraping Vast...
+2026-12-23 19:54:50,011 - INFO - [Calista/Yulista] Found 0 postings
+2026-12-23 19:54:50,011 - INFO - Scraping Zipline...
+2026-12-23 19:54:50,701 - INFO - [DMC Engineering] Found 0 postings
+2026-12-23 19:54:50,702 - INFO - Scraping BlackSea Technologies (AEVEX)...
+2026-12-23 19:54:50,999 - INFO - [Vast] Found 0 postings
+2026-12-23 19:54:51,000 - INFO - Scraping Ford...
+2026-12-23 19:54:51,147 - INFO - [Zipline] Found 0 postings
+2026-12-23 19:54:51,147 - INFO - Scraping Nokia...
+2026-12-23 19:54:51,791 - INFO - [BlackSea Technologies (AEVEX)] Found 0 postings
+2026-12-23 19:54:51,792 - INFO - Scraping Centrus Energy...
+2026-12-23 19:54:52,986 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:54:54,420 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:54:54,440 - INFO - [STV Inc] Found 0 postings
+2026-12-23 19:54:54,441 - INFO - Scraping EPTA Refrigeration...
+2026-12-23 19:54:55,396 - INFO - [Insulet] Found 0 postings
+2026-12-23 19:54:55,396 - INFO - Scraping Vertiv...
+2026-12-23 19:54:55,815 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:54:57,225 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:54:58,637 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:00,038 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:01,446 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:02,841 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:04,243 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:05,650 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:07,051 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:08,390 - INFO - [Centrus Energy] Found 0 postings
+2026-12-23 19:55:08,391 - INFO - Scraping Amneal...
+2026-12-23 19:55:08,489 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:09,917 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 19:55:09,918 - INFO - [Nokia] Found 0 postings
+2026-12-23 19:55:09,918 - INFO - Scraping Wells Enterprises...
+2026-12-23 19:55:22,355 - ERROR - [Ford] JSON error: 
+2026-12-23 19:55:44,224 - INFO - [Wells Enterprises] Found 0 postings
+2026-12-23 19:55:44,224 - INFO - Scraping Mycronic...
+2026-12-23 19:55:46,801 - INFO - [Amneal] Found 0 postings
+2026-12-23 19:55:46,802 - INFO - Scraping SSOE Group...
+2026-12-23 19:55:47,947 - ERROR - [SSOE Group] Error fetching https://careers-ssoe.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-ssoe.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 19:55:47,947 - INFO - [SSOE Group] Found 0 postings
+2026-12-23 19:55:47,947 - INFO - Scraping Marvin...
+2026-12-23 19:55:49,123 - ERROR - [Marvin] Error fetching https://careers-marvin.icims.com/jobs/search?searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-marvin.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 19:55:49,123 - INFO - [Marvin] Found 0 postings
+2026-12-23 19:55:49,123 - INFO - Scraping EMCOR Group...
+2026-12-23 19:55:50,373 - ERROR - [EMCOR Group] Error fetching https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-emcorgroup.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 19:55:50,373 - INFO - [EMCOR Group] Found 0 postings
+2026-12-23 19:55:50,373 - INFO - Scraping Mariana Minerals...
+2026-12-23 19:55:51,089 - INFO - [EPTA Refrigeration] Found 0 postings
+2026-12-23 19:55:51,089 - INFO - Scraping Matic Robots...
+2026-12-23 19:55:51,455 - INFO - [Mariana Minerals] Found 10 postings
+2026-12-23 19:55:51,455 - INFO - Scraping Dyno Nobel...
+2026-12-23 19:55:52,130 - INFO - [Matic Robots] Found 8 postings
+2026-12-23 19:55:52,130 - INFO - Scraping AMETEK...
+2026-12-23 19:55:52,835 - INFO - [Dyno Nobel] Found 0 postings
+2026-12-23 19:55:52,835 - INFO - Scraping BD...
+2026-12-23 19:56:13,601 - INFO - [BD] Found 2 postings
+2026-12-23 19:56:13,601 - INFO - Scraping Tenneco...
+2026-12-23 19:56:16,064 - INFO - [Mycronic] Found 0 postings
+2026-12-23 19:56:16,064 - INFO - Scraping Danfoss...
+2026-12-23 19:56:23,535 - INFO - [AMETEK] Found 74 postings
+2026-12-23 19:56:23,536 - INFO - Scraping ASSA ABLOY...
+2026-12-23 19:56:31,851 - INFO - [Danfoss] Found 0 postings
+2026-12-23 19:56:31,852 - INFO - Scraping Schaeffler...
+2026-12-23 19:56:35,036 - INFO - [Tenneco] Found 8 postings
+2026-12-23 19:56:35,036 - INFO - Scraping ATS Automation...
+2026-12-23 19:57:02,603 - INFO - [ATS Automation] Found 14 postings
+2026-12-23 19:57:02,603 - INFO - Scraping Fresenius Medical Care...
+2026-12-23 19:57:03,722 - INFO - [ASSA ABLOY] Found 54 postings
+2026-12-23 19:57:03,722 - INFO - Scraping Sloan Valve...
+2026-12-23 19:57:03,775 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:04,850 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=mechanical&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:05,919 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=engineer&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:07,044 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=design&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:08,135 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=hardware&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:09,196 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=manufacturing&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:10,256 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=equipment&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:11,324 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=cell&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:12,468 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=quality&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:13,552 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=grad&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:14,657 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=2027&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:15,724 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=career&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:16,782 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=early&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:16,783 - INFO - [Fresenius Medical Care] Found 0 postings
+2026-12-23 19:57:16,783 - INFO - Scraping Dana Inc...
+2026-12-23 19:57:18,129 - INFO - [Sloan Valve] Found 0 postings
+2026-12-23 19:57:18,130 - INFO - Scraping AECOM...
+2026-12-23 19:57:19,485 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:20,817 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=mechanical&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:21,939 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=engineer&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:23,028 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=design&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:24,310 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=hardware&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:25,405 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=manufacturing&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:26,560 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=equipment&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:27,653 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=cell&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:28,790 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=quality&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:30,033 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=grad&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:31,119 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=2027&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:32,220 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=career&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:33,313 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=early&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 19:57:33,313 - INFO - [AECOM] Found 0 postings
+2026-12-23 19:57:33,313 - INFO - Scraping Landis+Gyr...
+2026-12-23 19:57:35,391 - INFO - [Schaeffler] Found 92 postings
+2026-12-23 19:57:35,392 - INFO - Scraping Lincoln Electric...
+2026-12-23 19:57:38,866 - INFO - [Dana Inc] Found 17 postings
+2026-12-23 19:57:38,866 - INFO - Scraping Bendix (Knorr-Bremse)...
+2026-12-23 19:57:50,368 - INFO - [Landis+Gyr] Found 0 postings
+2026-12-23 19:57:50,368 - INFO - Scraping Tesla...
+2026-12-23 19:57:50,601 - INFO - [Tesla] Found 0 postings
+2026-12-23 19:57:50,601 - INFO - Scraping Apple...
+2026-12-23 19:57:51,022 - WARNING - [Ford] Timed out
+2026-12-23 19:57:51,022 - INFO - Scraping AMD...
+2026-12-23 19:57:53,179 - INFO - [Bendix (Knorr-Bremse)] Found 0 postings
+2026-12-23 19:57:53,179 - INFO - Scraping ASML...
+2026-12-23 19:57:55,397 - WARNING - [Vertiv] Timed out
+2026-12-23 19:57:55,397 - INFO - Scraping Altec...
+2026-12-23 19:57:55,652 - INFO - [Altec] Found 0 postings
+2026-12-23 19:57:55,652 - INFO - Scraping Cummins...
+2026-12-23 19:58:04,044 - INFO - [Apple] Found 2 postings
+2026-12-23 19:58:04,044 - INFO - Scraping Veeco...
+2026-12-23 19:58:04,685 - INFO - [Lincoln Electric] Found 21 postings
+2026-12-23 19:58:04,685 - INFO - Scraping HARMAN...
+2026-12-23 19:58:06,295 - INFO - [ASML] Found 21 postings
+2026-12-23 19:58:06,295 - INFO - Scraping Hyundai...
+2026-12-23 19:58:11,070 - INFO - [Cummins] Found 6 postings
+2026-12-23 19:58:11,070 - INFO - Scraping Siemens Energy...
+2026-12-23 19:58:15,035 - INFO - [Veeco] Found 0 postings
+2026-12-23 19:58:15,035 - INFO - Scraping Atlas Copco...
+2026-12-23 19:58:17,253 - INFO - [Hyundai] Found 0 postings
+2026-12-23 19:58:17,254 - INFO - Scraping Applied Materials...
+2026-12-23 19:58:21,479 - INFO - [HARMAN] Found 1 postings
+2026-12-23 19:58:21,479 - INFO - Scraping The Boring Company...
+2026-12-23 19:58:26,728 - INFO - [Siemens Energy] Found 1 postings
+2026-12-23 19:58:26,728 - INFO - Scraping Volvo Group...
+2026-12-23 19:58:29,730 - INFO - [Atlas Copco] Found 3 postings
+2026-12-23 19:58:29,730 - INFO - Scraping ams-OSRAM...
+2026-12-23 19:58:30,967 - INFO - [Applied Materials] Found 1 postings
+2026-12-23 19:58:30,968 - INFO - Scraping ZF Group...
+2026-12-23 19:58:31,990 - INFO - [The Boring Company] Found 16 postings
+2026-12-23 19:58:31,990 - INFO - Scraping ChargePoint...
+2026-12-23 19:58:36,058 - WARNING - [AMD] page 1 nav error: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&limit=100", waiting until "domcontentloaded"
+
+2026-12-23 19:58:36,070 - INFO - [AMD] Found 0 postings
+2026-12-23 19:58:36,070 - INFO - Scraping Agility Robotics...
+2026-12-23 19:59:23,438 - INFO - [ams-OSRAM] Found 2 postings
+2026-12-23 19:59:23,438 - INFO - Scraping Formlabs...
+2026-12-23 19:59:24,355 - INFO - [ZF Group] Found 0 postings
+2026-12-23 19:59:24,355 - INFO - Scraping Skyryse...
+2026-12-23 20:00:09,862 - INFO - [Volvo Group] Found 11 postings
+2026-12-23 20:00:09,869 - INFO - Scraping Lunar Energy...
+2026-12-23 20:00:09,874 - INFO - [Agility Robotics] Found 0 postings
+2026-12-23 20:00:09,874 - INFO - Scraping Fortive...
+2026-12-23 20:00:13,896 - INFO - [ChargePoint] Found 0 postings
+2026-12-23 20:00:13,896 - INFO - Scraping Brunswick...
+2026-12-23 20:00:18,539 - INFO - [Formlabs] Found 56 postings
+2026-12-23 20:00:18,540 - INFO - Scraping ITW...
+2026-12-23 20:00:20,359 - INFO - [Skyryse] Found 0 postings
+2026-12-23 20:00:20,359 - INFO - Scraping WSP...
+2026-12-23 20:00:20,651 - INFO - [WSP] Found 0 postings
+2026-12-23 20:00:20,652 - INFO - Scraping Addium...
+2026-12-23 20:00:21,062 - INFO - [Lunar Energy] Found 0 postings
+2026-12-23 20:00:21,062 - INFO - Scraping Vantedge Medical...
+2026-12-23 20:00:24,076 - INFO - [Fortive] Found 3 postings
+2026-12-23 20:00:24,077 - INFO - Scraping Halo Industries...
+2026-12-23 20:00:30,794 - INFO - [Brunswick] Found 3 postings
+2026-12-23 20:00:30,795 - INFO - Scraping ProMach...
+2026-12-23 20:00:32,344 - INFO - [Addium] Found 0 postings
+2026-12-23 20:00:32,344 - INFO - Scraping CIRTEC Medical...
+2026-12-23 20:00:32,548 - INFO - [CIRTEC Medical] Found 0 postings
+2026-12-23 20:00:32,548 - INFO - Scraping Amperesand.io...
+2026-12-23 20:00:32,934 - INFO - [Vantedge Medical] Found 9 postings
+2026-12-23 20:00:32,934 - INFO - Scraping Legence...
+2026-12-23 20:00:34,849 - INFO - [Halo Industries] Found 0 postings
+2026-12-23 20:00:34,849 - INFO - Scraping Clark Nexsen...
+2026-12-23 20:00:36,608 - INFO - [ITW] Found 1 postings
+2026-12-23 20:00:36,608 - INFO - Scraping Manitou Group...
+2026-12-23 20:00:43,803 - INFO - [Amperesand.io] Found 0 postings
+2026-12-23 20:00:43,804 - INFO - Scraping ASM International...
+2026-12-23 20:00:44,159 - INFO - [Legence] Found 1 postings
+2026-12-23 20:00:44,159 - INFO - Scraping Lonza...
+2026-12-23 20:00:45,583 - INFO - [Clark Nexsen] Found 1 postings
+2026-12-23 20:00:45,583 - INFO - Scraping Rep Fitness...
+2026-12-23 20:00:51,419 - INFO - [Manitou Group] Found 1 postings
+2026-12-23 20:00:51,419 - INFO - Scraping Standard Subsea...
+2026-12-23 20:00:55,372 - INFO - [ASM International] Found 0 postings
+2026-12-23 20:00:55,372 - INFO - Scraping Shinkei...
+2026-12-23 20:00:57,884 - INFO - [Lonza] Found 0 postings
+2026-12-23 20:00:57,884 - INFO - Scraping Modine...
+2026-12-23 20:01:02,280 - INFO - [Standard Subsea] Found 0 postings
+2026-12-23 20:01:02,280 - INFO - Scraping Jordan & Skala Engineers...
+2026-12-23 20:01:02,685 - INFO - [Rep Fitness] Found 0 postings
+2026-12-23 20:01:02,686 - INFO - Scraping JTEKT North America...
+2026-12-23 20:01:07,474 - INFO - [Shinkei] Found 3 postings
+2026-12-23 20:01:07,478 - INFO - Scraping AprilAire...
+2026-12-23 20:01:11,077 - INFO - [Modine] Found 0 postings
+2026-12-23 20:01:11,077 - INFO - Scraping EwingCole...
+2026-12-23 20:01:15,623 - INFO - [Jordan & Skala Engineers] Found 2 postings
+2026-12-23 20:01:15,623 - INFO - Scraping Linewise...
+2026-12-23 20:01:19,093 - INFO - [ProMach] Found 0 postings
+2026-12-23 20:01:19,093 - INFO - Scraping Bosch...
+2026-12-23 20:01:20,612 - INFO - [JTEKT North America] Found 25 postings
+2026-12-23 20:01:20,613 - INFO - Scraping Quantum Computing Inc...
+2026-12-23 20:01:22,413 - INFO - [EwingCole] Found 6 postings
+2026-12-23 20:01:22,413 - INFO - Scraping Panasonic...
+2026-12-23 20:01:22,930 - INFO - [Panasonic] Found 0 postings
+2026-12-23 20:01:22,930 - INFO - Scraping Bristol Bay...
+2026-12-23 20:01:26,074 - INFO - [Linewise] Found 1 postings
+2026-12-23 20:01:26,074 - INFO - Scraping Amazon...
+2026-12-23 20:01:31,838 - INFO - [Quantum Computing Inc] Found 21 postings
+2026-12-23 20:01:31,838 - INFO - Scraping Omterra...
+2026-12-23 20:01:31,970 - INFO - [Bosch] Found 9 postings
+2026-12-23 20:01:31,970 - INFO - Scraping Hendrickson...
+2026-12-23 20:01:38,411 - INFO - [Bristol Bay] Found 2 postings
+2026-12-23 20:01:38,411 - INFO - Scraping Audubon...
+2026-12-23 20:01:38,626 - INFO - [Amazon] Found 3 postings
+2026-12-23 20:01:38,627 - INFO - Scraping Pelican Energy Consultants...
+2026-12-23 20:01:41,055 - INFO - [Pelican Energy Consultants] Found 1 postings
+2026-12-23 20:01:41,055 - INFO - Scraping UG2...
+2026-12-23 20:01:41,168 - INFO - [Hendrickson] Found 26 postings
+2026-12-23 20:01:41,168 - INFO - Scraping Advics...
+2026-12-23 20:01:48,621 - INFO - [Advics] Found 6 postings
+2026-12-23 20:01:48,621 - INFO - Scraping Modineer...
+2026-12-23 20:01:48,967 - INFO - [Audubon] Found 47 postings
+2026-12-23 20:01:48,967 - INFO - Scraping Cisco...
+2026-12-23 20:01:49,281 - INFO - [UG2] Found 1 postings
+2026-12-23 20:01:49,281 - INFO - Scraping Karma Automotive...
+2026-12-23 20:01:50,406 - INFO - [Karma Automotive] Found 4 postings
+2026-12-23 20:01:50,406 - INFO - Scraping Davies Engineering Group...
+2026-12-23 20:01:51,565 - INFO - [Davies Engineering Group] Found 2 postings
+2026-12-23 20:01:51,566 - INFO - Scraping Bandit Industries...
+2026-12-23 20:01:52,228 - INFO - [Modineer] Found 15 postings
+2026-12-23 20:01:52,228 - INFO - Scraping PFC Brakes...
+2026-12-23 20:01:52,622 - WARNING - [AprilAire] page 1 nav error: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.aprilaire.com/jobs?page=1&sortBy=posted_date&descending=true", waiting until "domcontentloaded"
+
+2026-12-23 20:01:52,634 - INFO - [AprilAire] Found 0 postings
+2026-12-23 20:01:52,700 - INFO - [Bandit Industries] Found 1 postings
+2026-12-23 20:01:53,353 - INFO - [PFC Brakes] Found 0 postings
+2026-12-23 20:01:55,512 - INFO - [Cisco] Found 89 postings
+2026-12-23 20:02:10,115 - INFO - [Omterra] Found 11 postings
+2026-12-23 20:02:10,224 - INFO - Total raw postings: 732
+2026-12-23 20:02:10,224 - INFO - Websites with scan issues: 17 of 116
+2026-12-23 20:02:10,245 - INFO - Filter results: kept 732, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:02:10,245 - INFO - Within-run dedup: 732 -> 732
+2026-12-23 20:02:10,252 - INFO - Loaded 5071 URLs from job history
+2026-12-23 20:02:10,253 - INFO - URL history check: 732 scraped, 136 are brand-new URLs, 596 were already seen before
+2026-12-23 20:02:10,290 - INFO - Saved: output/internship_postings_2026-12-23.xlsx
+
+FULL sites 116 kept 732 new 136
+Counter({'Cisco': 89, 'Modineer': 15, 'Omterra': 10, 'Advics': 6, 'Karma Automotive': 4, 'Amazon': 3, 'BD': 2, 'Bristol Bay': 2, 'Davies Engineering Group': 2, 'ASSA ABLOY': 1, 'UG2': 1, 'Bandit Industries': 1})
+Failed | Fellow Products | HTTP 404 from https://boards-api.greenhouse.io/v1/boards/fellowproducts/jobs
+Failed | Nokia | Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expe
+Failed | SSOE Group | Could not load https://careers-ssoe.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1 (ClientCon
+Failed | Marvin | Could not load https://careers-marvin.icims.com/jobs/search?searchSortField=postedDate&searchSortDirection=desc&pr=1 (ClientConnec
+Failed | EMCOR Group | Could not load https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1 (Cli
+Partial | Dyno Nobel | Page loaded but no job listings were found on it (site layout may have changed)
+Failed | Fresenius Medical Care | HTTP 404 when loading https://jobs.freseniusmedicalcare.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=
+Failed | AECOM | HTTP 404 when loading https://aecom.jobs/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0 HTTP 404 when loa
+Failed | Tesla | HTTP 403 when loading page 1 (https://www.tesla.com/careers/search/?region=5&site=US&query=intern)
+Timed out | Ford | Did not finish within 180 seconds; jobs from this site may be missing. Bad/unreadable response from https://efds.fa.em5.oracleclou
+Timed out | Vertiv | Did not finish within 180 seconds; jobs from this site may be missing.
+Failed | Altec | HTTP 403 when loading page 1 (https://jobs.altec.com/search/intern/jobs/within/50/miles?location_country=United+States)
+Failed | AMD | Page 1 failed to load (https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&limit=100): Timeou
+Failed | WSP | HTTP 403 when loading page 1 (https://www.wsp.com/en-us/careers/job-opportunities?country=US)
+Failed | CIRTEC Medical | HTTP 403 when loading page 1 (https://cirteccareers.ttcportals.com/search/jobs?q=intern)
+Failed | Panasonic | HTTP 404 when loading page 1 (https://careers.na.panasonic.com/jobs?page=1&location=United%20States&woe=12&regionCode=US&stretchUn
+Failed | AprilAire | Page 1 failed to load (https://careers.aprilaire.com/jobs?page=1&sortBy=posted_date&descending=true): TimeoutError: Page.goto: Tim
