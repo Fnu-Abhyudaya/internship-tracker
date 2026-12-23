@@ -1,63 +1,577 @@
-2026-12-23 20:09:38,401 - INFO - Scraping Ford...
-2026-12-23 20:09:38,401 - INFO - Scraping Nokia...
-2026-12-23 20:09:38,401 - INFO - Scraping Centrus Energy...
-2026-12-23 20:09:38,402 - INFO - Scraping EPTA Refrigeration...
-2026-12-23 20:09:38,402 - INFO - Scraping Vertiv...
-2026-12-23 20:09:38,402 - INFO - Scraping Amneal...
-2026-12-23 20:09:38,402 - INFO - Scraping Wells Enterprises...
-2026-12-23 20:09:38,402 - INFO - Scraping Mycronic...
-2026-12-23 20:09:40,391 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:41,913 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:43,450 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:45,020 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:46,556 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:48,094 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:49,624 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:51,156 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:52,701 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:54,240 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:55,793 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:56,815 - INFO - [Centrus Energy] Found 0 postings
-2026-12-23 20:09:56,815 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:16:13,230 - INFO - Starting 116 scrapers...
+2026-12-23 20:16:13,230 - INFO - Scraping Stanley Black & Decker...
+2026-12-23 20:16:13,236 - INFO - Scraping Bose...
+2026-12-23 20:16:13,237 - INFO - Scraping Hargrove EPC...
+2026-12-23 20:16:13,237 - INFO - Scraping NVIDIA...
+2026-12-23 20:16:13,237 - INFO - Scraping Xylem...
+2026-12-23 20:16:23,529 - INFO - [Bose] Found 0 postings
+2026-12-23 20:16:23,530 - INFO - Scraping Nidec...
+2026-12-23 20:16:24,741 - INFO - [Hargrove EPC] Found 2 postings
+2026-12-23 20:16:24,741 - INFO - Scraping ResMed...
+2026-12-23 20:16:30,797 - INFO - [Xylem] Found 0 postings
+2026-12-23 20:16:30,798 - INFO - Scraping Taylor...
+2026-12-23 20:16:32,254 - INFO - [Stanley Black & Decker] Found 2 postings
+2026-12-23 20:16:32,255 - INFO - Scraping Terex...
+2026-12-23 20:16:39,206 - INFO - [NVIDIA] Found 2 postings
+2026-12-23 20:16:39,206 - INFO - Scraping STV Inc...
+2026-12-23 20:16:41,477 - INFO - [ResMed] Found 1 postings
+2026-12-23 20:16:41,478 - INFO - Scraping Calista/Yulista...
+2026-12-23 20:16:41,515 - INFO - [Nidec] Found 0 postings
+2026-12-23 20:16:41,515 - INFO - Scraping Insulet...
+2026-12-23 20:16:41,639 - INFO - [Taylor] Found 2 postings
+2026-12-23 20:16:41,639 - INFO - Scraping SharkNinja...
+2026-12-23 20:16:43,035 - INFO - [SharkNinja] Found 3 postings
+2026-12-23 20:16:43,036 - INFO - Scraping Axon...
+2026-12-23 20:16:44,427 - INFO - [Axon] Found 5 postings
+2026-12-23 20:16:44,428 - INFO - Scraping Neuralink...
+2026-12-23 20:16:45,560 - INFO - [Neuralink] Found 1 postings
+2026-12-23 20:16:45,561 - INFO - Scraping Scout Motors...
+2026-12-23 20:16:46,859 - INFO - [Scout Motors] Found 0 postings
+2026-12-23 20:16:46,859 - INFO - Scraping DLR Group...
+2026-12-23 20:16:48,068 - INFO - [DLR Group] Found 0 postings
+2026-12-23 20:16:48,068 - INFO - Scraping Rugged Robotics...
+2026-12-23 20:16:48,754 - INFO - [Terex] Found 1 postings
+2026-12-23 20:16:48,754 - INFO - Scraping Fellow Products...
+2026-12-23 20:16:49,234 - INFO - [Rugged Robotics] Found 0 postings
+2026-12-23 20:16:49,234 - INFO - Scraping Salient Motion...
+2026-12-23 20:16:49,855 - WARNING - [Fellow Products] HTTP 404
+2026-12-23 20:16:49,855 - INFO - [Fellow Products] Found 0 postings
+2026-12-23 20:16:49,855 - INFO - Scraping Amperesand...
+2026-12-23 20:16:50,356 - INFO - [Salient Motion] Found 0 postings
+2026-12-23 20:16:50,357 - INFO - Scraping Figure...
+2026-12-23 20:16:51,008 - INFO - [Amperesand] Found 1 postings
+2026-12-23 20:16:51,008 - INFO - Scraping DMC Engineering...
+2026-12-23 20:16:51,524 - INFO - [Figure] Found 0 postings
+2026-12-23 20:16:51,524 - INFO - Scraping Vast...
+2026-12-23 20:16:52,118 - INFO - [DMC Engineering] Found 0 postings
+2026-12-23 20:16:52,119 - INFO - Scraping Zipline...
+2026-12-23 20:16:52,759 - INFO - [Vast] Found 0 postings
+2026-12-23 20:16:52,759 - INFO - Scraping BlackSea Technologies (AEVEX)...
+2026-12-23 20:16:52,859 - INFO - [STV Inc] Found 0 postings
+2026-12-23 20:16:52,860 - INFO - Scraping Ford...
+2026-12-23 20:16:53,337 - INFO - [Zipline] Found 0 postings
+2026-12-23 20:16:53,337 - INFO - Scraping Nokia...
+2026-12-23 20:16:53,926 - INFO - [BlackSea Technologies (AEVEX)] Found 0 postings
+2026-12-23 20:16:53,926 - INFO - Scraping Centrus Energy...
+2026-12-23 20:16:53,959 - INFO - [Calista/Yulista] Found 0 postings
+2026-12-23 20:16:53,959 - INFO - Scraping EPTA Refrigeration...
+2026-12-23 20:16:55,138 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:16:56,589 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:16:56,831 - INFO - [Insulet] Found 0 postings
+2026-12-23 20:16:56,831 - INFO - Scraping Vertiv...
+2026-12-23 20:16:58,293 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:16:59,733 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:01,171 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:02,641 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:04,106 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:05,550 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:07,006 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:08,478 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:09,934 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:11,379 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:12,838 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:14,285 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:14,414 - INFO - [Centrus Energy] Found 0 postings
+2026-12-23 20:17:14,414 - INFO - Scraping Amneal...
+2026-12-23 20:17:15,740 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:17:15,740 - INFO - [Nokia] Found 0 postings
+2026-12-23 20:17:15,740 - INFO - Scraping Wells Enterprises...
+2026-12-23 20:17:20,145 - INFO - [EPTA Refrigeration] Found 0 postings
+2026-12-23 20:17:20,145 - INFO - Scraping Mycronic...
+2026-12-23 20:17:38,470 - INFO - [Wells Enterprises] Found 0 postings
+2026-12-23 20:17:38,470 - INFO - Scraping SSOE Group...
+2026-12-23 20:17:39,733 - ERROR - [SSOE Group] Error fetching https://careers-ssoe.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-ssoe.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 20:17:39,733 - INFO - [SSOE Group] Found 0 postings
+2026-12-23 20:17:39,733 - INFO - Scraping Marvin...
+2026-12-23 20:17:40,880 - ERROR - [Marvin] Error fetching https://careers-marvin.icims.com/jobs/search?searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-marvin.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 20:17:40,880 - INFO - [Marvin] Found 0 postings
+2026-12-23 20:17:40,880 - INFO - Scraping EMCOR Group...
+2026-12-23 20:17:41,981 - ERROR - [EMCOR Group] Error fetching https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-emcorgroup.icims.com:443 ssl:default [Name or service not known]
+2026-12-23 20:17:41,981 - INFO - [EMCOR Group] Found 0 postings
+2026-12-23 20:17:41,981 - INFO - Scraping Mariana Minerals...
+2026-12-23 20:17:43,098 - INFO - [Mariana Minerals] Found 13 postings
+2026-12-23 20:17:43,098 - INFO - Scraping Matic Robots...
+2026-12-23 20:17:44,323 - INFO - [Matic Robots] Found 8 postings
+2026-12-23 20:17:44,323 - INFO - Scraping Dyno Nobel...
+2026-12-23 20:17:45,752 - INFO - [Dyno Nobel] Found 0 postings
+2026-12-23 20:17:45,752 - INFO - [Amneal] Found 0 postings
+2026-12-23 20:17:45,753 - INFO - Scraping AMETEK...
+2026-12-23 20:17:45,753 - INFO - Scraping BD...
+2026-12-23 20:17:54,700 - INFO - [Mycronic] Found 1 postings
+2026-12-23 20:17:54,700 - INFO - Scraping Tenneco...
+2026-12-23 20:18:03,709 - INFO - [Ford] Found 7 postings
+2026-12-23 20:18:03,709 - INFO - Scraping Danfoss...
+2026-12-23 20:18:07,849 - INFO - [Vertiv] Found 2 postings
+2026-12-23 20:18:07,850 - INFO - Scraping ASSA ABLOY...
+2026-12-23 20:18:09,594 - INFO - [BD] Found 3 postings
+2026-12-23 20:18:09,645 - INFO - Scraping Schaeffler...
+2026-12-23 20:18:22,310 - INFO - [Tenneco] Found 8 postings
+2026-12-23 20:18:22,310 - INFO - Scraping ATS Automation...
+2026-12-23 20:18:22,960 - INFO - [Danfoss] Found 0 postings
+2026-12-23 20:18:22,960 - INFO - Scraping Fresenius Medical Care...
+2026-12-23 20:18:24,292 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:25,526 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=mechanical&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:26,730 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=engineer&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:27,991 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=design&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:29,236 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=hardware&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:30,593 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=manufacturing&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:31,781 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=equipment&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:32,888 - INFO - [AMETEK] Found 88 postings
+2026-12-23 20:18:32,889 - INFO - Scraping Sloan Valve...
+2026-12-23 20:18:32,966 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=cell&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:34,135 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=quality&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:35,404 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=grad&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:36,597 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=2027&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:37,825 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=career&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:39,291 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=early&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:40,527 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=entry+level&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:41,768 - WARNING - [Fresenius Medical Care] HTTP 404 for https://jobs.freseniusmedicalcare.com/search/?q=rotational&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:41,768 - INFO - [Fresenius Medical Care] Found 0 postings
+2026-12-23 20:18:41,769 - INFO - Scraping Dana Inc...
+2026-12-23 20:18:52,579 - INFO - [Sloan Valve] Found 0 postings
+2026-12-23 20:18:52,580 - INFO - Scraping AECOM...
+2026-12-23 20:18:54,615 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:54,936 - INFO - [ASSA ABLOY] Found 59 postings
+2026-12-23 20:18:54,936 - INFO - Scraping Landis+Gyr...
+2026-12-23 20:18:55,751 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=mechanical&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:56,951 - INFO - [ATS Automation] Found 21 postings
+2026-12-23 20:18:56,952 - INFO - Scraping Lincoln Electric...
+2026-12-23 20:18:57,001 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=engineer&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:58,155 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=design&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:18:59,309 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=hardware&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:00,425 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=manufacturing&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:01,582 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=equipment&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:02,704 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=cell&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:03,809 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=quality&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:05,180 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=grad&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:06,313 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=2027&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:07,442 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=career&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:08,570 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=early&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:09,693 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=entry+level&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:10,882 - WARNING - [AECOM] HTTP 404 for https://aecom.jobs/search/?q=rotational&sortColumn=referencedate&sortDirection=desc&startrow=0
+2026-12-23 20:19:10,882 - INFO - [AECOM] Found 0 postings
+2026-12-23 20:19:10,883 - INFO - Scraping Bendix (Knorr-Bremse)...
+2026-12-23 20:19:15,423 - INFO - [Dana Inc] Found 29 postings
+2026-12-23 20:19:15,424 - INFO - Scraping Tesla...
+2026-12-23 20:19:15,574 - INFO - [Tesla] Found 0 postings
+2026-12-23 20:19:15,574 - INFO - Scraping Apple...
+2026-12-23 20:19:15,868 - INFO - [Landis+Gyr] Found 0 postings
+2026-12-23 20:19:15,868 - INFO - Scraping AMD...
+2026-12-23 20:19:20,537 - INFO - [Schaeffler] Found 96 postings
+2026-12-23 20:19:20,538 - INFO - Scraping ASML...
+2026-12-23 20:19:26,453 - INFO - [Bendix (Knorr-Bremse)] Found 0 postings
+2026-12-23 20:19:26,454 - INFO - Scraping Altec...
+2026-12-23 20:19:26,768 - INFO - [Altec] Found 0 postings
+2026-12-23 20:19:26,769 - INFO - Scraping Cummins...
+2026-12-23 20:19:29,311 - INFO - [Apple] Found 2 postings
+2026-12-23 20:19:29,311 - INFO - Scraping Veeco...
+2026-12-23 20:19:31,173 - INFO - [Lincoln Electric] Found 23 postings
+2026-12-23 20:19:31,174 - INFO - Scraping HARMAN...
+2026-12-23 20:19:33,962 - INFO - [ASML] Found 21 postings
+2026-12-23 20:19:33,963 - INFO - Scraping Hyundai...
+2026-12-23 20:19:41,143 - INFO - [Veeco] Found 0 postings
+2026-12-23 20:19:41,143 - INFO - Scraping Siemens Energy...
+2026-12-23 20:19:43,288 - INFO - [Cummins] Found 6 postings
+2026-12-23 20:19:43,289 - INFO - Scraping Atlas Copco...
+2026-12-23 20:19:46,031 - INFO - [Hyundai] Found 0 postings
+2026-12-23 20:19:46,031 - INFO - Scraping Applied Materials...
+2026-12-23 20:19:48,713 - INFO - [HARMAN] Found 1 postings
+2026-12-23 20:19:48,714 - INFO - Scraping The Boring Company...
+2026-12-23 20:19:57,271 - INFO - [Siemens Energy] Found 1 postings
+2026-12-23 20:19:57,271 - INFO - Scraping Volvo Group...
+2026-12-23 20:19:58,678 - INFO - [Atlas Copco] Found 3 postings
+2026-12-23 20:19:58,678 - INFO - Scraping ams-OSRAM...
+2026-12-23 20:19:59,346 - INFO - [The Boring Company] Found 17 postings
+2026-12-23 20:19:59,346 - INFO - Scraping ZF Group...
+2026-12-23 20:19:59,883 - INFO - [Applied Materials] Found 1 postings
+2026-12-23 20:19:59,883 - INFO - Scraping ChargePoint...
+2026-12-23 20:20:00,910 - WARNING - [AMD] page 1 nav error: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&limit=100", waiting until "domcontentloaded"
 
-## Centrus Energy 0 secs=18 ok=13 err=[]
-2026-12-23 20:09:57,317 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:57,772 - INFO - [Wells Enterprises] Found 0 postings
-2026-12-23 20:09:57,772 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:20:00,932 - INFO - [AMD] Found 0 postings
+2026-12-23 20:20:00,932 - INFO - Scraping Agility Robotics...
+2026-12-23 20:20:51,263 - INFO - [Agility Robotics] Found 0 postings
+2026-12-23 20:20:51,263 - INFO - Scraping Formlabs...
+2026-12-23 20:20:51,274 - INFO - [ams-OSRAM] Found 2 postings
+2026-12-23 20:20:51,275 - INFO - Scraping Skyryse...
+2026-12-23 20:20:55,268 - INFO - [ZF Group] Found 0 postings
+2026-12-23 20:20:55,268 - INFO - Scraping Lunar Energy...
+2026-12-23 20:20:56,485 - INFO - [ChargePoint] Found 0 postings
+2026-12-23 20:20:56,485 - INFO - Scraping Fortive...
+2026-12-23 20:21:43,218 - INFO - [Volvo Group] Found 11 postings
+2026-12-23 20:21:43,218 - INFO - Scraping Brunswick...
+2026-12-23 20:21:47,634 - INFO - [Skyryse] Found 0 postings
+2026-12-23 20:21:47,635 - INFO - Scraping ITW...
+2026-12-23 20:21:49,622 - INFO - [Lunar Energy] Found 0 postings
+2026-12-23 20:21:49,622 - INFO - Scraping WSP...
+2026-12-23 20:21:49,932 - INFO - [WSP] Found 0 postings
+2026-12-23 20:21:49,933 - INFO - Scraping Addium...
+2026-12-23 20:21:53,460 - INFO - [Formlabs] Found 58 postings
+2026-12-23 20:21:53,461 - INFO - Scraping Vantedge Medical...
+2026-12-23 20:21:56,815 - INFO - [Fortive] Found 3 postings
+2026-12-23 20:21:56,815 - INFO - Scraping Halo Industries...
+2026-12-23 20:22:00,654 - INFO - [Brunswick] Found 3 postings
+2026-12-23 20:22:00,654 - INFO - Scraping ProMach...
+2026-12-23 20:22:02,500 - INFO - [Addium] Found 0 postings
+2026-12-23 20:22:02,500 - INFO - Scraping CIRTEC Medical...
+2026-12-23 20:22:02,724 - INFO - [CIRTEC Medical] Found 0 postings
+2026-12-23 20:22:02,724 - INFO - Scraping Amperesand.io...
+2026-12-23 20:22:05,300 - INFO - [Vantedge Medical] Found 9 postings
+2026-12-23 20:22:05,300 - INFO - Scraping Legence...
+2026-12-23 20:22:07,282 - INFO - [ITW] Found 1 postings
+2026-12-23 20:22:07,282 - INFO - Scraping Clark Nexsen...
+2026-12-23 20:22:08,123 - INFO - [Halo Industries] Found 0 postings
+2026-12-23 20:22:08,123 - INFO - Scraping Manitou Group...
+2026-12-23 20:22:13,843 - INFO - [Amperesand.io] Found 0 postings
+2026-12-23 20:22:13,843 - INFO - Scraping ASM International...
+2026-12-23 20:22:16,746 - INFO - [Legence] Found 1 postings
+2026-12-23 20:22:16,746 - INFO - Scraping Lonza...
+2026-12-23 20:22:18,722 - INFO - [Clark Nexsen] Found 1 postings
+2026-12-23 20:22:18,722 - INFO - Scraping Rep Fitness...
+2026-12-23 20:22:20,249 - INFO - [ProMach] Found 0 postings
+2026-12-23 20:22:20,249 - INFO - Scraping Standard Subsea...
+2026-12-23 20:22:23,435 - INFO - [Manitou Group] Found 1 postings
+2026-12-23 20:22:23,435 - INFO - Scraping Shinkei...
+2026-12-23 20:22:25,497 - INFO - [ASM International] Found 0 postings
+2026-12-23 20:22:25,498 - INFO - Scraping Modine...
+2026-12-23 20:22:30,665 - INFO - [Lonza] Found 0 postings
+2026-12-23 20:22:30,666 - INFO - Scraping Jordan & Skala Engineers...
+2026-12-23 20:22:31,476 - INFO - [Standard Subsea] Found 0 postings
+2026-12-23 20:22:31,476 - INFO - Scraping JTEKT North America...
+2026-12-23 20:22:35,653 - INFO - [Shinkei] Found 3 postings
+2026-12-23 20:22:35,653 - INFO - Scraping AprilAire...
+2026-12-23 20:22:39,192 - INFO - [Rep Fitness] Found 0 postings
+2026-12-23 20:22:39,192 - INFO - Scraping EwingCole...
+2026-12-23 20:22:39,227 - INFO - [Modine] Found 0 postings
+2026-12-23 20:22:39,227 - INFO - Scraping Linewise...
+2026-12-23 20:22:44,292 - INFO - [Jordan & Skala Engineers] Found 2 postings
+2026-12-23 20:22:44,293 - INFO - Scraping Bosch...
+2026-12-23 20:22:49,456 - INFO - [JTEKT North America] Found 25 postings
+2026-12-23 20:22:49,456 - INFO - Scraping Quantum Computing Inc...
+2026-12-23 20:22:49,756 - INFO - [Linewise] Found 1 postings
+2026-12-23 20:22:49,756 - INFO - Scraping Panasonic...
+2026-12-23 20:22:50,345 - INFO - [Panasonic] Found 0 postings
+2026-12-23 20:22:50,345 - INFO - Scraping Bristol Bay...
+2026-12-23 20:22:50,981 - INFO - [EwingCole] Found 6 postings
+2026-12-23 20:22:50,982 - INFO - Scraping Amazon...
+2026-12-23 20:22:57,900 - INFO - [Bosch] Found 13 postings
+2026-12-23 20:22:57,900 - INFO - Scraping Omterra...
+2026-12-23 20:23:01,135 - INFO - [Quantum Computing Inc] Found 23 postings
+2026-12-23 20:23:01,135 - INFO - Scraping Hendrickson...
+2026-12-23 20:23:05,988 - INFO - [Bristol Bay] Found 4 postings
+2026-12-23 20:23:05,988 - INFO - Scraping Audubon...
+2026-12-23 20:23:08,750 - INFO - [Amazon] Found 4 postings
+2026-12-23 20:23:08,750 - INFO - Scraping Pelican Energy Consultants...
+2026-12-23 20:23:12,152 - INFO - [Pelican Energy Consultants] Found 3 postings
+2026-12-23 20:23:12,152 - INFO - Scraping UG2...
+2026-12-23 20:23:19,243 - INFO - [Audubon] Found 68 postings
+2026-12-23 20:23:19,243 - INFO - Scraping Advics...
+2026-12-23 20:23:20,232 - INFO - [Hendrickson] Found 29 postings
+2026-12-23 20:23:20,232 - INFO - Scraping Modineer...
+2026-12-23 20:23:20,763 - WARNING - [AprilAire] page 1 nav error: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to "https://careers.aprilaire.com/jobs?page=1&sortBy=posted_date&descending=true", waiting until "domcontentloaded"
 
-## Wells Enterprises 0 secs=19 ok=14 err=[]
-2026-12-23 20:09:58,862 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:09:58,863 - INFO - [Nokia] Found 0 postings
-2026-12-23 20:09:58,863 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:23:20,782 - INFO - [AprilAire] Found 0 postings
+2026-12-23 20:23:20,782 - INFO - Scraping Cisco...
+2026-12-23 20:23:23,794 - INFO - [Modineer] Found 15 postings
+2026-12-23 20:23:23,794 - INFO - Scraping Karma Automotive...
+2026-12-23 20:23:24,624 - INFO - [UG2] Found 1 postings
+2026-12-23 20:23:24,624 - INFO - Scraping Davies Engineering Group...
+2026-12-23 20:23:25,078 - INFO - [Karma Automotive] Found 5 postings
+2026-12-23 20:23:25,079 - INFO - Scraping Bandit Industries...
+2026-12-23 20:23:25,830 - INFO - [Davies Engineering Group] Found 2 postings
+2026-12-23 20:23:25,830 - INFO - Scraping PFC Brakes...
+2026-12-23 20:23:26,383 - INFO - [Bandit Industries] Found 1 postings
+2026-12-23 20:23:26,406 - INFO - [Advics] Found 6 postings
+2026-12-23 20:23:27,004 - INFO - [PFC Brakes] Found 0 postings
+2026-12-23 20:23:28,410 - INFO - [Cisco] Found 93 postings
+2026-12-23 20:23:46,395 - INFO - [Omterra] Found 13 postings
+2026-12-23 20:23:46,431 - INFO - Total raw postings: 837
+2026-12-23 20:23:46,431 - INFO - Websites with scan issues: 15 of 116
+SECS 453.2027938365936
+2026-12-23 20:23:46,461 - INFO - Filter results: kept 837, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:23:46,462 - INFO - Within-run dedup: 837 -> 837
+2026-12-23 20:23:46,496 - INFO - Loaded 5071 URLs from job history
+2026-12-23 20:23:46,497 - INFO - URL history check: 837 scraped, 219 are brand-new URLs, 618 were already seen before
+KEPT 837 NEWLY MATCHED 71 unseen total 219
+  + Hargrove EPC | Piping Designer I | Mobile, AL
+  + Neuralink | Field Engineer | Austin, Texas, United States; South San 
+  + Mariana Minerals | Staff Piping Engineer | Houston, TX
+  + Mariana Minerals | Commissioning Engineer | Houston, TX
+  + Mariana Minerals | Sr. Piping Designer  | Houston, TX
+  + AMETEK | Field Engineering Specialist | Houston, TX, US, 77041
+  + AMETEK | Field Applications Engineer | Virtual, US, 99999
+  + AMETEK | Field Application Engineer | Oak Ridge, TN, US, 37831
+  + AMETEK | NPI Engineer | Pleasanton, CA, US, 94588
+  + AMETEK | Field Applications Engineer | Coimbatore, TN, IN, 641002
+  + AMETEK | Field Application Engineer - Texas | Newark, DE, US, 19713
+  + AMETEK | Field Application Engineer - Ohio | Newark, DE, US, 19713
+  + AMETEK | Sr. Industrial Engineer | Richmond, CA, US, 94806
+  + BD | Senior Packaging Engineer, R&D | Covington, GA
+  + ASSA ABLOY | Manufacturing Drafter | Baldwin Park, CA, US, 91706
+  + ASSA ABLOY | Applications Engineer | Tulsa, OK, US, 74116
+  + ASSA ABLOY | Commercial Applications Engineer | Peachtree City, GA, US, 30269
+  + Schaeffler | 风电主轴应用工程师 Wind Main Bearing Application Engineer（南京） | N/A
+  + Schaeffler | Senior Application Engineer | N/A
+  + Schaeffler | Application Engineer | N/A
+  + Schaeffler | Senior Campus Network Engineer - Connectivity | N/A
+  + ATS Automation | Application Engineer (m/f/d) | N/A
+  + ATS Automation | Applications Engineer | N/A
+  + ATS Automation | (Junior) Engineer (m/f/d) | N/A
+  + ATS Automation | Junior Diso Engineer | N/A
+  + Dana Inc | Junior Engineer | Oragadam, TN, IN, 631604
+  + Dana Inc | Sr. Applications Engineer | Maumee, OH, US, 43537
+  + Lincoln Electric | Applications Engineer (Machining) | Coldwater, OH, US, 45828
+  + The Boring Company | Electricial Field EngineerLas Vegas, NV • In office | N/A
+  + Formlabs | Field Application Engineer | N/A
+  + Formlabs | Field Application Engineer - UK Remote | N/A
+  + Bosch | Sr. Application Engineer (Multiple Positions) (REF303727S) | N/A
+  + Bosch | Design Drafter | N/A
+  + Bosch | Sr. Field Application Engineer | N/A
+  + Bosch | Applications Engineer, Sr. | N/A
+  + Quantum Computing Inc | Associate Integration Engineer | N/A
+  + Quantum Computing Inc | Quality Control Engineer I | N/A
+  + Bristol Bay | Entry-Level Environmental Engineer/Geologist Req# 6932 | N/A
+  + Amazon | Senior Manager, Field Engineering, Deployment Service & Support | N/A
+  + Omterra | Drafter / Designer | Richland, Mississippi, United States
+  + Omterra | I&C / DCS Start Up and Commissioning Engineer | Orlando, Florida, United States
+  + Hendrickson | Weld Engineer I | Canton, OH, USA
+  + Hendrickson | Intelligent Applications Engineer | Woodridge, IL, USA
+  + Hendrickson | Engineer I | Canton, OH, USA
+  + Audubon | Piping Designer, Senior | Houston, TX, USA
+  + Audubon | Piping Drafter I | Houston, TX, USA
+  + Audubon | Piping Drafter II | Houston, TX, USA
+  + Audubon | Senior Piping Designer | Houston, TX, USA
+  + Audubon | Instrument Engineering Associate I | Houston, TX, USA
+  + Audubon | Mechancial Engineering Associate III | Tulsa, OK, USA
+  + Audubon | Piping Drafter I | Houston, TX, USA
+  + Audubon | Piping Designer II | Canonsburg, PA, USA
+  + Audubon | Sr. Piping Designer | Houston, TX, USA
+  + Audubon | Mid level Piping Designer | Houston, TX, USA
+  + Audubon | Jr. Piping Designer | Houston, TX, USA
+  + Audubon | Piping Drafter I | Midland, TX, USA
+  + Audubon | Pipeline Engineering Associate, Principal | Houston, TX, USA
+  + Audubon | Piping Designer III | Houston, TX, USA
+  + Audubon | Senior Piping Designer | Houston, TX, USA
+  + Audubon | Instrument Engineering Associate, Senior | Houston, TX, USA
+  + Audubon | I&E Engineering Associate I | Tulsa, OK, USA
+  + Audubon | Instrument Engineering Associate I | Houston, TX, USA
+  + Audubon | Instrument Engineering Associate I | Tulsa, OK, USA
+  + Audubon | I&E Engineering Associate I | Tulsa, OK, USA
+  + Audubon | Instrument Engineering Associate | Metairie, LA, USA
+  + Pelican Energy Consultants | Entry Level Instrument/Controls Engineer | Covington, LA
+  + Pelican Energy Consultants | I & E Drafter - Entry Level | Covington, LA
+  + Cisco | Associate Solutions Engineer (Full Time) – United States | Research Triangle Park, North Carolina, 
+  + Cisco | Photonic Packaging Engineer | Carlsbad, California, United States of A
+  + Cisco | Senior Photonics Packaging Engineer - Acacia (Hybrid) | Holmdel, New Jersey, United States of Am
+  + Karma Automotive | Engineer I - Quality | Irvine, CA, USA
+ISSUE Failed | Fellow Products | HTTP 404 from https://boards-api.greenhouse.io/v1/boards/fellowproducts/jobs
+ISSUE Failed | Nokia | Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeE
+ISSUE Failed | SSOE Group | Could not load https://careers-ssoe.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1 
+ISSUE Failed | Marvin | Could not load https://careers-marvin.icims.com/jobs/search?searchSortField=postedDate&searchSortDirection=desc&pr=1 (Cl
+ISSUE Failed | EMCOR Group | Could not load https://careers-emcorgroup.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc
+ISSUE Partial | Dyno Nobel | Page loaded but no job listings were found on it (site layout may have changed)
+ISSUE Failed | Fresenius Medical Care | HTTP 404 when loading https://jobs.freseniusmedicalcare.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc
+ISSUE Failed | AECOM | HTTP 404 when loading https://aecom.jobs/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0 HTTP 40
+ISSUE Failed | Tesla | HTTP 403 when loading page 1 (https://www.tesla.com/careers/search/?region=5&site=US&query=intern)
+ISSUE Failed | Altec | HTTP 403 when loading page 1 (https://jobs.altec.com/search/intern/jobs/within/50/miles?location_country=United+States)
+ISSUE Failed | AMD | Page 1 failed to load (https://careers.amd.com/careers-home/jobs?categories=Student%20%2F%20Intern%20%2F%20Temp&limit=10
+ISSUE Failed | WSP | HTTP 403 when loading page 1 (https://www.wsp.com/en-us/careers/job-opportunities?country=US)
+ISSUE Failed | CIRTEC Medical | HTTP 403 when loading page 1 (https://cirteccareers.ttcportals.com/search/jobs?q=intern)
+ISSUE Failed | Panasonic | HTTP 404 when loading page 1 (https://careers.na.panasonic.com/jobs?page=1&location=United%20States&woe=12&regionCode=US
+ISSUE Failed | AprilAire | Page 1 failed to load (https://careers.aprilaire.com/jobs?page=1&sortBy=posted_date&descending=true): TimeoutError: Page
 
-## Nokia 0 secs=20 ok=0 err=['Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))', 'Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))']
-2026-12-23 20:10:02,136 - INFO - [EPTA Refrigeration] Found 0 postings
-2026-12-23 20:10:02,137 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+#### https://fellowproducts.com/pages/careers
+200 https://fellowproducts.com/pages/careers | Careers
+Skip to main content Enable accessibility for low vision Open the accessibility menu Skip to content Free US shipping on orders $75+ Shop Now🚀 Let them choose. Send a gift card 📧 Fellow Drops — rare coffee finds, hand-picked weekly☕️ Free US shipping on orders $75+ Shop Now🚀 Let them choose. Send a gift card 📧 Holiday Shop Espresso Coffee Makers Gr
+FR ['https://fellowproducts.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/app/web-pixel-2276393060@4de8c4f8b9a6a45c190a283bef616af9/sandbox/modern/pag', 'https://fellowproducts.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-30212196@5/sandbox/modern/pages/careers', 'https://fellowproducts.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-33816676@1/sandbox/modern/pages/careers', 'https://fellowproducts.com/web-pixels@c50d2325wfc30a9cap0b53a4c9m90cc2209/custom/web-pixel-35782756@8/sandbox/modern/pages/careers']
+  Skip to content => https://fellowproducts.com/pages/careers#main
+  Academy => https://fellowproducts.com/pages/careers
+   => https://fellowproducts.com/pages/careers#
+  See open roles => https://fellowproducts.com/pages/careers#ashby_embed
+  Careers => https://fellowproducts.com/pages/careers
+REQ ['https://live.visually-io.com/api/allocator/web/public/v2/allocate?q=eyJjYXJ0Q3VycmVuY3kiOiJVU0QiLCJwYXRoIjoiL3BhZ2VzL2NhcmVlcnMiLCJob3N0IjoiZmVsbG93cH', 'https://fellowproducts.com/cdn/shop/t/1310/assets/predictive-search.zO7IZ40M.min.js', 'https://jobs.ashbyhq.com/fellowproducts/embed?version=2', 'https://fast.a.klaviyo.com/custom-fonts/api/v1/company-fonts/onsite?company_id=JrFJuf', 'https://live.visually-io.com/api/s?token=js.5762351219&bulk=1', 'https://fellowproducts.com/a/mushdesk_orbe/api/v1/geolocation/?plan=plus', 'https://fellowproducts.com/api/collect', 'https://jobs.ashbyhq.com/fellowproducts?embed=js', 'https://static-forms.klaviyo.com/forms/api/v7/JrFJuf/full-forms', 'https://api-ro.userway.org/api/v1/tunings/6p8f1VslQH']
 
-## EPTA Refrigeration 0 secs=24 ok=14 err=[]
-2026-12-23 20:10:06,868 - INFO - [Amneal] Found 0 postings
-2026-12-23 20:10:06,868 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+#### https://jobs.nokia.com/en/sites/CX_1/jobs
+200 https://jobs.nokia.com/en/sites/CX_1/jobs | Search Jobs - Nokia Careers
+Skip to main content. I AM AN EMPLOYEE MY ACCOUNT AMERICAN ENGLISH Search Jobs - Nokia Careers Find Jobs Job title, skill, keyword Near Location City, state, country Job search results 0 0 OPEN JOBS Are you open to joining us? Learn more about life at Nokia Chat with our Insiders Nokia is an equal opportunity employer that is committed to diversity
+FR []
+  Skip to main content. => https://jobs.nokia.com/en/sites/CX_1#main
+   => https://jobs.nokia.com/en/sites/CX_1/
+  sitemap => https://jobs.nokia.com/sitemaps/sitemapIndex
+  I AM AN EMPLOYEE => https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP
+  MY ACCOUNT => https://jobs.nokia.com/en/sites/CX_1/my-profile/sign-in
+  Learn more about life at Nokia => https://www.nokia.com/careers/life-at-nokia/
+   => https://www.nokia.com/careers/life-at-nokia/
+  Chat with our Insiders => https://nokia.careerpages.rec-marketing.dc3.pageuppeople.com/ec-homepage
+   => https://nokia.careerpages.rec-marketing.dc3.pageuppeople.com/ec-homepage
+  Join our Talent Community => https://jobs.nokia.com/en/sites/CX_1/join-talent-community?mode=location
+   => https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/fscmUI/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP
+REQ ['https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandExpStatic/css/ce-custom.css?themeNumber=3&lang=en&themeVersion=5&brandVersion=98&brandTlV', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandExpStatic/js/ce-custom.js?themeNumber=3&themeVersion=5&brandVersion=98', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/CandidateExperience/en/siteSettings/CX_1', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/CandidateExperience/translations?language=en', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/CandidateExperience/globalSettings', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/CandidateExperience/en/sites/CX_1/page/23001?statusCode=ORA_ACTIVE&onlyData=true', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/images?imageId=615895E2-50A4-47F4-A09D-B5F02B92B2F1', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.workLo', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/images?imageId=AF5468C6-C5CA-4EA5-9A5E-4910424F4709', 'https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/images?imageId=A353E301-D0EE-4E81-93F2-F84815F58321']
 
-## Amneal 0 secs=28 ok=19 err=[]
-2026-12-23 20:10:10,678 - INFO - [Mycronic] Found 1 postings
-2026-12-23 20:10:10,678 - INFO - Filter results: kept 1, rejected 0 (keyword), rejected 0 (location)
+#### https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date
+200 https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date | Dialysis and Healthcare Jobs | Fresenius Medical Care
+English Returning Applicants About Us Our Careers Our Business Our Stories Search Jobs Fresenius Medical Care Careers Care in every moment. Connection in every step. Search jobs Meet Cara Our virtual assistant, Cara, is here to support you. She can help you search for job opportunities and learn about our company. Ask Cara About Us We are leading t
+FR ['about:blank']
+  Français => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Deutsch => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Italiano => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Español => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Türkçe => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Português => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Polski => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Čeština => https://jobs.freseniusmedicalcare.com/?location_name=United%20States&location_type=4&sort_by=update_date#
+  Returning Applicants => https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme
+   => https://jobs.freseniusmedicalcare.com/
+  About Us => https://jobs.freseniusmedicalcare.com/about-us
+  Nursing => https://jobs.freseniusmedicalcare.com/nursing
+  Patient Care Technicians => https://jobs.freseniusmedicalcare.com/patient-care-technicians
+  Clinical Leadership => https://jobs.freseniusmedicalcare.com/clinical-leadership
+REQ ['https://cdn.sites.paradox.ai/paradox-prod-careersites/2e45537f0d/search-box.bundle.js', 'https://d25zu39ynyitwy.cloudfront.net/oms/3961/image/2024/11/0JSFD_search-icon/search-icon.svg', 'https://olivia.paradox.ai/api/widget/init/ohwpfgdjloxmofrqhbtf?entry=static', 'https://jobs.freseniusmedicalcare.com/api/locations/autocomplete?keyword=United%20States&source=google_search&target_path=%2Fjobs', 'https://api.paradox.ai/api/v3/widget/ohwpfgdjloxmofrqhbtf/w/rules?widget_page_url=https:%2F%2Fjobs.freseniusmedicalcare.com%2F?location_name=United%25', 'https://api.paradox.ai/api/v3/widget/ohwpfgdjloxmofrqhbtf/w/init?widget_page_url=https:%2F%2Fjobs.freseniusmedicalcare.com%2F?location_name=United%252']
 
-## Mycronic 1 secs=32 ok=19 err=[]
-   Mechanical Engineer III | Tewksbury, Massachusetts, United States | 2026-12-22
-2026-12-23 20:10:41,843 - INFO - [Vertiv] Found 2 postings
-2026-12-23 20:10:41,844 - INFO - Filter results: kept 2, rejected 0 (keyword), rejected 0 (location)
+#### https://aecom.jobs/locations/usa/jobs/?sort=date
+200 https://aecom.jobs/locations/usa/jobs/?sort=date | Jobs in USA | AECOM
+Skip To Main Content Recruitment fraud warning: Click here for more information. ABOUT US OUR WORK INSIGHTS CAREERS NEWS INVESTORS LOCATIONS Careers Career Paths AI Engineering Candidate FAQ Welcoming Workplace Graduates and Early Careers Military / Veteran Blog Keyword Location Search view all jobs Active Filters USA Filter by Business Line Filter
+FR ['https://eu.winstonchat.smartrecruiters.com/v2?options=%7B%22config%22%3A%7B%22botId%22%3A%221d669a78-2ed7-46e4-b020-12c568a5d17d%22%2C%22clientId%22%3', 'about:blank']
+  Skip To Main Content => https://aecom.jobs/locations/usa/jobs/?sort=date#main
+   => https://aecom.jobs/
+  CAREERS => https://aecom.com/careers/
+  Careers => https://aecom.com/careers/
+  Career Paths => https://aecom.com/careers/career-paths/
+  AI Engineering => https://aecom.com/careers/ai-engineering/
+  Candidate FAQ => https://aecom.com/careers/candidate-faq/
+  Welcoming Workplace => https://aecom.com/careers/welcoming-workplace/
+  Graduates and Early Careers => https://aecom.com/careers/graduates-and-early-careers/
+  Military / Veteran => https://aecom.com/careers/military-path/
+  view all jobs => https://aecom.jobs/jobs/
+  USA => https://aecom.jobs/jobs/
+  Transportation (786) => https://aecom.jobs/locations/usa/business-line/transportation/jobs/?sort=date
+  Environment (302) => https://aecom.jobs/locations/usa/business-line/environment/jobs/?sort=date
+REQ ['https://maps.googleapis.com/maps/api/js?key=AIzaSyBXLZ79vQf68TOiwOTVPaiGnmcjdchfztA&libraries=places&loading=async&callback=DirectEmployersGoogleMapsC', 'https://aecom.jobs/api/v1/solr/search?page=1&sort=date&location=usa&num_items=10', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/common.js', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/controls.js', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places.js', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/places_impl.js', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/util.js', 'https://maps.googleapis.com/maps-api-v3/api/js/67/5c/main.js', 'https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true', 'https://www.google-analytics.com/g/collect?v=2&tid=G-K94WDRZTKX&gtm=45je6cg1h1v872540318za200zd872540318xf1&_p=1798057464863&gcs=G111&gcd=13t3t3t3t5l1']
 
-## Vertiv 2 secs=63 ok=37 err=[]
-   Global Product Specialist, Power | Delaware, OH, United States | 2026-12-22
-   Production Line Trainer | Lincoln, NE, United States | 2026-12-22
-2026-12-23 20:10:44,107 - INFO - [Ford] Found 7 postings
-2026-12-23 20:10:44,108 - INFO - Filter results: kept 7, rejected 0 (keyword), rejected 0 (location)
+#### https://careers.na.panasonic.com/
+200 https://careers.na.panasonic.com/ | Careers at Panasonic North America | Panasonic North America - United States
+Skip to content About Us Industries Products & Services News Careers Toggle Search Contact Us United States Our careers site is temporarily down. Efforts are underway to restore access as quickly as possible. Thank you for your patience and understanding. Check back soon to explore our career opportunities. Visit us at facebook Opens in a new tab V
+FR []
+  Skip to content => https://careers.na.panasonic.com/#main-content
+  Careers => https://careers.na.panasonic.com/
+   => https://careers.na.panasonic.com/
+  Careers Opens in a new tab => https://careers.na.panasonic.com/
+REQ ['https://app.hubspot.com/content-tools-menu/api/v1/tools-menu/has-permission-json?portalId=43645300']
 
-## Ford 7 secs=66 ok=26 err=[]
-   Principal Product & Field Safety Engineer, Ford Energy | United States | 2026-12-23
-   Manufacturing Engineer - Fluid Fills | Dearborn, MI, United States | 2026-12-23
-   Calibration HIL Development Engineer | Dearborn, MI, United States | 2026-12-23
-   Senior Validation Engineer - DCE | Long Beach, CA, United States | 2026-12-22
-   CAE Model Development and Automation | Allen Park, MI, United States | 2026-12-22
-   Site Reliability Engineer, CoreOS | Redford, MI, United States | 2026-12-22
-   Director of Product, Fleet Lifecycle Optimization | Dearborn, MI, United States | 2026-12-22
+#### https://careers.na.panasonic.com/jobs
+404 https://careers.na.panasonic.com/jobs | Error 404 | Page not found | Panasonic North America - United States
+Skip to content About Us Industries Products & Services News Careers Toggle Search Contact Us United States Page not found. Go Home Visit us at facebook Opens in a new tab Visit us at linkedin Opens in a new tab Visit us at instagram Opens in a new tab Visit us at youtube Opens in a new tab Visit us at tiktok Opens in a new tab About Us Our Busines
+FR []
+  Skip to content => https://careers.na.panasonic.com/jobs#main-content
+  Careers => https://careers.na.panasonic.com/
+  Go Home => https://careers.na.panasonic.com/
+   => https://careers.na.panasonic.com/
+  Careers Opens in a new tab => https://careers.na.panasonic.com/
+REQ ['https://app.hubspot.com/content-tools-menu/api/v1/tools-menu/has-permission-json?portalId=43645300']
+
+#### https://careers.aprilaire.com/jobs
+EXC TimeoutError('Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to "https://careers.aprilaire.com/jobs", waiting until "commit"\n')
+
+#### https://careers.amd.com/careers-home/jobs?limit=100
+EXC TimeoutError('Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to "https://careers.amd.com/careers-home/jobs?limit=100", waiting until "commit"\n')
+
+#### https://careers-ssoe.icims.com/jobs/search?ss=1
+EXC Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers-ssoe.icims.com/jobs/search?ss=1\nCall log:\n  - navigating to "https://careers-ssoe.icims.com/jobs/search?ss=1", waiting until "commit"\
+
+#### https://www.ssoe.com/careers/
+200 https://www.ssoe.com/careers/ | SSOE Careers | Great Place to Work Award Winner
+We value your privacy We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic. By clicking "Accept All", you consent to our use of cookies. Customise Reject All Accept All Powered by SSOE is currently experiencing an outage with our third-party application system. Right now, we have over 350 op
+FR ['about:blank', 'about:blank', 'about:blank']
+  careers@ssoe.com => mailto:careers@ssoe.com
+  Careers => https://www.ssoe.com/careers/
+  Menu Menu => https://www.ssoe.com/careers/#
+  Watch Video => https://www.ssoe.com/careers/#
+  Overview => https://www.ssoe.com/careers/#
+  Benefits => https://www.ssoe.com/careers/benefits/
+  Students & Early Career Professionals => https://www.ssoe.com/careers/students-and-early-career-professionals/
+  Current Job Openings => https://www.ssoe.com/careers-temp-page/
+  Agility and Autonomy => https://www.ssoe.com/careers/#agility-and-autonomy
+  A Human-Centric Outlook => https://www.ssoe.com/careers/#a-human-centric-outlook
+  The Best Tools and Technology => https://www.ssoe.com/careers/#the-best-tools-and-technology
+  Diverse Projects Worldwide => https://www.ssoe.com/careers/#diverse-projects-worldwide
+  Access to Leadership => https://www.ssoe.com/careers/#access-to-leadership
+  Pathways to Ownership => https://www.ssoe.com/careers/#pathways-to-ownership
+REQ ['https://www.ssoe.com/wp-content/plugins/search-filter-pro/public/assets/js/search-filter-build.min.js?ver=2.5.21', 'https://www.ssoe.com/wp-content/plugins/search-filter-pro/public/assets/js/chosen.jquery.min.js?ver=2.5.21', 'https://www.ssoe.com/wp-content/uploads/icon_search.svg', 'https://www.ssoe.com/wp-content/uploads/ssoe_safeguard-your-search_522x757.png', 'https://log.cookieyes.com/api/v1/log']
+
+#### https://www.marvin.com/careers
+200 https://www.marvin.com/careers | Careers at Marvin | Marvin
+Skip to main content Career Areas Locations Benefits Relocate to Warroad View All Jobs SEE YOURSELF IN YELLOW® Marvin Careers Hello and welcome. We’re so glad you’re here to explore new opportunities at Marvin. Apply today or connect with a recruiter to learn more! View All Jobs YOU ARE INVITED TO See Yourself at Marvin Marvin is a family-owned and
+FR ['https://12423397.fls.doubleclick.net/activityi;dc_pre=CJGs-9Wu6pgDFd5wHQMdCHUA4A;src=12423397;type=pgview;cat=flood0;rcb=7;ord=7185319104031;npa=0;aui', 'about:blank', 'https://gtm.marvin.com/_/service_worker/6cg0/sw_iframe.html?origin=https%3A%2F%2Fwww.marvin.com&1p=1', 'https://www.youtube.com/embed/shqJMwEZn_Q?autoplay=0&mute=1&controls=1&origin=https%3A%2F%2Fwww.marvin.com&playsinline=1&showinfo=0&rel=0&iv_load_poli']
+  Skip to main content => https://www.marvin.com/careers#main-content
+  Benefits => https://www.marvin.com/careers/marvin-benefits
+  Relocate to Warroad => https://www.marvin.com/careers/locations/warroad/relocate
+  View All Jobs => https://careers-marvin.icims.com/jobs/search?utm_source=marvin.com&utm_medium=referral&utm_campaign=referral&marvin_referrer=marvin.com&iis=Marvin.com&iisn=Careers+Page
+  Engineering => https://www.marvin.com/careers/areas/engineering
+  Logistics => https://www.marvin.com/careers/areas/driver
+  Manufacturing => https://www.marvin.com/careers/areas/manufacturing
+  Student Internships => https://www.marvin.com/careers/areas/students
+  Explore Career Areas => https://www.marvin.com/careers/areas
+  Warroad, MN => https://www.marvin.com/careers/locations/warroad
+  Eagan, MN => https://www.marvin.com/careers/locations/eagan
+  Fargo, ND => https://www.marvin.com/careers/locations/fargo
+  Denver, CO => https://www.marvin.com/careers/locations/denver
+  Grafton, ND => https://www.marvin.com/careers/locations/grafton
+REQ ['https://app.enzuzo.com/api/public/v1/analytics/93a28208-bc9b-11ef-b9f3-d7bbb2467ac6?__enzuzo_analyticsPayload=%257B%2522cookies-functional%2522%253Atr', 'https://kds-pixel.kargo.com/api/v1?gdpr=0&gdpr_consent=&us_privacy=&gpp=&gpp_sid=']
+
+#### https://emcorgroup.com/careers
+200 https://emcorgroup.com/careers | EMCOR Group, Inc. | Careers
+About Us Divisions Investor Relations Sustainability Careers Contact Our Locations 866.890.7794 > EMAIL US CAREERS Meet Our Employees Consider a Career with Us Trade Apprenticeships Military & Veterans EMCOR Companies. Where good work is VALUED RESPECTED REWARDED At EMCOR Group, we are driven by our core values of Mission First, People Always, whic
+FR []
+  Careers => https://emcorgroup.com/careers
+   => https://emcorgroup.com/careers/meetemcor
+   => https://emcorgroup.com/careers/meetemcor-recruitment
+   => https://emcorgroup.com/careers/trade-apprenticeships
+   => https://emcorgroup.com/careers#
+  About Us► => https://emcorgroup.com/careers#
+  Divisions► => https://emcorgroup.com/careers#
+  Investor Relations► => https://emcorgroup.com/careers#
+  Sustainability► => https://emcorgroup.com/careers#
+  Careers► => https://emcorgroup.com/careers#
+  Meet Our Employees => https://emcorgroup.com/careers/meetemcor
+  Consider a Career with Us => https://emcorgroup.com/careers/meetemcor-recruitment
+  Trade Apprenticeships => https://emcorgroup.com/careers/trade-apprenticeships
+  CAREERS => https://emcorgroup.com/careers
+REQ ['https://emcorgroup.com/updates/concrete-cms-9.5.4/concrete/css/features/search/frontend.css?ccm_nocache=65e49648dcdc4d204c4809dc01b5e0f03edd3f07']
+
+#### https://www.dynonobel.com/careers/
+200 https://www.dynonobel.com/careers/ | Dyno Nobel Careers | Dyno Nobel
+Skip to main Suppliers Contact Us Americas About Us Investor Centre Sustainability Products & Services Resource Hub News and Media Careers Search Careers Careers We are diversified, dedicated and driven How to Apply If you're interested in a career with an exciting company that has great employees and challenging opportunities, begin your search he
+FR ['https://www.youtube.com/embed/6V7-ONyYzb8', 'about:blank', 'https://d1eoo1tco6rr5e.cloudfront.net/350ks63/ilmlmtd/iframe', 'https://8965216.fls.doubleclick.net/activityi;dc_pre=CL702OGu6pgDFead-wAdJ3sASg;src=8965216;type=siter0;cat=siter0;rcb=3;ord=1263042271361;npa=0;auidd']
+  Skip to main => https://www.dynonobel.com/careers/#main
+  Learn more => https://phh.tbe.taleo.net/phh02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=43&org=DYNONOBEL
+  Learn more => https://www.dynonobel.com/careers/drive4dyno-nobel/
+  Learn more => https://www.dynonobel.com/careers/opportunities/meet-our-employees/
+  How to Apply => https://www.dynonobel.com/careers/opportunities/how-to-apply/
+  Our Culture and Values => https://www.dynonobel.com/careers/culture-and-values/
+  Diversity and Inclusion => https://www.dynonobel.com/careers/diversity-and-inclusion/
+  FAQs => https://www.dynonobel.com/careers/opportunities/faqs/
+  Apply Here => https://phh.tbe.taleo.net/phh02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=43&org=DYNONOBEL
+REQ []
+
+#### https://phh.tbe.taleo.net/phh02/ats/careers/v2/searchResults?org=DYNONOBEL&cws=43
+200 https://phh.tbe.taleo.net/phh02/ats/careers/v2/searchResults?org=DYNONOBEL&cws=43 | Search Results
+New Search Login Page Search Results Save Set a Job Alert Creating a Job Alert allows you to be notified by email of new opportunities that match this search criteria. Positions Matched 147 Just want to submit your resume? If you are unable to find an opportunity that interests you, you can submit your resume for general consideration. Apply Sort b
+FR []
+  New Search => https://phh.tbe.taleo.net/phh02/ats/careers/v2/jobSearch?org=DYNONOBEL&cws=43
+  Login Page => https://phh.tbe.taleo.net/phh02/ats/careers/v2/candidateLogin?org=DYNONOBEL&cws=43
+  Apply => https://phh.tbe.taleo.net/phh02/ats/careers/v2/applyRequisition?org=DYNONOBEL&cws=43
+  Apprentice Mechanic => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14389
+  View => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14389
+  Apply => https://phh.tbe.taleo.net/phh02/ats/careers/v2/applyRequisition?org=DYNONOBEL&cws=43&rid=14389
+  Asistente Técnico => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14368
+  View => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14368
+  Apply => https://phh.tbe.taleo.net/phh02/ats/careers/v2/applyRequisition?org=DYNONOBEL&cws=43&rid=14368
+  Blast Crew / General Laborer => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14386
+  View => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14386
+  Apply => https://phh.tbe.taleo.net/phh02/ats/careers/v2/applyRequisition?org=DYNONOBEL&cws=43&rid=14386
+  Blast Crew / General Laborer => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14434
+  View => https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14434
+REQ ['https://phh.tbe.taleo.net/phh02/ats/careers/v2/searchResults?org=DYNONOBEL&cws=43']
