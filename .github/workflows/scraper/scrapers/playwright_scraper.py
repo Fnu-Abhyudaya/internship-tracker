@@ -82,6 +82,8 @@ def _build_paginated_url(base_url: str, page_num: int) -> str:
          rf'\g<1>offset={(page_num - 1) * 25}'),
         (r'([?&])from=\d+',
          rf'\g<1>from={(page_num - 1) * 10}'),
+        (r'([?&])jobOffset=\d+',
+         rf'\g<1>jobOffset={(page_num - 1) * 20}'),
         (r'([?&])folderOffset=\d+',
          rf'\g<1>folderOffset={(page_num - 1) * 20}'),
     ]
@@ -303,6 +305,11 @@ class PlaywrightScraper(BaseScraper):
                 continue
 
             title = clean_text(link.get_text())
+            if self.pattern_only:
+                # Job cards that are one big link: use just the heading
+                head = link.find(['h2', 'h3', 'h4', 'h5'])
+                if head:
+                    title = clean_text(head.get_text())
             if title.lower().strip(' >→›»') in GENERIC_LINK_TEXT:
                 title = ''
             parent = link.find_parent(

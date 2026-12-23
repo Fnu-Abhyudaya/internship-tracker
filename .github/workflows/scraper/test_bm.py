@@ -1,32 +1,35 @@
-"""TEMPORARY probe."""
-import asyncio,re,json
+"""TEMPORARY."""
+import asyncio,re,json,time
+from . import main as M
+from .scrapers import oracle_scraper as o, workday_scraper as w
+o._is_recent=lambda *_:True; w.is_within_last_24_hours=lambda *_:True; o.MAX_PAGES=1; w.MAX_PAGES=2
+from .scrapers.company_configs import get_all_scrapers
 from .scrapers.playwright_scraper import get_browser, shutdown_browser
-from .scrapers.workday_scraper import WorkdayScraper
-UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
+N='Apple|ASML|HARMAN|Fresenius Medical Care|Fellow Products|Nokia|Dyno Nobel|Landis+Gyr|ZF Group|Hyundai|ITW|Applied Materials|Fortive|AECOM|Cummins|Modine|Atlas Copco|Bendix (Knorr-Bremse)'.split('|')
 cut=lambda x,n=900: re.sub(r'\s+',' ',str(x))[:n]
 async def main():
-    b=await get_browser(); c=await b.new_context(user_agent=UA)
-    async def post(n,u,d,hd={}):
-        r=await c.request.post(u,data=json.dumps(d),headers={'content-type':'application/json',**hd}); print('\n==',n,r.status)
-        try: return await r.json()
-        except Exception as e: print(repr(e)[:100],cut(await r.text(),300)); return {}
-    for d in ('aecom.jobs','cummins.jobs'):
-        j=await (await c.request.get(f'https://{d}/api/v1/solr/search?page=1&sort=date&location=usa&num_items=100')).json(); print('\nDE',d,list(j),j.get('pagination')); x=j['jobs']; print(len(x),cut(json.dumps({k:(v if len(str(v))<200 else '..') for k,v in x[0].items()}),1800))
-        p=await c.new_page(); await p.goto(f'https://{d}/locations/usa/jobs/?sort=date'); await p.wait_for_timeout(8000); print([h for h in await p.eval_on_selector_all('a[href]','e=>e.map(a=>a.href)') if x[0].get('guid','zz') in h or re.search('[0-9A-F]{32}',h)][:3])
-    for d,f in (('careers.modine.com',{}),('www.jobs.atlascopcogroup.com',{"mfield3":["United States"]}),('www.jobs.atlascopcogroup.com',{}),('jobs.danfoss.com',{"jobLocationCountry":["United States"]})):
-        for s in ('','date'):
-            j=await post('SF '+d+' '+s,f'https://{d}/services/recruiting/v1/jobs',{"locale":"en_US","pageNumber":0,"sortBy":s,"keywords":"","location":"","facetFilters":f,"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""}); print({k:(v if len(str(v))<100 else '..') for k,v in j.items()}); L=j.get('jobSearchResult') or []
-            if L: print(len(L),cut(json.dumps(L[0]),1300)); print([(z.get('response',z).get('unifiedStandardTitle'),z.get('response',z).get('unifiedStandardStart'),z.get('response',z).get('jobLocationShort')) for z in L][:10])
-    j=await post('ULTI','https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/JobBoardView/LoadSearchResults',{"opportunitySearch":{"Top":50,"Skip":0,"QueryString":"","OrderBy":[{"Value":"postedDateDesc","PropertyName":"PostedDate","Ascending":False}],"Filters":[]},"matchCriteria":{"PreferredJobs":[],"Educations":[],"LicenseAndCertifications":[],"Skills":[],"hasNoLicenses":False,"SkippedSkills":[]}}); print({k:(v if len(str(v))<100 else '..') for k,v in j.items()}); print(cut(json.dumps((j.get('opportunities') or [0])[0]),1800))
-    for u,s in (('https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=engineer','a[href*="job-invite"]'),('https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0','a[href*="JobDetail"]'),('https://jobs.apple.com/en-us/search?search=mechanical%20engineer&sort=newest&location=united-states-USA','a[href*="/details/"]')):
-        p=await c.new_page(); R=[]
-        p.on('request',lambda q:R.append((q.url,{k:v for k,v in q.headers.items() if 'key' in k.lower()},q.post_data)) if 'recruiting-solutions' in q.url and q.method=='POST' else None)
-        await p.goto(u,wait_until='domcontentloaded'); await p.wait_for_timeout(9000); l=p.locator(s); print('\nCARD',u,await l.count())
-        if await l.count(): print(cut(await l.first.evaluate('e=>{let x=e;for(let i=0;i<3;i++)x=x.parentElement;return x.outerHTML}'),2200)); print([cut(x,60) for x in await l.all_inner_texts()][:12])
-        t=await p.inner_text('body'); print(re.findall(r'.{0,30}\d+ .{0,12}(?:results|jobs|Jobs).{0,20}',t)[:4])
-        print([h for h in await p.eval_on_selector_all('a[href]','e=>e.map(a=>a.innerText.trim()+" => "+a.href)') if re.search('page=|offset',h,re.I)][:4]); 
-    w=WorkdayScraper('Fresenius','https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme'); w.filter_internships=False
-    r=await asyncio.wait_for(w.run(),170); print('\nFMC',len(r),w.pages_ok,w.errors[:3],[(x.title,x.location) for x in r[:6]])
-    p=await c.new_page(); q=await p.goto('https://jobs.freseniusmedicalcare.com/jobs?keyword=engineer&location_name=United%20States&location_type=4&sort_by=update_date'); await p.wait_for_timeout(9000); print('FMC2',q.status,p.url,cut(await p.inner_text('body'),700)); print([h for h in await p.eval_on_selector_all('a[href]','e=>e.map(a=>a.innerText.trim().slice(0,60)+" => "+a.href)') if re.search(r'\d{4,}|page',h)][:12])
+    S=[s for s in get_all_scrapers() if s.company_name in N]; print('found',len(S),'of',len(N)); sem=asyncio.Semaphore(4); U=[]
+    async def r(s):
+        async with sem:
+            s.filter_internships=False; t=time.time()
+            try: x=await asyncio.wait_for(s.run(),180)
+            except Exception as e: x=[]; print(s.company_name,'EXC',repr(e))
+            k=M.deduplicate_within_run(M.final_filter(x)); print(f'\n## {s.company_name} all={len(x)} matching={len(k)} secs={time.time()-t:.0f} ok={s.pages_ok} err={s.errors[:2]}')
+            for j in k[:5] or x[:4]: print('  ',j.title[:95],'|',j.location,'|',str(j.date_posted)[:10],'|',j.url[:170])
+            if x: U.append((s.company_name,(k or x)[0].url,(k or x)[0].title))
+    await asyncio.gather(*[r(s) for s in S])
+    b=await get_browser(); c=await b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
+    async def g(n,u,t,w=5000):
+        p=await c.new_page()
+        try: q=await p.goto(u,wait_until='domcontentloaded',timeout=40000); await p.wait_for_timeout(w); x=await p.inner_text('body'); print('LINK',n,q.status,'title on page:',t.lower()[:25] in x.lower() if t else '',await p.title()); 
+        except Exception as e: print('LINK',n,repr(e)[:150])
+        return p
+    for n,u,t in U: await (await g(n,u,t)).close()
+    p=await g('ASMLlist','https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Fix','',9000)
+    try: print(cut(await p.locator('a[href*="-j0"]').first.evaluate('e=>e.outerHTML'),1500))
+    except Exception as e: print(repr(e)[:200])
+    for u in ('https://www.promachbuilt.com/careers/','https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/'):
+        p=await g('PM',u,'',9000); print(p.url,cut(await p.inner_text('body'),500)); print([h[:200] for h in await p.eval_on_selector_all('a[href]','e=>e.map(a=>a.innerText.trim().slice(0,50)+" => "+a.href)') if re.search('ultipro|ukg|job|career|workday|icims',h,re.I)][:20])
+    p=await c.new_page(); R=[]; p.on('request',lambda q:R.append(q.post_data) if '/v1/jobs' in q.url else None); await p.goto('https://jobs.danfoss.com/search/?searchResultView=LIST&facetFilters=%7B%22jobLocationCountry%22%3A%5B%22United+States%22%5D%7D&pageNumber=0&sortBy=date'); await p.wait_for_timeout(9000); print('DANFOSS',R,cut(await p.inner_text('body'),400))
     await shutdown_browser()
 asyncio.run(main())
