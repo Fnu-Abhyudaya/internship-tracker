@@ -1,305 +1,50 @@
 
-#### https://careers.appliedmaterials.com/careers?query=mechanical&location=United+States&sort_by=timestamp
-200 https://careers.appliedmaterials.com/careers?query=mechanical&start=0&location=United+States&pid=790317610767&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0
-COUNT ['lp on your career journey Upload resume 415 jobs Sort: Latest Show map Turn on']
-JOBLINKS 24
-  Skip to main content => https://careers.appliedmaterials.com/careers?query=mechanical&start=0&location=United+States&pid=790317610767&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0#main-content
-  Capital Equipment Hardware engineer - Advanced Packaging San => https://careers.appliedmaterials.com/careers/job/790317610767
-  EPI SBU Product Management V (E5) Santa Clara,CA Engineering => https://careers.appliedmaterials.com/careers/job/790320302865
-  Manufacturing Technician ll (T2) Austin,TX Manufacturing Pos => https://careers.appliedmaterials.com/careers/job/790320327117
-  Manufacturing Engineer III Chandler,AZ Engineering Posted 2  => https://careers.appliedmaterials.com/careers/job/790320283881
-  Manufacturing Technician II Chandler,AZ Manufacturing Posted => https://careers.appliedmaterials.com/careers/job/790320284271
-  Manufacturing Technician ll (T2) Austin,TX Manufacturing Pos => https://careers.appliedmaterials.com/careers/job/790320284804
-  Configuration Management Engineer Austin,TX Engineering Post => https://careers.appliedmaterials.com/careers/job/790320271055
-  Servo Controls Engineer III - (E3) Santa Clara,CA Engineerin => https://careers.appliedmaterials.com/careers/job/790320267637
-  PG Privacy Policy => https://www.appliedmaterials.com/us/en/pages/candidate-privacy-policy.html
-  PG  => https://www.appliedmaterials.com/us/en/pages/privacy.html
-  PG Privacy Policy => https://www.appliedmaterials.com/us/en/pages/privacy.html
-XHR ('GET', 'https://careers.appliedmaterials.com/api/pcsx/search?domain=appliedmaterials.com&query=mechanical&location=United%20States&start=0&sort_by=timestamp&', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/pcsx/position_details?position_id=790317610767&domain=appliedmaterials.com&hl=en&queried_location=United+States', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/pcsx/match_details?position_id=790317610767&domain=appliedmaterials.com', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/pcsx/position_insights?position_id=790317610767&domain=appliedmaterials.com', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/pcsx/overrides?position_id=790317610767&domain=appliedmaterials.com&hl=en', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/pcsx/similar_positions?domain=appliedmaterials.com&position_id=790317610767', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/suggest?term=mechanical&dictionary=job_search&domain=appliedmaterials.com', '')
-   ('GET', 'https://careers.appliedmaterials.com/api/suggest?term=United+States&dictionary=position_profile_locations&domain=appliedmaterials.com&enableLocationGeocodeNormalization=true', '')
-   ('POST', 'https://careers.appliedmaterials.com/vslog?event=pageInteractiveTime&namespace=pcsx_job_search', '{"data_json":{"appName":"pcsx","pageNamespace":"pcsx_job_search","path":"/careers","visitCount":1,"pageVisitTs":1798058303151,"pageVisitTimeFromPageLoad":1485.7000000000116,"events":[{"eventName":"pcsx_search_results_loaded","ts":1798058304033,"timeFromPageLoad":2368.4000000000233},{"eventName":"pcsx_job_details_loaded","ts":1798058304305,"timeFromPageLoad":2640}],"apiMetrics":[{"name":"https://careers.appliedmaterials.com/api/pcsx/search?domain=appliedmaterials.com&query=mechanical&location=Uni')
+DE aecom.jobs ['featured_jobs', 'filters', 'jobs', 'meta', 'pagination'] {'has_more_pages': True, 'offset': 0, 'page': 1, 'page_size': 10, 'total': 1937, 'total_pages': 194}
+10 {"GeoLocation": "32.81039, -96.8067", "_version_": 1885390395458715648, "all_locations": ["75219", "Dallas", "Texas", "TX", "Dallas, Texas", "United States"], "buid": 55872, "city_exact": "Dallas", "city_slab_exact": "dallas/texas/usa/jobs::Dallas, TX", "company_buid_slab": "AECOM::55872", "company_buid_slab_exact": "AECOM::55872", "company_exact": "AECOM", "company_member": true, "company_slab_exact": "aecom/careers::AECOM", "country_ac": "United States", "country_exact": "United States", "country_short_exact": "USA", "country_slab_exact": "usa/jobs::United States", "date_added": "2026-12-23T17:50:24.389Z", "date_new": "2026-12-23T16:53:23Z", "date_updated": "2026-12-23T16:53:23Z", "description": "..", "django_ct": "seo.joblisting", "django_id": "0", "federal_contractor": true, "guid": "D39BE31A482D4B3EAECB4FC985A3DC26", "id": "seo.joblisting.D39BE31A482D4B3EAECB4FC985A3DC26", "is_posted": false, "job_category": "Information Technology", "job_function": "Corporate", "job_type": "Hybrid", "lat_long_buid_slab_exact": "32.81039::-96.8067::55872", "location_exact": "Dallas, TX", "network": true, "on_sites": [0], "onet_exact": ["11302100", "13111100"], "other": "[\"Corporate\"]", "reqid": "J10167682", "salted_date": "2026-12-23T23:44:12.505Z", "score": 1.4317608, "state_short": "TX", "state_short_exact": "TX", "title_exact": "Sr. Manager, Application Support - Time, Labor & Payroll Solutions (Hybrid)", "title_slab_exact": "sr-manager-application-support-time-labor-payroll-solutions-hybrid/jobs-in::Sr. Manager, Application Support - Time, Labor & Payroll Solutions (Hybrid)", "title_slug": "sr-manager-application-support-time-labor-payroll-solutions-hybrid"}
+['https://aecom.jobs/dallas-tx/sr-manager-application-support-time-labor-payroll-solutions-hybrid/D39BE31A482D4B3EAECB4FC985A3DC26/job/', 'https://aecom.jobs/denver-co/aviation-senior-program-manager/87AFC92A9E374578BFE89154E7F28F75/job/', 'https://aecom.jobs/atlanta-ga/sr-manager-application-support-time-labor-payroll-solutions-hybrid/682BAEDE81334C88891C4FEA453CAE0C/job/']
 
-#### https://fortive.eightfold.ai/careers?query=engineer&location=United+States&sort_by=timestamp
-200 https://fortive.eightfold.ai/careers?query=engineer&start=0&location=United+States&pid=893399246255&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0
-COUNT ['lp on your career journey Upload resume 36 jobs Sort: Latest Show map Manager']
-JOBLINKS 20
-  OUR COMPANIES => https://fortive.eightfold.ai/careers?query=engineer&start=0&location=United+States&pid=893399246255&sort_by=timestamp&filter_include_remote=1&filter_include_relocation=0#
-  Manager, Mechanical Engineering Fluke Everett, WA, United St => https://fortive.eightfold.ai/careers/job/893399246255
-  Construction Account Manager - Virginia Gordian United State => https://fortive.eightfold.ai/careers/job/893399348576
-  Construction Account Manager - Northern Virginia Gordian Uni => https://fortive.eightfold.ai/careers/job/893399348578
-  Sr. Electrical Engineer Industrial Scientific Pittsburgh, PA => https://fortive.eightfold.ai/careers/job/893399221942
-  Senior Sales Engineer ServiceChannel Remote, United States R => https://fortive.eightfold.ai/careers/job/893399071908
-  Continuous Improvement Leader Fluke Health Solutions Everett => https://fortive.eightfold.ai/careers/job/893399224869
-  Industrial Design Manager Fluke Everett, WA, United States H => https://fortive.eightfold.ai/careers/job/893399167540
-  Associate Software Engineer Accruent Austin, TX, United Stat => https://fortive.eightfold.ai/careers/job/893399068916
-XHR ('GET', 'https://fortive.eightfold.ai/api/pcsx/search?domain=fortive.com&query=engineer&location=United%20States&start=0&sort_by=timestamp&', '')
-   ('GET', 'https://fortive.eightfold.ai/api/pcsx/position_details?position_id=893399246255&domain=fortive.com&hl=en&queried_location=United+States', '')
-   ('GET', 'https://fortive.eightfold.ai/api/pcsx/match_details?position_id=893399246255&domain=fortive.com', '')
-   ('GET', 'https://fortive.eightfold.ai/api/pcsx/position_insights?position_id=893399246255&domain=fortive.com', '')
-   ('GET', 'https://fortive.eightfold.ai/api/suggest?term=engineer&dictionary=job_search&domain=fortive.com', '')
-   ('GET', 'https://fortive.eightfold.ai/api/suggest?term=United+States&dictionary=position_profile_locations&domain=fortive.com&enableLocationGeocodeNormalization=true', '')
-   ('GET', 'https://fortive.eightfold.ai/api/pcsx/similar_positions?domain=fortive.com&position_id=893399246255', '')
-   ('POST', 'https://fortive.eightfold.ai/vslog?event=pageInteractiveTime&namespace=pcsx_job_search', '{"data_json":{"appName":"pcsx","pageNamespace":"pcsx_job_search","path":"/careers","visitCount":1,"pageVisitTs":1798058303341,"pageVisitTimeFromPageLoad":1673.2000000000116,"events":[{"eventName":"pcsx_search_results_loaded","ts":1798058304039,"timeFromPageLoad":2371},{"eventName":"pcsx_job_details_loaded","ts":1798058304290,"timeFromPageLoad":2622.3000000000175}],"apiMetrics":[{"name":"https://fortive.eightfold.ai/api/pcsx/search?domain=fortive.com&query=engineer&location=United%20States&start=')
+DE cummins.jobs ['featured_jobs', 'filters', 'jobs', 'meta', 'pagination'] {'has_more_pages': True, 'offset': 0, 'page': 1, 'page_size': 10, 'total': 597, 'total_pages': 60}
+10 {"GeoLocation": "35.10499, -106.61003", "_version_": 1885383477861285888, "all_locations": ["87190", "Albuquerque", "New Mexico", "NM", "Albuquerque, New Mexico", "United States"], "buid": 13404, "city_exact": "Albuquerque", "city_slab_exact": "albuquerque/new-mexico/usa/jobs::Albuquerque, NM", "company_buid_slab": "Cummins Inc.::13404", "company_buid_slab_exact": "Cummins Inc.::13404", "company_exact": "Cummins Inc.", "company_member": true, "company_slab_exact": "cummins-inc/careers::Cummins Inc.", "country_ac": "United States", "country_exact": "United States", "country_short_exact": "USA", "country_slab_exact": "usa/jobs::United States", "date_added": "2026-12-23T15:22:19.828Z", "date_new": "2026-12-23T01:37:23Z", "date_updated": "2026-12-23T01:37:23Z", "description": "..", "django_ct": "seo.joblisting", "django_id": "0", "federal_contractor": true, "guid": "E1784C4B48254D61A73940EE3E05E8D9", "id": "seo.joblisting.E1784C4B48254D61A73940EE3E05E8D9", "is_posted": false, "job_category": "General Management", "job_shift": "On-site with Flexibility", "job_type": "Office", "lat_long_buid_slab_exact": "35.10499::-106.61003::13404", "location_exact": "Albuquerque, NM", "network": true, "on_sites": [0], "onet_exact": ["43601400", "43601100"], "other": "..", "reqid": "2443737", "salted_date": "2026-12-23T23:44:32.054Z", "score": 1.4317868, "state_short": "NM", "state_short_exact": "NM", "title_exact": "Administrative Associate - Level II - General Management", "title_slab_exact": "administrative-associate-level-ii-general-management/jobs-in::Administrative Associate - Level II - General Management", "title_slug": "administrative-associate-level-ii-general-management"}
+[]
 
-#### https://jobs.apple.com/en-us/search?search=mechanical&sort=newest&location=united-states-USA
-200 https://jobs.apple.com/en-us/search?search=mechanical&sort=newest&location=united-states-USA
-COUNT []
-JOBLINKS 49
-   => https://support.apple.com/home?cid=mc-ols-home-psp_home-nav_flyout-62023201
-  Profile => https://jobs.apple.com/app/en-us/profile/info
-  Sign In => https://jobs.apple.com/en-us/login
-  Search => https://jobs.apple.com/en-us/search
-  US-Store Leader => https://jobs.apple.com/en-us/details/200700411-3088/us-store-leader?team=APPST
-  See full role description => https://jobs.apple.com/en-us/details/200700411-3088/us-store-leader?team=APPST
-  US-Manager => https://jobs.apple.com/en-us/details/200702595-2880/us-manager?team=APPST
-  See full role description => https://jobs.apple.com/en-us/details/200702595-2880/us-manager?team=APPST
-  US-Manager => https://jobs.apple.com/en-us/details/200702600-3527/us-manager?team=APPST
-XHR ('GET', 'https://www.apple.com/search-services/suggestions/defaultlinks/?src=globalnav&locale=en_US', '')
+== SF careers.modine.com  200
+{'jobSearchResult': '..', 'totalJobs': 369}
+10 {"response": {"jobLocationShort": ["Kalamazoo, MI, USA "], "unifiedStandardEnd": "5/1/27", "supportedLocales": ["en_US"], "filter1": ["Production"], "unifiedUrlTitle": "1-General-Labor-Skid-Comp", "unifiedStandardStart": "12/2/26", "currency": ["USD"], "custRemoteOnsite": ["Onsite"], "id": "11529", "unifiedStandardTitle": "1 General Labor - Skid Comp", "jobLocationShortWithCoordinates": [{"value": "Kalamazoo, MI, USA ", "key": "42.2896532,-85.5856279"}], "urlTitle": "1-General-Labor-Skid-Comp"}}
+[('1 General Labor - Skid Comp', '12/2/26', ['Kalamazoo, MI, USA ']), ('Engineering/Program Management Intern', '10/14/26', ['Remote, USA ']), ('Senior IT Systems Desktop Engineer', '9/25/26', ['Remote, USA ']), ('Senior IT Systems Directory Services and Cloud Identity Specialist', '9/25/26', ['Remote, USA ']), ('Engineering/Program Management Intern', '10/14/26', ['Remote, USA ']), ('Assembler - Brazer', '11/11/26', ['Kalamazoo, MI, USA ']), ('Painter', '11/9/26', ['Kalamazoo, MI, USA ']), ('Quality Clerk', '12/3/26', ['Kalamazoo, MI, USA ']), ('Assembler', '11/19/26', ['Kalamazoo, MI, USA ']), ('Machine Preparer', '11/19/26', ['Kalamazoo, MI, USA '])]
 
-#### https://www.asml.com/en/careers/find-your-job?job_country=US
-200 https://www.asml.com/en/careers/find-your-job?job_country=US
-COUNT ['ound SEARCH Search now Create job alert 288 RESULTS PAGE 1 / 12 288 results found']
-JOBLINKS 28
-  Create job alert => https://www.asml.com/en/careers/job-alert-subscription?job_country=US&job_type=Fix
-  Subscribe => https://www.asml.com/en/careers/job-alert-subscription?job_country=US&job_type=Fix
-  NEW Field Service Engineer - HMI MBI Austin, TX, USCustomer  => https://www.asml.com/en/careers/find-your-job/field-service-engineer-hmi-mbi-j00350332
-  NEW Senior OPC Field Applications Engineer Austin, TX, USApp => https://www.asml.com/en/careers/find-your-job/senior-opc-field-applications-engineer-j00355101
-  NEW Supply Chain Manager Wilton, CT, USSourcing and Supply C => https://www.asml.com/en/careers/find-your-job/supply-chain-manager-j00346819
-  NEW Senior Manufacturing Equipment Safety Engineer San Diego => https://www.asml.com/en/careers/find-your-job/senior-manufacturing-equipment-safety-engineer-j00353739
-  NEW Milestone Project Lead Wilton, CT, USProjects, Programs  => https://www.asml.com/en/careers/find-your-job/milestone-project-lead-j00359011
-  NEW System Integration and Test Engineer San Diego, CA, USDe => https://www.asml.com/en/careers/find-your-job/system-integration-and-test-engineer-j00361388
-  NEW Production Engineer - G2M & Mechanical Competency Wilton => https://www.asml.com/en/careers/find-your-job/production-engineer-g2m-mechanical-competency-j00353717
-XHR ('POST', 'https://www.asml.com/api/search-token', '{"force":false}')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/saved-jobs.json?path=careers&path=saved-jobs', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/find-your-job.json?path=careers&path=find-your-job', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/find-your-job.json?path=en&path=careers&path=find-your-job', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/job-alert-subscription.json?job_country=US&job_type=Fix&path=careers&path=job-alert-subscription', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/find-your-job/field-service-engineer-hmi-mbi-j00350332.json', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/find-your-job/senior-opc-field-applications-engineer-j00355101.json', '')
-   ('GET', 'https://www.asml.com/_next/data/build-TfctsWXpff2fKS/en/careers/find-your-job/supply-chain-manager-j00346819.json', '')
-   ('POST', 'https://www.google.com/ccm/collect?rcb=12&frm=0&apvc=1&auid=1189618993.1798058317&dt=Find%20your%20job%20-%20Careers%20at%20ASML&tid=DC-12184559&en=page_view&dl=https%3A%2F%2Fwww.asml.com%2Fen%2Fcareers%2Ffind-your-job%3Fjob_country%3DUS&scrsrc=www.googletagma', '')
-   ('POST', 'https://www.google.com/ccm/collect?rcb=13&frm=0&apvc=0&auid=1189618993.1798058317&dt=Find%20your%20job%20-%20Careers%20at%20ASML&tid=AW-10963419880&en=page_view&dl=https%3A%2F%2Fwww.asml.com%2Fen%2Fcareers%2Ffind-your-job%3Fjob_country%3DUS&scrsrc=www.googleta', '')
-   ('POST', 'https://www.google.com/ccm/collect?rcb=18&frm=0&apvc=0&auid=1189618993.1798058317&dt=Find%20your%20job%20-%20Careers%20at%20ASML&tid=AW-447069270&en=page_view&dl=https%3A%2F%2Fwww.asml.com%2Fen%2Fcareers%2Ffind-your-job%3Fjob_country%3DUS&scrsrc=www.googletagm', '')
-   ('POST', 'https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=1189618993.1798058317&dt=Find%20your%20job%20-%20Careers%20at%20ASML&tid=AW-11436601823&en=page_view&dl=https%3A%2F%2Fwww.asml.com%2Fen%2Fcareers%2Ffind-your-job%3Fjob_country%3DUS&scrsrc=www.googletag', '')
+== SF careers.modine.com date 200
+{'jobSearchResult': '..', 'totalJobs': 369}
+10 {"response": {"jobLocationShort": ["Lexington, VA, USA "], "supportedLocales": ["en_US"], "filter1": ["Technical Services"], "unifiedUrlTitle": "Data-Center-HVAC-Technician-Senior", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "custRemoteOnsite": ["Remote"], "id": "11374", "unifiedStandardTitle": "Data Center HVAC Technician Senior", "jobLocationShortWithCoordinates": [{"value": "Lexington, VA, USA ", "key": "37.78402081,-79.4428157"}], "urlTitle": "Data-Center-HVAC-Technician-Senior"}}
+[('Data Center HVAC Technician Senior', '12/23/26', ['Lexington, VA, USA ']), ('Brazer', '12/23/26', ['Owatonna, MN, USA ']), ('Buyer Senior', '12/23/26', ['Grenada, MS, USA ']), ('Final Assembler', '12/23/26', ['Owatonna, MN, USA ']), ('Material Handler', '12/23/26', ['Owatonna, MN, USA ']), ('Data Center HVAC Technician IV', '12/23/26', ['Remote, USA ']), ('Final Assembly Lead', '12/23/26', ['Owatonna, MN, USA ']), ('Journeyman Welder - Afternoon', '12/23/26', ['Calgary, CAN ']), ('Manufacturing Engineer II', '12/23/26', ['Franklin, WI, USA ']), ('End of Line Test Supervisor', '12/23/26', ['Lexington, VA, USA '])]
 
-#### https://www.atlascopco.com/en-in/jobs/job-overview?country=United%20States&keyword=engineer
-200 https://www.jobs.atlascopcogroup.com/search/?q=&locationsearch=&searchResultView=LIST&skillsSearch=false&markerViewed=&carouselIndex=&facetFilters=%7B%22filter1%22%3A%5B%22Atlas+Copco%22%5D%2C%22mfiel
-COUNT ['d 1 Job type Employment type 1 to 10 of 23 results 1 to 10 of 23 results Sort by']
-JOBLINKS 13
-  View all Jobs => https://www.jobs.atlascopcogroup.com/go/All-Jobs/9849701/
-  Recruitment process => https://www.atlascopcogroup.com/en/careers/jobs/recruitment-process
-  Smart Factory IoT Security Engineer => https://www.jobs.atlascopcogroup.com/job/Smart-Factory-IoT-Security-Engineer/172260-en_US
-  Team Leader | Service | Pune => https://www.jobs.atlascopcogroup.com/job/Team-Leader-Service-Pune/178096-en_US
-  Project Engineer/Sr.Project Engineer => https://www.jobs.atlascopcogroup.com/job/Project-EngineerSr_Project-Engineer/172032-en_US
-  Lead Design Engineer - VT- GAP- Engineered Solutions GECIA - => https://www.jobs.atlascopcogroup.com/job/Lead-Design-Engineer-VT-GAP-Engineered-Solutions-GECIA-ID-178564/178564-en_US
-  Design Engineer/ Senior Design Engineer - GAP- Engineered So => https://www.jobs.atlascopcogroup.com/job/Design-Engineer-Senior-Design-Engineer-GAP-Engineered-Solutions-GECIA-%28178398%29/178398-en_US
-  Sr. Sales Engineer/ Territory Manager - AII => https://www.jobs.atlascopcogroup.com/job/Sr_-Sales-Engineer-Territory-Manager-AII/177889-en_US
-  Regional Sales & Marketing Manager => https://www.jobs.atlascopcogroup.com/job/Regional-Sales-&amp;-Marketing-Manager/179154-en_US
-  PG  => https://www.jobs.atlascopcogroup.com/search/?q=&locationsearch=&searchResultView=LIST&skillsSearch=false&markerViewed=&carouselIndex=&facetFilters=%7B%22filter1%22%3A%5B%22Atlas+Copco%22%5D%2C%22mfield3%22%3A%5B%22India%22%5D%7D&pageNumber=0&country=United
-  PG  => https://www.jobs.atlascopcogroup.com/search/?q=&locationsearch=&searchResultView=LIST&skillsSearch=false&markerViewed=&carouselIndex=&facetFilters=%7B%22filter1%22%3A%5B%22Atlas+Copco%22%5D%2C%22mfield3%22%3A%5B%22India%22%5D%7D&pageNumber=0&country=United
-  PG Language of job => https://www.jobs.atlascopcogroup.com/search/?q=&locationsearch=&searchResultView=LIST&skillsSearch=false&markerViewed=&carouselIndex=&facetFilters=%7B%22filter1%22%3A%5B%22Atlas+Copco%22%5D%2C%22mfield3%22%3A%5B%22India%22%5D%7D&pageNumber=0
-  PG Ceština (Ceská republika) => https://www.jobs.atlascopcogroup.com/search/?q=&locationsearch=&searchResultView=LIST&skillsSearch=false&markerViewed=&carouselIndex=&facetFilters=%7B%22filter1%22%3A%5B%22Atlas+Copco%22%5D%2C%22mfield3%22%3A%5B%22India%22%5D%7D&pa
-XHR ('GET', 'https://performancemanager5.successfactors.eu/verp/vmod_3/rmk-jobs-search/index.json?tag=b2611m.13', '')
-   ('GET', 'https://www.jobs.atlascopcogroup.com/services/t/l?referrer=&ctid=8a1a3420-2cdd-47e8-ae09-6753ed3b1f9e&landing=https%3A%2F%2Fwww.jobs.atlascopcogroup.com%2Fsearch%2F%3Fq%3D%26locationsearch%3D%26searchResultView%3DLIST%26skillsSearch%3Dfalse%26markerViewed%3D%2', '')
-   ('GET', 'https://performancemanager5.successfactors.eu/verp/vmod_3/ui/rmk-jobs-search/resources_4.81.2/asset-manifest-entrypoints.json?tag=b2611m.13', '')
-   ('POST', 'https://www.jobs.atlascopcogroup.com/services/recruiting/v1/jobs', '{"facetingOnly":true,"categoryId":0,"brand":"","locale":"en_US","keywords":"","location":"","facetFields":["filter1","mfield3"],"facetFilters":{"filter1":["Atlas Copco"],"mfield3":["India"]},"alertId":"","skills":[],"rcmCandidateId":""}')
-   ('POST', 'https://www.jobs.atlascopcogroup.com/services/recruiting/v1/jobs', '{"locale":"en_US","pageNumber":0,"sortBy":"","keywords":"","location":"","facetFilters":{"filter1":["Atlas Copco"],"mfield3":["India"]},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""}')
+== SF www.jobs.atlascopcogroup.com  200
+{'jobSearchResult': '..', 'totalJobs': 553}
+10 {"response": {"unifiedStandardEnd": "1/1/27", "supportedLocales": ["en_US"], "filter1": ["Atlas Copco"], "unifiedUrlTitle": "QC-Technician-B-shift", "unifiedStandardStart": "8/17/26", "currency": ["USD"], "filter2": ["Service"], "id": "173064", "unifiedStandardTitle": "QC Technician- B-shift", "urlTitle": "QC-Technician-B-shift"}}
+[('QC Technician- B-shift', '8/17/26', None), ('ME _ Snr Advance Manufacturing Engineer', '8/30/26', None), ('Manufacturing Engineer', '9/15/26', None), ('Mechanical Designer/ Engineer', '9/15/26', None), ('Electrical Engineer', '9/15/26', None), ('Field Service Engineer - US EG', '5/19/25', None), ('Product Sales Development Manager, VTS', '7/16/26', None), ('Quality Manager', '7/8/26', None), ('Technical Training Coordinator', '9/24/26', None), ('Sales Engineer - Rust Belt', '10/12/26', None)]
 
-#### https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=engineer
-200 https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=engineer
-COUNT []
-JOBLINKS 12
-  Pune India On-site Engineering / Research & Development Prof => https://careers.knorr-bremse.com/job-invite/12312/?locale=en_US
-  Acuña Mexico On-site Quality Professional Bendix Full-time R => https://careers.knorr-bremse.com/job-invite/12159/?locale=en_US
-  Acuña Mexico On-site Supply Chain Professional Bendix Full-t => https://careers.knorr-bremse.com/job-invite/12077/?locale=en_US
-  Acuña Mexico On-site Engineering / Research & Development Pr => https://careers.knorr-bremse.com/job-invite/11200/?locale=en_US
-  Grain Valley, MO United States On-site Engineering / Researc => https://careers.knorr-bremse.com/job-invite/10900/?locale=en_US
-  Avon, OH United States On-site Engineering / Research & Deve => https://careers.knorr-bremse.com/job-invite/12161/?locale=en_US
-  Acuña Mexico On-site Engineering / Research & Development Pr => https://careers.knorr-bremse.com/job-invite/11218/?locale=en_US
-  Grain Valley, MO United States On-site Engineering / Researc => https://careers.knorr-bremse.com/job-invite/12162/?locale=en_US
-  Bowling Green, KY United States On-site Quality Professional => https://careers.knorr-bremse.com/job-invite/12012/?locale=en_US
-  PG Opens in a new tab. => https://www.xing.com/pages/knorr-bremse
-  PG  => https://www.xing.com/pages/knorr-bremse
-XHR ('GET', 'https://careers.knorr-bremse.com/services/t/l?referrer=&ctid=051819a5-c661-4e7d-bd4a-d54245494bce&landing=https%3A%2F%2Fcareers.knorr-bremse.com%2FBendix%2Fcontent%2Fsearch%2F%3Flocale%3Den_US%26keyword%3Dengineer&brand=Bendix&_=1798058316920', '')
-   ('POST', 'https://production.api.recruiting-solutions.org/search', '{"count":true,"facets":["remote,count:5000","functionalArea,count:5000","entryLevel,count:5000","brand,count:5000","addresses/city,count:5000","addresses/country,count:5000","addresses/name,count:5000","employmentType,count:5000"],"filter":"language eq \'en_US\' and datePosted lt 2026-12-23T20:38:38.201Z","search":"*","skip":0,"top":0}')
-   ('POST', 'https://production.api.recruiting-solutions.org/search', '{"count":true,"facets":[],"filter":"datePosted lt 2026-12-23T20:38:38.760Z and language eq \'en_US\'","search":"/.*engineer.*/","queryType":"full","searchFields":"jobId,title,description,addresses/city,addresses/country,addresses/name,legalEntity","skip":0,"top":12}')
-   ('POST', 'https://production.api.recruiting-solutions.org/search', '{"count":true,"facets":["addresses/country,count:5000"],"filter":"language eq \'en_US\' and datePosted lt 2026-12-23T20:38:39.398Z","search":"*","skip":0,"top":0}')
-   ('POST', 'https://production.api.recruiting-solutions.org/search', '{"count":true,"facets":["addresses/city,count:5000"],"filter":"language eq \'en_US\' and datePosted lt 2026-12-23T20:38:39.399Z","search":"*","skip":0,"top":0}')
+== SF www.jobs.atlascopcogroup.com date 200
+{'jobSearchResult': '..', 'totalJobs': 553}
+10 {"response": {"jobLocationShort": ["Voorheesville, NY, USA, 12186<br/>"], "supportedLocales": ["en_US"], "jobLocationCountry": ["United States"], "filter1": ["Atlas Copco"], "filter2": ["Supply Chain/Logistics"], "jobLocationShortWithCoordinates": [{"value": "Voorheesville, NY, USA, 12186<br/>", "key": "42.6586457,-73.9422277"}], "unifiedStandardEnd": "2/27/27", "unifiedUrlTitle": "Purchasing-Team-Leader", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "id": "179193", "unifiedStandardTitle": "Purchasing Team Leader", "urlTitle": "Purchasing-Team-Leader"}}
+[('Purchasing Team Leader', '12/23/26', ['Voorheesville, NY, USA, 12186<br/>']), ('Service Technician', '12/23/26', None), ('Onsite Service Engineer - TX', '12/23/26', None), ('Conversion Onsite Service Engineer - NM', '12/23/26', None), ('Conversion Onsite Service Engineer - TX', '12/23/26', None), ('Onsite Service Engineer - AZ', '12/23/26', ['Phoenix, AZ, USA, 85040<br/>']), ('Materials Coordinator', '12/23/26', None), ('Material Handler 1', '12/23/26', None), ('Integration Technician', '12/23/26', None), ('Materials Coordinator', '12/23/26', None)]
 
-#### https://cummins.jobs/jobs/?location=united+states&q=engineer&sort=date
-200 https://cummins.jobs/jobs/?location=united+states&q=engineer&sort=date
-COUNT [' Already Applied? Current CMI Employees 418 Jobs Sorted By Date Filter by Care']
-JOBLINKS 41
-  Skip To Main Content => https://cummins.jobs/jobs/?location=united+states&q=engineer&sort=date#main
-  Relevance => https://cummins.jobs/jobs/?location=united%20states&q=engineer&sort=relevance
-  Service (225) => https://cummins.jobs/career-path/service/jobs/?location=united+states&q=engineer&sort=date
-  Engineering (76) => https://cummins.jobs/career-path/engineering/jobs/?location=united+states&q=engineer&sort=date
-  Manufacturing (57) => https://cummins.jobs/career-path/manufacturing/jobs/?location=united+states&q=engineer&sort=date
-  Supply Chain (16) => https://cummins.jobs/career-path/supply-chain/jobs/?location=united+states&q=engineer&sort=date
-  Logistics (14) => https://cummins.jobs/career-path/logistics/jobs/?location=united+states&q=engineer&sort=date
-  Technician (221) => https://cummins.jobs/recruitment-job-type/technician/jobs/?location=united+states&q=engineer&sort=date
-  Exempt - Experienced (58) => https://cummins.jobs/recruitment-job-type/exempt-experienced/jobs/?location=united+states&q=engineer&sort=date
-XHR ('GET', 'https://cummins.jobs/api/v1/solr/search?q=engineer&location=united+states&page=1&sort=date&num_items=10', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=16&frm=0&apvc=1&ae=g&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt=n&npa=1&ep.', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=0&tid=DC-15584084&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt=', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=5&frm=0&apvc=0&tid=DC-15205718&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt=n', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=0&tid=DC-14708416&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt=n', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=0&tid=AW-10944016150&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&na', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=8&frm=0&apvc=0&tid=AW-591470746&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt=', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=14&frm=0&apvc=0&tid=AW-872560863&en=page_view&dl=https%3A%2F%2Fcummins.jobs%2Fjobs%2F%3Flocation%3Dunited%2Bstates%26q%3Dengineer%26sort%3Ddate&scrsrc=www.googletagmanager.com&rnd=1078855791.1798058327&navt', '')
-   ('POST', 'https://pagead2.googlesyndication.com/ccm/collect?rcb=17&frm=0&apvc=0&tid=AW-11429882540&en=page_view&dl=htt
+== SF www.jobs.atlascopcogroup.com  200
+{'jobSearchResult': '..', 'totalJobs': 1630}
+10 {"response": {"supportedLocales": ["en_US"], "filter1": ["Bolaite"], "unifiedUrlTitle": "Sales-Engineer-Zhejiang", "unifiedStandardStart": "3/11/25", "currency": ["CNY"], "filter2": ["Sales"], "id": "148705", "unifiedStandardTitle": "Sales Engineer-Zhejiang", "urlTitle": "Sales-Engineer-Zhejiang"}}
+[('Sales Engineer-Zhejiang', '3/11/25', None), ('Monteur (vast contract)', '9/2/26', None), ('Product Manager', '8/6/26', None), ('Sales Development Representative', '8/2/26', None), ('Field Service Engineer (172093)', '7/23/26', None), ('Smart Factory IoT Security Engineer', '7/31/26', None), ('Manufacturing Engineer 1', '8/11/26', None), ('Technical Support - Technical Project Lead', '9/2/26', None), ('Installation Supervisor 1 1', '9/17/26', None), ('Assembly worker (172606)', '8/5/26', None)]
 
-#### https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc
-200 https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc
-COUNT ['esearcher Irvine, CA, US, 92618 Dec 15, 2026 Results 1 – 25 of 138 Page 1 of 6 « 1']
-JOBLINKS 25
-  Vehicle Packaging Manager => https://careers-americas.hyundai.com/hatci/job/Ann-Arbor-Vehicle-Packaging-Manager-MI-48108/1443446300/
-  OBD Fleet Durability Analytics Engineer => https://careers-americas.hyundai.com/hatci/job/Superior-Township-OBD-Fleet-Durability-Analytics-Engineer-MI-48198/1396471500/
-  R&D Quality Assurance Manager => https://careers-americas.hyundai.com/hatci/job/superior-township-R&D-Quality-Assurance-Manager-MI-48198/1453619100/
-  Talent Acquisition Manager => https://careers-americas.hyundai.com/hatci/job/Superior-Township-Talent-Acquisition-Manager-MI-48198/1413887700/
-  OBD Certification Engineer => https://careers-americas.hyundai.com/hatci/job/superior-township-OBD-Certification-Engineer-MI-48198/1460548200/
-  Vehicle Safety Senior Engineer => https://careers-americas.hyundai.com/hatci/job/superior-township-Vehicle-Safety-Senior-Engineer-MI-48198/1460557400/
-  OBD Certification Engineer I => https://careers-americas.hyundai.com/hatci/job/superior-township-OBD-Certification-Engineer-I-MI-48198/1460551700/
-  OBD Certification Technician => https://careers-americas.hyundai.com/hatci/job/superior-township-OBD-Certification-Technician-MI-48198/1460553200/
-  Emissions and OBD Engine Calibration Fleet Manager => https://careers-americas.hyundai.com/hatci/job/superior-township-Emissions-and-OBD-Engine-Calibration-Fleet-Manager-MI-48198/1433448000/
-  PG 2 => https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=25
-  PG 3 => https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=50
-  PG 4 => https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=75
-  PG 5 => https://careers-americas.hyundai.com/hatci/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=100
-XHR ('GET', 'https://careers-americas.hyundai.com/services/t/l?referrer=&ctid=eaa0ddf9-b33f-4173-8d11-759b6c36c6ea&landing=https%3A%2F%2Fcareers-americas.hyundai.com%2Fhatci%2Fsearch%2F%3Fq%3D%26sortColumn%3Dreferencedate%26sortDirection%3Ddesc&brand=hatci&_=1798058329934', '')
+== SF www.jobs.atlascopcogroup.com date 200
+{'jobSearchResult': '..', 'totalJobs': 1630}
+10 {"response": {"jobLocationShort": ["Voorheesville, NY, USA, 12186<br/>"], "supportedLocales": ["en_US"], "jobLocationCountry": ["United States"], "filter1": ["Atlas Copco"], "filter2": ["Supply Chain/Logistics"], "jobLocationShortWithCoordinates": [{"value": "Voorheesville, NY, USA, 12186<br/>", "key": "42.6586457,-73.9422277"}], "unifiedStandardEnd": "2/27/27", "unifiedUrlTitle": "Purchasing-Team-Leader", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "id": "179193", "unifiedStandardTitle": "Purchasing Team Leader", "urlTitle": "Purchasing-Team-Leader"}}
+[('Purchasing Team Leader', '12/23/26', ['Voorheesville, NY, USA, 12186<br/>']), ('CSO Services Supervisor - Volta Redonda | Customer Center CT', '12/23/26', None), ('Market & Portfolio Manager (w/m/d)', '12/23/26', None), ('Marketing and Sales Intelligence Intern AII | Customer Center', '12/23/26', None), ('Service Technician', '12/23/26', None), ('Onsite Service Engineer - TX', '12/23/26', None), ('Conversion Onsite Service Engineer - NM', '12/23/26', None), ('Especialista Tecnico', '12/23/26', None), ('Conversion Onsite Service Engineer - TX', '12/23/26', None), ('Onsite Service Engineer - AZ', '12/23/26', ['Phoenix, AZ, USA, 85040<br/>'])]
 
-#### https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-200 https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-COUNT ['OUNTRY JOB FAMILIES SEARCH JOBS 1-20 of 323 results Filters Applied (reset) Sort ']
-JOBLINKS 165
-  Skip to content => https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0#main
-  Harman => https://jobs.harman.com/
-  LOG IN => https://jobsearch.harman.com/en_US/careers/Login?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-  CREATE ACCOUNT => https://jobsearch.harman.com/en_US/careers/ApplicationMethods?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-  About Us => https://jobs.harman.com/AboutUs
-  Why We Stand Out => https://jobs.harman.com/AboutUs#whyWeStandOut
-  Areas of Excellence => https://jobs.harman.com/AboutUs#ourAreasOfExcellence
-  AUTOMOTIVE => https://jobs.harman.com/Automotive
-  LIFESTYLE => https://jobs.harman.com/Lifestyle
-  PG Skip to content => https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0#main
-  PG LOG IN => https://jobsearch.harman.com/en_US/careers/Login?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-  PG CREATE ACCOUNT => https://jobsearch.harman.com/en_US/careers/ApplicationMethods?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0
-  PG English => https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0#
-XHR 
+== SF jobs.danfoss.com  200
+{'totalJobs': 0}
 
-#### https://careers.itw.com/us/en/search-results
-200 https://careers.itw.com/us/en/search-results
-COUNT [' Job Alert Manage Alerts Available jobs 734 results found No result found Search ', 'within results 1 -10 of 734 results Sort by: Relevance Recent job']
-JOBLINKS 21
-  Saved jobs (0) => https://careers.itw.com/us/en/jobcart
-  Installation Technician => https://careers.itw.com/us/en/job/JR10589/Installation-Technician
-  Apply Now => https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR10589EXTERNALENUS
-  Service Technician I - IV => https://careers.itw.com/us/en/job/JR11654/Service-Technician-I-IV
-  Apply Now => https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR11654EXTERNALENUS
-  Manufacturing Process Engineer => https://careers.itw.com/us/en/job/JR9127/Manufacturing-Process-Engineer
-  Apply Now => https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR9127EXTERNALENUS
-  CNC & Production Equipment Maintenance Technician => https://careers.itw.com/us/en/job/JR11191/CNC-Production-Equipment-Maintenance-Technician
-  Apply Now => https://careers.itw.com/us/en/apply?jobSeqNo=ITWITWUSJR11191EXTERNALENUS
-XHR ('GET', 'https://content-us.phenompeople.com/api/ITWITWUS/globalSearchConfig?locale=en_us&siteType=external&deviceType=desktop&payload=%7B%22ddoKey%22%3A%22globalSearchConfig%22%7D', '')
+== SF jobs.danfoss.com date 200
+{'totalJobs': 0}
 
-#### https://careers.landisgyr.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc
-200 https://careers.landisgyr.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc
-COUNT ['22476 United States (Remote), US Dec 7, 2026 Results 1 – 25 of 37 Page 1 of 2 « 1 ']
-JOBLINKS 26
-  All Openings => https://careers.landisgyr.com/go/View-All-Jobs-Available/4488801/
-  Meter Reader => https://careers.landisgyr.com/job/Kirkland-Meter-Reader-WA-98033/1460395833/
-  Technical Implementation Engineer I => https://careers.landisgyr.com/job/Alpharetta-Technical-Implementation-Engineer-I-GA-30004/1459872533/
-  Technical Implementation Engineer I => https://careers.landisgyr.com/job/Alpharetta-Technical-Implementation-Engineer-I-GA-30004/1459872333/
-  Co-op - Mechanical Engineering => https://careers.landisgyr.com/job/Lafayette-Co-op-Mechanical-Engineering-IN/1459879933/
-  Staff Engineer, AI Development => https://careers.landisgyr.com/job/Alpharetta-Staff-Engineer%2C-AI-Development-GA-30004/1410560233/
-  Co-op - General Engineering Lab and Test Engineering => https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/
-  PKI Engineer => https://careers.landisgyr.com/job/Alpharetta-PKI-Engineer-GA-30004/1450445233/
-  Product Manager => https://careers.landisgyr.com/job/United-States-%28Remote%29-Product-Manager/1440735933/
-  PG 2 => https://careers.landisgyr.com/search/?q=&sortColumn=referencedate&sortDirection=desc&optionsFacetsDD_country=US&startrow=25
-  PG » => https://careers.landisgyr.com/search/?q=&sortColumn=referencedate&sortDirection=desc&optionsFacetsDD_country=US&startrow=25
-XHR ('GET', 'https://careers.landisgyr.com/services/t/l?referrer=&ctid=44ceff42-4972-49f2-b9f4-9bce39ddd6ed&landing=https%3A%2F%2Fcareers.landisgyr.com%2Fsearch%2F%3Fq%3D%26optionsFacetsDD_country%3DUS%26sortColumn%3Dreferencedate%26sortDirection%3Ddesc&brand=&_=1798058343', '')
-   ('POST', 'https://careers.landisgyr.com/services/jobs/options/facetValues/', '{"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["country","location","customfield2","customfield4","customfield5","customfield3","customfield1"],"sort":"index","showPicklistAllLocales":true},"filterquery":{}}')
+== ULTI 200
+{'opportunities': [], 'totalCount': 0, 'initialTotalOpportunitiesCount': 0, 'locations': []}
+0
 
-#### https://careers.modine.com/search/?q=&sortColumn=referencedate&sortDirection=desc
-200 https://careers.modine.com/search/?q=&sortColumn=referencedate&sortDirection=desc&searchResultView=LIST
-COUNT ['on Remote, Onsite or Hybrid? 1 to 10 of 369 results 1 to 10 of 369 results Sort b']
-JOBLINKS 17
-  Corporate / Professional => https://careers.modine.com/go/CorporateProfessional/9564000/
-  Engineering / Technical => https://careers.modine.com/go/EngineeringTechnical/9564100/
-  Manufacturing Hourly => https://careers.modine.com/go/Manufacturing-Hourly/9564200/
-  Operations / Supply Chain => https://careers.modine.com/go/OperationsSupply-Chain/9564300/
-  Internships / Co-Ops => https://careers.modine.com/go/InternCo-op/9564400/
-  All Jobs => https://careers.modine.com/go/All-Jobs/9564500/
-  1 General Labor - Skid Comp => https://careers.modine.com/job/1-General-Labor-Skid-Comp/11529-en_US
-  Engineering/Program Management Intern => https://careers.modine.com/job/EngineeringProgram-Management-Intern/10633-en_US
-  Senior IT Systems Desktop Engineer => https://careers.modine.com/job/Senior-IT-Systems-Desktop-Engineer/10314-en_US
-XHR ('GET', 'https://careers.modine.com/services/t/l?referrer=&ctid=2ffdc236-2ba6-460c-9546-7d55924379c1&landing=https%3A%2F%2Fcareers.modine.com%2Fsearch%2F%3Fq%3D%26sortColumn%3Dreferencedate%26sortDirection%3Ddesc&brand=&_=1798058344179', '')
-   ('GET', 'https://hcm41.sapsf.com/verp/vmod_3/rmk-jobs-search/index.json?tag=b2611m.13', '')
-   ('GET', 'https://hcm41.sapsf.com/verp/vmod_3/ui/rmk-jobs-search/resources_4.81.2/asset-manifest-entrypoints.json?tag=b2611m.13', '')
-   ('POST', 'https://careers.modine.com/services/recruiting/v1/jobs', '{"locale":"en_US","pageNumber":0,"sortBy":"","keywords":"","location":"","facetFilters":{},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""}')
-
-#### https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc
-200 https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc&w=&wc=&we=&wpst=
-COUNT [' English Sign In ProMach Careers Search 0 opportunities By job title, company, store ', 'job alerts for this search Showing 0 of 0 opportunities Sort Filter by Location Filte']
-JOBLINKS 4
-  View Locations => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc&w=&wc=&we=&wpst=#
-  View Job Categories => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc&w=&wc=&we=&wpst=#
-  Skip => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc&w=&wc=&we=&wpst=#
-   => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=engineer&o=postedDateDesc&w=&wc=&we=&wpst=#
-XHR ('GET', 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/Locations/Suggest?text=test&f=pjson&_=1798058351464', '')
-   ('POST', 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/JobBoardView/GetFilters', '{"excludeFields":[]}')
-   ('GET', 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/JobBoardView/GetArcgisToken?_=1798058351465', '')
-   ('POST', 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/JobBoardView/LoadSearchResults', '{"opportunitySearch":{"Top":50,"Skip":0,"QueryString":"engineer","OrderBy":[{"Value":"postedDateDesc","PropertyName":"PostedDate","Ascending":false}],"Filters":[{"t":"TermsSearchFilterDto","fieldName":4,"extra":null,"values":[]},{"t":"TermsSearchFilterDto","fieldName":5,"extra":null,"values":[]},{"t":"TermsSearchFilterDto","fieldName":6,"extra":null,"values":[]},{"t":"TermsSearchFilterDto","fieldName":37,"extra":null,"values":[]}]},"matchCriteria":{"PreferredJobs":[],"Educations":[],"LicenseAndC')
-   ('GET', 'https://ignite.cdn.ultipro.com/dls-cdn/ignite/latest/web-components/ignite/svg/search.svg?v=1798058353854', '')
-
-#### https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc
-200 https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc
-COUNT ['ssionals | Experienced Garrett, IN, US, 46738 Results 1 – 25 of 135 Page 1 of 6 « 1']
-JOBLINKS 62
-   => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc#content
-   => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc#
-  Home => https://jobs.zf.com/
-  Talent Network => https://jobs.zf.com/talentcommunity/subscribe/?locale=en_US
-  Language => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc#
-  Ceština (Ceská republika) => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc&locale=cs_CZ
-  Deutsch (Deutschland) => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc&locale=de_DE
-  English (United States) => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc&locale=en_US
-  Español (España) => https://jobs.zf.com/search/?q=&optionsFacetsDD_country=US&sortColumn=referencedate&sortDirection=desc&locale=es_ES
-  PG  => https://www.zf.com/mobile/en/homepage/homepage.html
-  PG 2 => https://jobs.zf.com/search/?q=&sortColumn=referencedate&sortDirection=desc&optionsFacetsDD_country=US&startrow=25
-  PG 3 => https://jobs.zf.com/search/?q=&sortColumn=referencedate&sortDirection=desc&optionsFacetsDD_country=US&startrow=50
-  PG 4 => https://jobs.zf.com/search/?q=&sortColumn=referencedate&sortDirection=desc&optionsFacetsDD_country=US&startrow=75
-XHR ('GET', 'https://jobs.zf.com/services/t/l?referrer=&ctid=dd88933a-756d-4518-a9a5-f142d7069794&landing=https%3A%2F%2Fjobs.zf.com%2Fsearch%2F%3Fq%3D%26optionsFacetsDD_country%3DUS%26sortColumn%3Dreferencedate%26sortDirection%3Ddesc&brand=&_=1798058356894', '')
-   ('POST', 'https://jobs.zf.com/services/jobs/options/facetValues/', '{"page":0,"keywords":"","locationsearch":"","sortby":"referencedate","sortdir":"desc","sortfield":"title","recordsperpage":25,"startrow":0,"facetquery":{"facet":true,"mincount":1,"limit":5000,"fields":["facility","shifttype","country","customfield4"],"sort":"index","showPicklistAllLocales":true},"filterquery":{}}')
-
-==  EF2 appliedmaterials.com 403 39 {"message": "Not authorized for PCSX"} 
-
-==  PCSX appliedmaterials.com 200 26170 {"status": 200, "error": {"message": "", "body": ""}, "data": {"positions": [{"id": 790317610767, "displayJobId": "R2625216", "name": "Capital Equipment Hardware engineer - Advanced Packaging", "locations": ["Santa Clara,CA"], "standardizedLocations": ["Santa Clara, CA, US"], "postedTs": 1797984000, "solrScore": null, "stars": 0, "department": "Engineering", "creationTs": 1785456000, "isHot": 0, "workLocationOption": "onsite", "locationFlexibility": null, "atsJobId": "R2625216", "positionUrl": "/careers/job/790317610767"}, {"id": 790320302865, "displayJobId": "R2636261", "name": "EPI SBU Product Management V (E5)", "locations": ["Santa Clara,CA"], "standardizedLocations": ["Santa Clara, CA, US"], "postedTs": 1797984000, "solrScore": null, "stars": 0, "department": "Engineering", "creationTs": 1797552000, "isHot": 0, "workLocationOption": "onsite", "locationFlexibility": null, "atsJobId": "R2636261", "positionUrl": "/careers/job/790320302865"}, {"id": 790320327117, "displayJobId": "R2636156", "name": "Manufacturing Technician ll (T2)", "locations": ["Austin,TX"], "standardizedLocations": ["Austin, TX, US"], "postedTs": 1797984000, "solrScore": null, "stars": 0, "department": "Manufacturing", "creationTs": 1797465600, "isHot": 0, "workLocationOption": "onsite", "locationFlexibility": null, "atsJobId": "R2636156", "positionUrl": "/careers/job/790320327117"}, {"id": 790320283881, "displayJobId": "R2636166", "name": "Manufacturing Engineer III", "locations": ["Chandler,AZ"], "stan
-
-==  EF2 fortive.com 403 39 {"message": "Not authorized for PCSX"} 
-
-==  PCSX fortive.com 200 21703 {"status": 200, "error": {"message": "", "body": ""}, "data": {"positions": [{"id": 893399246255, "displayJobId": "11524", "name": "Manager, Mechanical Engineering", "locations": ["Everett, WA, United States"], "standardizedLocations": ["Everett, WA, US"], "postedTs": 1798049893, "solrScore": null, "stars": 0, "department": "Engineering", "creationTs": 1796407937, "isHot": 0, "workLocationOption": "hybrid", "locationFlexibility": null, "atsJobId": "300000549144324", "positionUrl": "/careers/job/893399246255", "efcustomTextOperatingcompany": ["Fluke"], "efcustomTextOperatingcompanylogourl": ["https://static.vscdn.net/images/careers/demo/fortive/1715095285::Fluke"]}, {"id": 893399488635, "displayJobId": "11678", "name": "Manager, Lifecycle Management", "locations": ["Irvine, CA, United States"], "standardizedLocations": ["Irvine, CA, US"], "postedTs": 1797968213, "solrScore": null, "stars": 0, "department": "Product", "creationTs": 1797898117, "isHot": 0, "workLocationOption": "onsite", "locationFlexibility": null, "atsJobId": "300000556968100", "positionUrl": "/careers/job/893399488635", "efcustomTextOperatingcompany": ["Advanced Sterilization Products"], "efcustomTextOperatingcompanylogourl": ["https://static.vscdn.net/images/careers/demo/fortive/1715095187::ASP"]}, {"id": 893399221942, "displayJobId": "11484", "name": "Sr. Electrical Engineer", "locations": ["Pittsburgh, PA, United States"], "standardizedLocations": ["Pittsburgh, PA, US"], "postedTs": 1797539899, "solrScore"
-
-==  DE aecom.jobs 200 146466 {"featured_jobs":[],"filters":{"businessline":[{"display":"Transportation","link":"/locations/usa/business-line/transportation/jobs","value":786},{"display":"Environment","link":"/locations/usa/business-line/environment/jobs","value":302},{"display":"B&P - Buildings & Places","link":"/locations/usa/business-line/bp-buildings-places/jobs","value":276},{"display":"Water","link":"/locations/usa/business-line/water/jobs","value":232},{"display":"Energy","link":"/locations/usa/business-line/energy/jobs","value":110},{"display":"PPM","link":"/locations/usa/business-line/ppm/jobs","value":97},{"display":"Advisory","link":"/locations/usa/business-line/advisory/jobs","value":41},{"display":"Geography OH","link":"/locations/usa/business-line/geography-oh/jobs","value":40},{"display":"Construction Management","link":"/locations/usa/business-line/construction-management/jobs","value":38},{"display":"Corporate","link":"/locations/usa/business-line/corporate/jobs","value":10},{"display":"Global Program Mgmt","link":"/locations/usa/business-line/global-program-mgmt/jobs","value":5}],"careerarea":[{"display":"Engineering","link":"/locations/usa/career-area/engineering/jobs","value":850},{"display":"Program & Project Management","link":"/locations/usa/career-area/program-project-management/jobs","value":318},{"display":"Science","link":"/locations/usa/career-area/science/jobs","value":125},{"display":"Construction","link":"/locations/usa/career-area/construction/jobs","value":109},{"display":
-
-==  DEq aecom.jobs 200 127169 {"featured_jobs":[],"filters":{"businessline":[{"display":"B&P - Buildings & Places","link":"/locations/usa/business-line/bp-buildings-places/jobs","value":87},{"display":"Transportation","link":"/locations/usa/business-line/transportation/jobs","value":40},{"display":"Water","link":"/locations/usa/business-line/water/jobs","value":37},{"display":"Environment","link":"/locations/usa/business-line/environment/jobs","value":26},{"display":"PPM","link":"/locations/usa/business-line/ppm/jobs","value":14},{"display":"Construction Management","link":"/locations/usa/business-line/construction-management/jobs","value":11},{"display":"Energy","link":"/locations/usa/business-line/energy/jobs","value":7},{"display":"Geography OH","link":"/locations/usa/business-line/geography-oh/jobs","value":2}],"careerarea":[{"display":"Engineering","link":"/locations/usa/career-area/engineering/jobs","value":141},{"display":"Program & Project Management","link":"/locations/usa/career-area/program-project-management/jobs","value":23},{"display":"Science","link":"/locations/usa/career-area/science/jobs","value":22},{"display":"Construction","link":"/locations/usa/career-area/construction/jobs","value":11},{"display":"Operations & Maintenance","link":"/locations/usa/career-area/operations-maintenance/jobs","value":8},{"display":"Digital & Engineering Technology","link":"/locations/usa/career-area/digital-engineering-technology/jobs","value":6},{"display":"Quality","link":"/locations/usa/career-area/qual
-
-==  DE cummins.jobs 200 121043 {"featured_jobs":[],"filters":{"carreerpath":[{"display":"Service","link":"/locations/usa/career-path/service/jobs","value":246},{"display":"Manufacturing","link":"/locations/usa/career-path/manufacturing/jobs","value":146},{"display":"Engineering","link":"/locations/usa/career-path/engineering/jobs","value":76},{"display":"Supply Chain","link":"/locations/usa/career-path/supply-chain/jobs","value":21},{"display":"Logistics","link":"/locations/usa/career-path/logistics/jobs","value":20},{"display":"Sales","link":"/locations/usa/career-path/sales/jobs","value":12},{"display":"Quality","link":"/locations/usa/career-path/quality/jobs","value":12},{"display":"Information Technology","link":"/locations/usa/career-path/information-technology/jobs","value":11},{"display":"Human Resources","link":"/locations/usa/career-path/human-resources/jobs","value":11},{"display":"Finance","link":"/locations/usa/career-path/finance/jobs","value":7},{"display":"Health & Safety","link":"/locations/usa/career-path/health-safety/jobs","value":7},{"display":"General Management","link":"/locations/usa/career-path/general-management/jobs","value":7},{"display":"Marketing","link":"/locations/usa/career-path/marketing/jobs","value":4},{"display":"Purchasing","link":"/locations/usa/career-path/purchasing/jobs","value":3},{"display":"Apprenticeships","link":"/locations/usa/career-path/apprenticeships/jobs","value":2},{"display":"Strategy","link":"/locations/usa/career-path/strategy/jobs","value":2},{"displ
-
-==  DEq cummins.jobs 200 100075 {"featured_jobs":[],"filters":{"carreerpath":[{"display":"Service","link":"/locations/usa/career-path/service/jobs","value":214},{"display":"Engineering","link":"/locations/usa/career-path/engineering/jobs","value":50},{"display":"Manufacturing","link":"/locations/usa/career-path/manufacturing/jobs","value":50},{"display":"Quality","link":"/locations/usa/career-path/quality/jobs","value":5},{"display":"Supply Chain","link":"/locations/usa/career-path/supply-chain/jobs","value":1},{"display":"Apprenticeships","link":"/locations/usa/career-path/apprenticeships/jobs","value":1},{"display":"Strategy","link":"/locations/usa/career-path/strategy/jobs","value":1},{"display":"Human Resources","link":"/locations/usa/career-path/human-resources/jobs","value":1},{"display":"Purchasing","link":"/locations/usa/career-path/purchasing/jobs","value":1}],"city":[{"display":"Columbus, IN","link":"/locations/columbus-in/jobs","value":33},{"display":"Forest Park, GA","link":"/locations/forest-park-ga/jobs","value":17},{"display":"Memphis, TN","link":"/locations/memphis-tn/jobs","value":17},{"display":"Kenner, LA","link":"/locations/kenner-la/jobs","value":16},{"display":"Sumner, WA","link":"/locations/sumner-wa/jobs","value":15},{"display":"Salt Lake City, UT","link":"/locations/salt-lake-city-ut/jobs","value":14},{"display":"Spartanburg, SC","link":"/locations/spartanburg-sc/jobs","value":14},{"display":"Morristown, TN","link":"/locations/morristown-tn/jobs","value":13},{"display":"Fletcher, NC
-
-==  FELLOW 200 198542 {"jobs":[{"id":"89c87019-aa0b-4f12-b0a2-c4fedb190ef7","title":"Creative Director ","department":"Marketing","team":"Marketing","employmentType":"FullTime","location":"San Francisco, CA","secondaryLocations":[],"publishedAt":"2026-06-29T21:07:56.970+00:00","isListed":true,"isRemote":true,"workplaceType":"Hybrid","address":{"postalAddress":{"addressCountry":"United States","addressLocality":"san francisco "}},"jobUrl":"https://jobs.ashbyhq.com/fellowproducts/89c87019-aa0b-4f12-b0a2-c4fedb190ef7","applyUrl":"https://jobs.ashbyhq.com/fellowproducts/89c87019-aa0b-4f12-b0a2-c4fedb190ef7/application","descriptionHtml":"<h2><strong>About Fellow</strong></h2><p style=\"min-height:1.5em\">We believe that the act of making should be meaningful and fulfilling, done with intention and precision. Fellow makes beautifully functional tools for any kitchen, designed in San Francisco and used around the world. When the simple motions of life become small moments of joy, that’s Everyday Magic.™</p><p style=\"min-height:1.5em\"><em><strong>This role is based in our San Francisco, CA office and requires regular in-office presence in accordance with company policy. </strong></em></p><h2><strong>Who You Are</strong></h2><p style=\"min-height:1.5em\">Fellow is looking for a<strong> Creative Director </strong>to translate the essence of our brand into a Creative Vision that brings to life our brand identity across every internal and external touchpoint. The Creative Director<strong> </strong>will dri
-
-==  NOKIA 200 16979 { "items" : [ { "SearchId" : 1, "Keyword" : "engineer", "CorrectedKeyword" : null, "UseExactKeywordFlag" : false, "SuggestedKeyword" : null, "ExecuteSpellCheckFlag" : true, "Location" : null, "LocationId" : null, "Radius" : 0, "RadiusUnit" : "MI", "SelectedTitlesFacet" : null, "SelectedCategoriesFacet" : null, "SelectedPostingDatesFacet" : null, "SelectedLocationsFacet" : null, "LastSelectedFacet" : null, "Facets" : "TITLES;LOCATIONS;LOCATION_LEVEL1;LOCATION_LEVEL2;LOCATION_LEVEL3;CATEGORIES;POSTING_DATES;WORK_LOCATIONS;FLEX_FIELDS;ORGANIZATIONS;WORKPLACE_TYPES", "Offset" : 0, "Limit" : 5, "SortBy" : "POSTING_DATES_DESC", "TotalJobsCount" : 588, "Latitude" : null, "Longitude" : null, "SiteNumber" : "CX_1", "JobFamilyId" : null, "PostingStartDate" : null, "PostingEndDate" : null, "SelectedWorkLocationsFacet" : null, "RequisitionId" : null, "CandidateNumber" : null, "WorkLocationZipCode" : null, "WorkLocationCountryCode" : null, "SelectedFlexFieldsFacets" : null, "OrganizationId" : null, "SelectedOrganizationsFacet" : null, "UserTargetFacetName" : null, "UserTargetFacetInputTerm" : null, "HotJobFlag" : null, "WorkplaceType" : null, "SelectedWorkplaceTypesFacet" : null, "BotQRShortCode" : null, "requisitionList" : [ { "Id" : "43270", "Title" : "Manufacturing NPI Integration Staff Engineer", "PostedDate" : "2026-12-23", "PostingEndDate" : null, "Language" : "US", "PrimaryLocationCountry" : "US", "GeographyId" : 300000000480126, "HotJobFlag" : false, "WorkplaceTypeCode" : "ORA_ON_
-
-==  FMC 429 28513 <!DOCTYPE html> <html> <head> <style> body { text-align: center; margin: 0; height: 100%; width: 100%; font-family: 'Roboto', sans-serif; color: #333333; } .graphicsContainer { background-color: #0b77e3; } .wdayLogo, .signOutGraphic { display: block; margin: auto; } .wdayLogo { padding: 16px 0 8px; } .title { display: block; font-weight: 300; font-size: 34px; line-height: 1.24; margin: 32px auto 18px; max-width: 650px; } .zone-name-title { display: block; font-weight: 300; font-size: 34px; line-height: 1.24; margin: 32px auto 18px; max-width: 650px; } .bodyText { display: block; margin: 0 auto 0; font-weight: 400; font-size: 16px; line-height: 1.25; padding-bottom: 42px; max-width: 850px; } .core-msg { display: block; margin: 0 auto 0; font-weight: 400; font-size: 16px; line-height: 1.25; padding-bottom: 42px; max-width: 850px; } .captcha-box { padding-bottom: 17px; display: flex; align-items: center; justify-content: center; } .bodyContainer { margin: 0 27px; } @media only screen and (max-width: 534px) { .title { font-weight: normal; font-size: 16px; line-height: normal; margin: 24px 0 12px; } .zone-name-title { font-weight: normal; font-size: 16px; line-height: normal; margin: 24px 0 12px; } .bodyText { font-weight: normal; font-size: 13px; line-height: 1.54; padding-bottom: 32px; } .core-msg { font-weight: normal; font-size: 13px; line-height: 1.54; padding-bottom: 32px; } .captcha-box { padding-bottom: 12px; display: flex; align-items: center; justify-content: center; } @
-
-DYNO <div class="oracletaleocwsv2-accordion-block"> <div class="oracletaleocwsv2-accordion-head" role="group" aria-label="click to expand" tabindex="0"> <div class="oracletaleocwsv2-accordion-checkbox checkbox custom-checkbox ckbx-star"> <label> <input type="checkbox" name="" value=""> <i class="fa" aria-hidden="true"></i> </label> </div> <!--/.checkbox--> <div class="oracletaleocwsv2-accordion-head-info"> <h4 class="oracletaleocwsv2-head-title"><a href="https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&amp;cws=43&amp;rid=14389" class="viewJobLink">Apprentice Mechanic</a></h4> <div tabindex="0">Retail Sales &amp; Field Operations</div> <div tabindex="0">US - CA - Mojave</div> </div> <!--/.accordion-head-info --> <span class="sr-only" aria-label="Toggle Accordion" role="graphics-object" tabindex="0">Toggle Accordion</span> </div> <!--/.accordion-head --> <div class="oracletaleocwsv2-accordion-content"> <div class="oracletaleocwsv2-accordion-fluid-col" tabindex="0" style="padding-right: 233.344px;"> <p>As a Mechanic Apprentice, you will be responsible for vehicle inspections, performing basic repairs and preventative maintenance, parts purchasing, inventory receipts and assist in inventory reconciliation.</p> </div> <!--/.accordion-fluid-col --> <div class="oracletaleocwsv2-btn-grouped"> <div class="oracletaleocwsv2-btn-grouped-unit"> <button aria-expanded="false" type="button" role="button" data-href="https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&amp;cws=43&amp;rid=14389" class="btn btn-secondary oracletaleocwsv2-btn-fa oracletaleocwsv2-btn-square social-share-btn fa-share-alt">Share</button> <div class="social-share-plugin"><ul tabindex="-1" aria-label="Share" class="socials"> <li title="Copy job link" class="ss-icon link js-ss-link" data-copylinkmessage="Link copied to clipboard!" data-href="https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&amp;cws=43&amp;rid=14389"><button aria-label="Copy job link" class="social-btn-share"></button></li> <li title="Email job link" class="ss-icon email js-ss-email" data-copylinkmessage="Link copied to clipboard!" data-href="mailto:?subject=This Apprentice Mechanic position might interest you&amp;body=I found this position that I wanted to pass along to you:%0D%0ATitle: Apprentice Mechanic%0D%0ACompany: Dyno Nobel%0D%0AClick the link below to see the details of the position: %0D%0Ahttps://phh.tbe.taleo.net/phh02/ats/careers/requisition.jsp?org
-DYNO links 20 40
-['<div class="jscroll-next-parent" style="display: none;"><a href="/phh02/ats/careers/v2/searchResults?next&amp;rowFrom=20&amp;act=null&amp;sortColumn=null&amp;sortOrder=null&amp;currentTime=1798058381569" class="jscroll-next">next</a></div>', '<a href="/phh02/ats/careers/v2/searchResults?next&amp;rowFrom=20&amp;act=null&amp;sortColumn=null&amp;sortOrder=null&amp;currentTime=1798058381569" class="jscroll-next">next</a>']
+CARD https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=engineer 12
