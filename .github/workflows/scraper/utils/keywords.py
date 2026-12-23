@@ -51,8 +51,8 @@ ROLE_PATTERNS = [
     r'\bearly\b',       # early career, early talent
 ]
 
-# New-grad / early-career matches for mechanical engineers. These only
-# apply when the title does not look senior (see SENIOR_PATTERN).
+# New-grad / early-career matches for mechanical engineers. Senior
+# versions of these titles are kept too.
 NEW_GRAD_PATTERNS = [
     # New-grad level words, only when the title is also an engineering one
     # (so "Entry Level Warehouse Associate" is not picked up)
@@ -70,11 +70,6 @@ NEW_GRAD_PATTERNS = [
     r'\bpiping (engineer|designer)', r'\bcad (designer|technician|drafter)',
     r'\bhvac designer', r'\bdrafter\b',
 ]
-
-SENIOR_PATTERN = (
-    r'\b(senior|sr|staff|principal|lead|leader|manager|director|head|chief|'
-    r'supervisor|expert|mid[- ]level|ii|iii|iv|v|[2-5])\b'
-)
 
 
 
@@ -193,10 +188,9 @@ def matches_role_keywords(title: str) -> bool:
         if re.search(pattern, lower):
             return True
 
-    if not re.search(SENIOR_PATTERN, lower):
-        for pattern in NEW_GRAD_PATTERNS:
-            if re.search(pattern, lower):
-                return True
+    for pattern in NEW_GRAD_PATTERNS:
+        if re.search(pattern, lower):
+            return True
 
     return False
 
