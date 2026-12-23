@@ -1,46 +1,63 @@
-2026-12-23 20:05:39,495 - INFO - Scraping Ford...
-2026-12-23 20:05:39,496 - INFO - Scraping Nokia...
-2026-12-23 20:05:39,496 - INFO - Scraping Centrus Energy...
-2026-12-23 20:05:39,496 - INFO - Scraping EPTA Refrigeration...
-2026-12-23 20:05:39,496 - INFO - Scraping Vertiv...
-2026-12-23 20:05:39,496 - INFO - Scraping Amneal...
-2026-12-23 20:05:39,496 - INFO - Scraping Wells Enterprises...
-2026-12-23 20:05:39,496 - INFO - Scraping Mycronic...
-2026-12-23 20:05:41,564 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:43,061 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:44,550 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:46,047 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:47,541 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:49,033 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:50,792 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:52,299 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:53,819 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:55,314 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:56,656 - INFO - [Centrus Energy] Found 0 postings
-2026-12-23 20:05:56,656 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:09:38,401 - INFO - Scraping Ford...
+2026-12-23 20:09:38,401 - INFO - Scraping Nokia...
+2026-12-23 20:09:38,401 - INFO - Scraping Centrus Energy...
+2026-12-23 20:09:38,402 - INFO - Scraping EPTA Refrigeration...
+2026-12-23 20:09:38,402 - INFO - Scraping Vertiv...
+2026-12-23 20:09:38,402 - INFO - Scraping Amneal...
+2026-12-23 20:09:38,402 - INFO - Scraping Wells Enterprises...
+2026-12-23 20:09:38,402 - INFO - Scraping Mycronic...
+2026-12-23 20:09:40,391 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:41,913 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:43,450 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:45,020 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:46,556 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:48,094 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:49,624 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:51,156 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:52,701 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:54,240 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:55,793 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:56,815 - INFO - [Centrus Energy] Found 0 postings
+2026-12-23 20:09:56,815 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
 
-## Centrus Energy 0 ok=13 err=[]
-2026-12-23 20:05:56,798 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:58,297 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:59,788 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
-2026-12-23 20:05:59,789 - INFO - [Nokia] Found 0 postings
-2026-12-23 20:05:59,789 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+## Centrus Energy 0 secs=18 ok=13 err=[]
+2026-12-23 20:09:57,317 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:57,772 - INFO - [Wells Enterprises] Found 0 postings
+2026-12-23 20:09:57,772 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
 
-## Nokia 0 ok=0 err=['Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))', 'Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))']
-2026-12-23 20:06:10,744 - INFO - [Wells Enterprises] Found 0 postings
-2026-12-23 20:06:10,745 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+## Wells Enterprises 0 secs=19 ok=14 err=[]
+2026-12-23 20:09:58,862 - ERROR - [Nokia] JSON error: Expecting value: line 1 column 1 (char 0)
+2026-12-23 20:09:58,863 - INFO - [Nokia] Found 0 postings
+2026-12-23 20:09:58,863 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
 
-## Wells Enterprises 0 ok=22 err=[]
-2026-12-23 20:06:19,236 - INFO - [EPTA Refrigeration] Found 0 postings
-2026-12-23 20:06:19,236 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+## Nokia 0 secs=20 ok=0 err=['Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))', 'Bad/unreadable response from https://jobs.nokia.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))']
+2026-12-23 20:10:02,136 - INFO - [EPTA Refrigeration] Found 0 postings
+2026-12-23 20:10:02,137 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
 
-## EPTA Refrigeration 0 ok=22 err=[]
-2026-12-23 20:07:22,874 - INFO - [Amneal] Found 0 postings
-2026-12-23 20:07:22,874 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+## EPTA Refrigeration 0 secs=24 ok=14 err=[]
+2026-12-23 20:10:06,868 - INFO - [Amneal] Found 0 postings
+2026-12-23 20:10:06,868 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
 
-## Amneal 0 ok=67 err=[]
-2026-12-23 20:07:38,108 - INFO - [Mycronic] Found 1 postings
-2026-12-23 20:07:38,109 - INFO - Filter results: kept 1, rejected 0 (keyword), rejected 0 (location)
+## Amneal 0 secs=28 ok=19 err=[]
+2026-12-23 20:10:10,678 - INFO - [Mycronic] Found 1 postings
+2026-12-23 20:10:10,678 - INFO - Filter results: kept 1, rejected 0 (keyword), rejected 0 (location)
 
-## Mycronic 1 ok=67 err=[]
+## Mycronic 1 secs=32 ok=19 err=[]
    Mechanical Engineer III | Tewksbury, Massachusetts, United States | 2026-12-22
+2026-12-23 20:10:41,843 - INFO - [Vertiv] Found 2 postings
+2026-12-23 20:10:41,844 - INFO - Filter results: kept 2, rejected 0 (keyword), rejected 0 (location)
+
+## Vertiv 2 secs=63 ok=37 err=[]
+   Global Product Specialist, Power | Delaware, OH, United States | 2026-12-22
+   Production Line Trainer | Lincoln, NE, United States | 2026-12-22
+2026-12-23 20:10:44,107 - INFO - [Ford] Found 7 postings
+2026-12-23 20:10:44,108 - INFO - Filter results: kept 7, rejected 0 (keyword), rejected 0 (location)
+
+## Ford 7 secs=66 ok=26 err=[]
+   Principal Product & Field Safety Engineer, Ford Energy | United States | 2026-12-23
+   Manufacturing Engineer - Fluid Fills | Dearborn, MI, United States | 2026-12-23
+   Calibration HIL Development Engineer | Dearborn, MI, United States | 2026-12-23
+   Senior Validation Engineer - DCE | Long Beach, CA, United States | 2026-12-22
+   CAE Model Development and Automation | Allen Park, MI, United States | 2026-12-22
+   Site Reliability Engineer, CoreOS | Redford, MI, United States | 2026-12-22
+   Director of Product, Fleet Lifecycle Optimization | Dearborn, MI, United States | 2026-12-22
