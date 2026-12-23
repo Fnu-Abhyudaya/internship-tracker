@@ -1,50 +1,211 @@
+found 18 of 18
+2026-12-23 20:43:52,247 - INFO - Scraping Fresenius Medical Care...
+2026-12-23 20:43:52,251 - INFO - Scraping Nokia...
+2026-12-23 20:43:52,251 - INFO - Scraping Fellow Products...
+2026-12-23 20:43:52,252 - INFO - Scraping Dyno Nobel...
+2026-12-23 20:43:53,363 - INFO - [Fellow Products] Found 1 postings
+2026-12-23 20:43:53,363 - INFO - Filter results: kept 0, rejected 1 (keyword), rejected 0 (location)
+2026-12-23 20:43:53,363 - INFO - Within-run dedup: 0 -> 0
 
-DE aecom.jobs ['featured_jobs', 'filters', 'jobs', 'meta', 'pagination'] {'has_more_pages': True, 'offset': 0, 'page': 1, 'page_size': 10, 'total': 1937, 'total_pages': 194}
-10 {"GeoLocation": "32.81039, -96.8067", "_version_": 1885390395458715648, "all_locations": ["75219", "Dallas", "Texas", "TX", "Dallas, Texas", "United States"], "buid": 55872, "city_exact": "Dallas", "city_slab_exact": "dallas/texas/usa/jobs::Dallas, TX", "company_buid_slab": "AECOM::55872", "company_buid_slab_exact": "AECOM::55872", "company_exact": "AECOM", "company_member": true, "company_slab_exact": "aecom/careers::AECOM", "country_ac": "United States", "country_exact": "United States", "country_short_exact": "USA", "country_slab_exact": "usa/jobs::United States", "date_added": "2026-12-23T17:50:24.389Z", "date_new": "2026-12-23T16:53:23Z", "date_updated": "2026-12-23T16:53:23Z", "description": "..", "django_ct": "seo.joblisting", "django_id": "0", "federal_contractor": true, "guid": "D39BE31A482D4B3EAECB4FC985A3DC26", "id": "seo.joblisting.D39BE31A482D4B3EAECB4FC985A3DC26", "is_posted": false, "job_category": "Information Technology", "job_function": "Corporate", "job_type": "Hybrid", "lat_long_buid_slab_exact": "32.81039::-96.8067::55872", "location_exact": "Dallas, TX", "network": true, "on_sites": [0], "onet_exact": ["11302100", "13111100"], "other": "[\"Corporate\"]", "reqid": "J10167682", "salted_date": "2026-12-23T23:44:12.505Z", "score": 1.4317608, "state_short": "TX", "state_short_exact": "TX", "title_exact": "Sr. Manager, Application Support - Time, Labor & Payroll Solutions (Hybrid)", "title_slab_exact": "sr-manager-application-support-time-labor-payroll-solutions-hybrid/jobs-in::Sr. Manager, Application Support - Time, Labor & Payroll Solutions (Hybrid)", "title_slug": "sr-manager-application-support-time-labor-payroll-solutions-hybrid"}
-['https://aecom.jobs/dallas-tx/sr-manager-application-support-time-labor-payroll-solutions-hybrid/D39BE31A482D4B3EAECB4FC985A3DC26/job/', 'https://aecom.jobs/denver-co/aviation-senior-program-manager/87AFC92A9E374578BFE89154E7F28F75/job/', 'https://aecom.jobs/atlanta-ga/sr-manager-application-support-time-labor-payroll-solutions-hybrid/682BAEDE81334C88891C4FEA453CAE0C/job/']
+## Fellow Products all=1 matching=0 secs=1 ok=1 err=[]
+   Creative Director  | San Francisco, CA |  | https://jobs.ashbyhq.com/fellowproducts/89c87019-aa0b-4f12-b0a2-c4fedb190ef7
+2026-12-23 20:43:53,363 - INFO - Scraping Landis+Gyr...
+2026-12-23 20:44:03,800 - INFO - [Dyno Nobel] Found 99 postings
+2026-12-23 20:44:03,803 - INFO - Filter results: kept 6, rejected 93 (keyword), rejected 0 (location)
+2026-12-23 20:44:03,803 - INFO - Within-run dedup: 6 -> 6
 
-DE cummins.jobs ['featured_jobs', 'filters', 'jobs', 'meta', 'pagination'] {'has_more_pages': True, 'offset': 0, 'page': 1, 'page_size': 10, 'total': 597, 'total_pages': 60}
-10 {"GeoLocation": "35.10499, -106.61003", "_version_": 1885383477861285888, "all_locations": ["87190", "Albuquerque", "New Mexico", "NM", "Albuquerque, New Mexico", "United States"], "buid": 13404, "city_exact": "Albuquerque", "city_slab_exact": "albuquerque/new-mexico/usa/jobs::Albuquerque, NM", "company_buid_slab": "Cummins Inc.::13404", "company_buid_slab_exact": "Cummins Inc.::13404", "company_exact": "Cummins Inc.", "company_member": true, "company_slab_exact": "cummins-inc/careers::Cummins Inc.", "country_ac": "United States", "country_exact": "United States", "country_short_exact": "USA", "country_slab_exact": "usa/jobs::United States", "date_added": "2026-12-23T15:22:19.828Z", "date_new": "2026-12-23T01:37:23Z", "date_updated": "2026-12-23T01:37:23Z", "description": "..", "django_ct": "seo.joblisting", "django_id": "0", "federal_contractor": true, "guid": "E1784C4B48254D61A73940EE3E05E8D9", "id": "seo.joblisting.E1784C4B48254D61A73940EE3E05E8D9", "is_posted": false, "job_category": "General Management", "job_shift": "On-site with Flexibility", "job_type": "Office", "lat_long_buid_slab_exact": "35.10499::-106.61003::13404", "location_exact": "Albuquerque, NM", "network": true, "on_sites": [0], "onet_exact": ["43601400", "43601100"], "other": "..", "reqid": "2443737", "salted_date": "2026-12-23T23:44:32.054Z", "score": 1.4317868, "state_short": "NM", "state_short_exact": "NM", "title_exact": "Administrative Associate - Level II - General Management", "title_slab_exact": "administrative-associate-level-ii-general-management/jobs-in::Administrative Associate - Level II - General Management", "title_slug": "administrative-associate-level-ii-general-management"}
-[]
+## Dyno Nobel all=99 matching=6 secs=12 ok=10 err=[]
+   Control Systems Engineer | US - KY - Graham | None | https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=13806
+   EIC Reliability Engineer | US - WY - Cheyenne | None | https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14371
+   Electromechanical Technician | US - UT - West Valley City | None | https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14384
+   Mechanical Engineer | US - MO - Louisiana | None | https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14232
+   Mechanical Engineer | US - UT - Salt Lake City | None | https://phh.tbe.taleo.net/phh02/ats/careers/v2/viewRequisition?org=DYNONOBEL&cws=43&rid=14342
+2026-12-23 20:44:03,803 - INFO - Scraping ZF Group...
+2026-12-23 20:44:14,670 - INFO - [Fresenius Medical Care] Found 232 postings
+2026-12-23 20:44:14,674 - INFO - Filter results: kept 33, rejected 199 (keyword), rejected 0 (location)
+2026-12-23 20:44:14,674 - INFO - Within-run dedup: 33 -> 33
 
-== SF careers.modine.com  200
-{'jobSearchResult': '..', 'totalJobs': 369}
-10 {"response": {"jobLocationShort": ["Kalamazoo, MI, USA "], "unifiedStandardEnd": "5/1/27", "supportedLocales": ["en_US"], "filter1": ["Production"], "unifiedUrlTitle": "1-General-Labor-Skid-Comp", "unifiedStandardStart": "12/2/26", "currency": ["USD"], "custRemoteOnsite": ["Onsite"], "id": "11529", "unifiedStandardTitle": "1 General Labor - Skid Comp", "jobLocationShortWithCoordinates": [{"value": "Kalamazoo, MI, USA ", "key": "42.2896532,-85.5856279"}], "urlTitle": "1-General-Labor-Skid-Comp"}}
-[('1 General Labor - Skid Comp', '12/2/26', ['Kalamazoo, MI, USA ']), ('Engineering/Program Management Intern', '10/14/26', ['Remote, USA ']), ('Senior IT Systems Desktop Engineer', '9/25/26', ['Remote, USA ']), ('Senior IT Systems Directory Services and Cloud Identity Specialist', '9/25/26', ['Remote, USA ']), ('Engineering/Program Management Intern', '10/14/26', ['Remote, USA ']), ('Assembler - Brazer', '11/11/26', ['Kalamazoo, MI, USA ']), ('Painter', '11/9/26', ['Kalamazoo, MI, USA ']), ('Quality Clerk', '12/3/26', ['Kalamazoo, MI, USA ']), ('Assembler', '11/19/26', ['Kalamazoo, MI, USA ']), ('Machine Preparer', '11/19/26', ['Kalamazoo, MI, USA '])]
+## Fresenius Medical Care all=232 matching=33 secs=22 ok=28 err=[]
+   Automation Engineer II | Ogden, UT, USA | Posted Yes | https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Ogden-UT-USA/Automation-Engineer-II_R0282126-1
+   Sr Production Operator | Ogden, UT, USA | Posted Yes | https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Ogden-UT-USA/Sr-Production-Operator_R0273769-1
+   Production Operator I | Knoxville, TN, USA | Posted Tod | https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Knoxville-TN-USA/Production-Operator-I_R0278219
+   Quality Engineering Supervisor | Ogden, UT, USA | Posted 9 D | https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Ogden-UT-USA/Quality-Engineering-Supervisor_R0280486
+   Quality Systems Engineer I | Knoxville, TN, USA | Posted 9 D | https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme/job/Knoxville-TN-USA/Quality-Systems-Engineer-I_R0279069
+2026-12-23 20:44:14,675 - INFO - Scraping Hyundai...
+2026-12-23 20:44:18,205 - INFO - [Nokia] Found 53 postings
+2026-12-23 20:44:18,205 - INFO - Filter results: kept 13, rejected 40 (keyword), rejected 0 (location)
+2026-12-23 20:44:18,206 - INFO - Within-run dedup: 13 -> 13
 
-== SF careers.modine.com date 200
-{'jobSearchResult': '..', 'totalJobs': 369}
-10 {"response": {"jobLocationShort": ["Lexington, VA, USA "], "supportedLocales": ["en_US"], "filter1": ["Technical Services"], "unifiedUrlTitle": "Data-Center-HVAC-Technician-Senior", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "custRemoteOnsite": ["Remote"], "id": "11374", "unifiedStandardTitle": "Data Center HVAC Technician Senior", "jobLocationShortWithCoordinates": [{"value": "Lexington, VA, USA ", "key": "37.78402081,-79.4428157"}], "urlTitle": "Data-Center-HVAC-Technician-Senior"}}
-[('Data Center HVAC Technician Senior', '12/23/26', ['Lexington, VA, USA ']), ('Brazer', '12/23/26', ['Owatonna, MN, USA ']), ('Buyer Senior', '12/23/26', ['Grenada, MS, USA ']), ('Final Assembler', '12/23/26', ['Owatonna, MN, USA ']), ('Material Handler', '12/23/26', ['Owatonna, MN, USA ']), ('Data Center HVAC Technician IV', '12/23/26', ['Remote, USA ']), ('Final Assembly Lead', '12/23/26', ['Owatonna, MN, USA ']), ('Journeyman Welder - Afternoon', '12/23/26', ['Calgary, CAN ']), ('Manufacturing Engineer II', '12/23/26', ['Franklin, WI, USA ']), ('End of Line Test Supervisor', '12/23/26', ['Lexington, VA, USA '])]
+## Nokia all=53 matching=13 secs=26 ok=15 err=[]
+   Mechanical Design Engineer | United States | 2026-12-22 | https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41174
+   Sr. Electro-Optical Test Development Engineer | United States | 2026-12-22 | https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/39767
+   Staff PIC Process Development Engineer (OFF HOURS role) | United States | 2026-12-22 | https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43180
+   Senior Photo/Metrology Equipment Engineer | United States | 2026-12-21 | https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43175
+   Senior Plasma Etch Process Engineer | United States | 2026-12-21 | https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43179
+2026-12-23 20:44:18,206 - INFO - Scraping Apple...
+2026-12-23 20:44:21,094 - INFO - [Landis+Gyr] Found 37 postings
+2026-12-23 20:44:21,095 - INFO - Filter results: kept 8, rejected 29 (keyword), rejected 0 (location)
+2026-12-23 20:44:21,095 - INFO - Within-run dedup: 8 -> 8
 
-== SF www.jobs.atlascopcogroup.com  200
-{'jobSearchResult': '..', 'totalJobs': 553}
-10 {"response": {"unifiedStandardEnd": "1/1/27", "supportedLocales": ["en_US"], "filter1": ["Atlas Copco"], "unifiedUrlTitle": "QC-Technician-B-shift", "unifiedStandardStart": "8/17/26", "currency": ["USD"], "filter2": ["Service"], "id": "173064", "unifiedStandardTitle": "QC Technician- B-shift", "urlTitle": "QC-Technician-B-shift"}}
-[('QC Technician- B-shift', '8/17/26', None), ('ME _ Snr Advance Manufacturing Engineer', '8/30/26', None), ('Manufacturing Engineer', '9/15/26', None), ('Mechanical Designer/ Engineer', '9/15/26', None), ('Electrical Engineer', '9/15/26', None), ('Field Service Engineer - US EG', '5/19/25', None), ('Product Sales Development Manager, VTS', '7/16/26', None), ('Quality Manager', '7/8/26', None), ('Technical Training Coordinator', '9/24/26', None), ('Sales Engineer - Rust Belt', '10/12/26', None)]
+## Landis+Gyr all=37 matching=8 secs=28 ok=20 err=[]
+   Meter Systems Engineer | United States (Remote), US | Dec 7, 202 | https://careers.landisgyr.com/job/United-States-%28Remote%29-Meter-Systems-Engineer/1464017833/
+   Engineer, Firmware Development | Lafayette, IN, US | Dec 5, 202 | https://careers.landisgyr.com/job/Lafayette-Engineer%2C-Firmware-Development-IN/1445642133/
+   Technical Implementation Engineer I | Alpharetta, GA, US | Dec 22, 20 | https://careers.landisgyr.com/job/Alpharetta-Technical-Implementation-Engineer-I-GA-30004/1459872533/
+   Technical Implementation Engineer I | Alpharetta, GA, US | Dec 22, 20 | https://careers.landisgyr.com/job/Alpharetta-Technical-Implementation-Engineer-I-GA-30004/1459872333/
+   Staff Engineer, AI Development | Alpharetta, GA, US | Dec 22, 20 | https://careers.landisgyr.com/job/Alpharetta-Staff-Engineer%2C-AI-Development-GA-30004/1410560233/
+2026-12-23 20:44:21,095 - INFO - Scraping ASML...
+2026-12-23 20:44:35,987 - INFO - [ASML] Found 25 postings
+2026-12-23 20:44:35,988 - INFO - Filter results: kept 11, rejected 14 (keyword), rejected 0 (location)
+2026-12-23 20:44:35,988 - INFO - Within-run dedup: 11 -> 11
 
-== SF www.jobs.atlascopcogroup.com date 200
-{'jobSearchResult': '..', 'totalJobs': 553}
-10 {"response": {"jobLocationShort": ["Voorheesville, NY, USA, 12186<br/>"], "supportedLocales": ["en_US"], "jobLocationCountry": ["United States"], "filter1": ["Atlas Copco"], "filter2": ["Supply Chain/Logistics"], "jobLocationShortWithCoordinates": [{"value": "Voorheesville, NY, USA, 12186<br/>", "key": "42.6586457,-73.9422277"}], "unifiedStandardEnd": "2/27/27", "unifiedUrlTitle": "Purchasing-Team-Leader", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "id": "179193", "unifiedStandardTitle": "Purchasing Team Leader", "urlTitle": "Purchasing-Team-Leader"}}
-[('Purchasing Team Leader', '12/23/26', ['Voorheesville, NY, USA, 12186<br/>']), ('Service Technician', '12/23/26', None), ('Onsite Service Engineer - TX', '12/23/26', None), ('Conversion Onsite Service Engineer - NM', '12/23/26', None), ('Conversion Onsite Service Engineer - TX', '12/23/26', None), ('Onsite Service Engineer - AZ', '12/23/26', ['Phoenix, AZ, USA, 85040<br/>']), ('Materials Coordinator', '12/23/26', None), ('Material Handler 1', '12/23/26', None), ('Integration Technician', '12/23/26', None), ('Materials Coordinator', '12/23/26', None)]
+## ASML all=25 matching=11 secs=15 ok=2 err=[]
+   System Integration and Test Engineer | N/A |  | https://www.asml.com/en/careers/find-your-job/system-integration-and-test-engineer-j00361388
+   Production Engineer - G2M & Mechanical Competency | N/A |  | https://www.asml.com/en/careers/find-your-job/production-engineer-g2m-mechanical-competency-j00353717
+   Manufacturing Engineer | N/A |  | https://www.asml.com/en/careers/find-your-job/manufacturing-engineer-j00354669
+   Production Engineer | N/A |  | https://www.asml.com/en/careers/find-your-job/production-engineer-j00362380
+   Mechatronics Engineer | N/A |  | https://www.asml.com/en/careers/find-your-job/mechatronics-engineer-j00349616
+2026-12-23 20:44:35,988 - INFO - Scraping HARMAN...
+2026-12-23 20:44:48,802 - INFO - [Hyundai] Found 138 postings
+2026-12-23 20:44:48,804 - INFO - Filter results: kept 19, rejected 119 (keyword), rejected 0 (location)
+2026-12-23 20:44:48,804 - INFO - Within-run dedup: 19 -> 19
 
-== SF www.jobs.atlascopcogroup.com  200
-{'jobSearchResult': '..', 'totalJobs': 1630}
-10 {"response": {"supportedLocales": ["en_US"], "filter1": ["Bolaite"], "unifiedUrlTitle": "Sales-Engineer-Zhejiang", "unifiedStandardStart": "3/11/25", "currency": ["CNY"], "filter2": ["Sales"], "id": "148705", "unifiedStandardTitle": "Sales Engineer-Zhejiang", "urlTitle": "Sales-Engineer-Zhejiang"}}
-[('Sales Engineer-Zhejiang', '3/11/25', None), ('Monteur (vast contract)', '9/2/26', None), ('Product Manager', '8/6/26', None), ('Sales Development Representative', '8/2/26', None), ('Field Service Engineer (172093)', '7/23/26', None), ('Smart Factory IoT Security Engineer', '7/31/26', None), ('Manufacturing Engineer 1', '8/11/26', None), ('Technical Support - Technical Project Lead', '9/2/26', None), ('Installation Supervisor 1 1', '9/17/26', None), ('Assembly worker (172606)', '8/5/26', None)]
+## Hyundai all=138 matching=19 secs=34 ok=28 err=[]
+   ECU Design Engineer | Superior Charter Township, MI, US, 48198 | Nov 30, 20 | https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ECU-Design-Engineer-MI-48198/1427106700/
+   Hyundai Design Center - Design Engineer (Korean Speaking) | Irvine, CA, US, 92618 | Nov 28, 20 | https://careers-americas.hyundai.com/hatci/job/Irvine-Hyundai-Design-Center-Design-Engineer-%28Korean-Speaking%29-CA-92618/1275520600/
+   Brake Test Engineer II | California City, CA, US, 93505 | Nov 27, 20 | https://careers-americas.hyundai.com/hatci/job/California-City-Brake-Test-Engineer-II-CA-93505/1301400100/
+   Battery Engineering Design - Design Engineer I/II | superior township, MI, US, 48198 | Dec 9, 202 | https://careers-americas.hyundai.com/hatci/job/superior-township-Battery-Engineering-Design-Design-Engineer-III-MI-48198/1439333600/
+   Sr. Off-Road Development Engineer | California City, CA, US, 93505 | Dec 6, 202 | https://careers-americas.hyundai.com/hatci/job/California-City-Sr_-Off-Road-Development-Engineer-CA-93505/1345362400/
+2026-12-23 20:44:48,804 - INFO - Scraping ITW...
+2026-12-23 20:44:50,129 - INFO - [ZF Group] Found 132 postings
+2026-12-23 20:44:50,131 - INFO - Filter results: kept 25, rejected 107 (keyword), rejected 0 (location)
+2026-12-23 20:44:50,131 - INFO - Within-run dedup: 25 -> 25
 
-== SF www.jobs.atlascopcogroup.com date 200
-{'jobSearchResult': '..', 'totalJobs': 1630}
-10 {"response": {"jobLocationShort": ["Voorheesville, NY, USA, 12186<br/>"], "supportedLocales": ["en_US"], "jobLocationCountry": ["United States"], "filter1": ["Atlas Copco"], "filter2": ["Supply Chain/Logistics"], "jobLocationShortWithCoordinates": [{"value": "Voorheesville, NY, USA, 12186<br/>", "key": "42.6586457,-73.9422277"}], "unifiedStandardEnd": "2/27/27", "unifiedUrlTitle": "Purchasing-Team-Leader", "unifiedStandardStart": "12/23/26", "currency": ["USD"], "id": "179193", "unifiedStandardTitle": "Purchasing Team Leader", "urlTitle": "Purchasing-Team-Leader"}}
-[('Purchasing Team Leader', '12/23/26', ['Voorheesville, NY, USA, 12186<br/>']), ('CSO Services Supervisor - Volta Redonda | Customer Center CT', '12/23/26', None), ('Market & Portfolio Manager (w/m/d)', '12/23/26', None), ('Marketing and Sales Intelligence Intern AII | Customer Center', '12/23/26', None), ('Service Technician', '12/23/26', None), ('Onsite Service Engineer - TX', '12/23/26', None), ('Conversion Onsite Service Engineer - NM', '12/23/26', None), ('Especialista Tecnico', '12/23/26', None), ('Conversion Onsite Service Engineer - TX', '12/23/26', None), ('Onsite Service Engineer - AZ', '12/23/26', ['Phoenix, AZ, USA, 85040<br/>'])]
+## ZF Group all=132 matching=25 secs=46 ok=29 err=[]
+   ADAS Application Engineer | Auburn Hills, MI, US, 48326 |  | https://jobs.zf.com/job/Auburn-Hills-ADAS-Application-Engineer-MI-48326/1395687733/
+   Plant Quality Engineer II | Gray Court, SC, US |  | https://jobs.zf.com/job/Gray-Court-Plant-Quality-Engineer-II-SC/1456545933/
+   Manufacturing Engineer III | Lapeer, MI, US |  | https://jobs.zf.com/job/Lapeer-Manufacturing-Engineer-III-MI/1388919933/
+   Production Rework Tech I | Marysville, MI, US |  | https://jobs.zf.com/job/Marysville-Production-Rework-Tech-I-MI-48040/1453843533/
+   Manufacturing Process Engineer | Marysville, MI, US |  | https://jobs.zf.com/job/Marysville-Manufacturing-Process-Engineer-MI-48040/1444504433/
+2026-12-23 20:44:50,131 - INFO - Scraping Applied Materials...
+2026-12-23 20:44:53,933 - INFO - [HARMAN] Found 0 postings
+2026-12-23 20:44:53,933 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:44:53,933 - INFO - Within-run dedup: 0 -> 0
 
-== SF jobs.danfoss.com  200
-{'totalJobs': 0}
+## HARMAN all=0 matching=0 secs=18 ok=2 err=[]
+2026-12-23 20:44:53,933 - INFO - Scraping Fortive...
+2026-12-23 20:44:57,241 - INFO - [ITW] Found 659 postings
+2026-12-23 20:44:57,251 - INFO - Filter results: kept 92, rejected 567 (keyword), rejected 0 (location)
+2026-12-23 20:44:57,251 - INFO - Within-run dedup: 92 -> 92
 
-== SF jobs.danfoss.com date 200
-{'totalJobs': 0}
+## ITW all=659 matching=92 secs=8 ok=7 err=[]
+   Manufacturing Engineer | Decatur, Alabama, United States of America | 2026-12-23 | https://careers.itw.com/us/en/job/JR11864
+   Production Operator | Cincinnati, Ohio, United States of America | 2026-12-22 | https://careers.itw.com/us/en/job/JR11038
+   Application Engineer | Tualatin, Oregon, United States of America | 2026-12-22 | https://careers.itw.com/us/en/job/JR10315
+   Manufacturing Engineer- Power Systems Division | Appleton, Wisconsin, United States of America | 2026-12-21 | https://careers.itw.com/us/en/job/JR11795
+   Global Product Manager - Wipers | Kernersville, North Carolina, United States of America | 2026-12-21 | https://careers.itw.com/us/en/job/JR11827
+2026-12-23 20:44:57,251 - INFO - Scraping AECOM...
+2026-12-23 20:44:59,923 - INFO - [Apple] Found 82 postings
+2026-12-23 20:44:59,925 - INFO - Filter results: kept 70, rejected 12 (keyword), rejected 0 (location)
+2026-12-23 20:44:59,925 - INFO - Within-run dedup: 70 -> 70
 
-== ULTI 200
-{'opportunities': [], 'totalCount': 0, 'initialTotalOpportunitiesCount': 0, 'locations': []}
-0
+## Apple all=82 matching=70 secs=42 ok=6 err=[]
+   Product Design Engineer - Power | N/A | 2026-12-17 | https://jobs.apple.com/en-us/details/200525300-0836/product-design-engineer-power?team=HRDWR
+   System Product Design Engineer - Interconnect | N/A | 2026-12-16 | https://jobs.apple.com/en-us/details/200699912-0836/system-product-design-engineer-interconnect?team=HRDWR
+   System Product Design Engineer - Interconnect | N/A | 2026-12-16 | https://jobs.apple.com/en-us/details/200699912-3760/system-product-design-engineer-interconnect?team=HRDWR
+   Mechanical Prototyper - Vision Products Group | N/A | 2026-12-08 | https://jobs.apple.com/en-us/details/200698536-3337/mechanical-prototyper-vision-products-group?team=HRDWR
+   Ergo Mechanical Product Design Engineer | N/A | 2026-12-08 | https://jobs.apple.com/en-us/details/200698010-3749/ergo-mechanical-product-design-engineer?team=HRDWR
+2026-12-23 20:44:59,925 - INFO - Scraping Cummins...
+2026-12-23 20:45:17,820 - INFO - [Fortive] Found 169 postings
+2026-12-23 20:45:17,822 - INFO - Filter results: kept 18, rejected 151 (keyword), rejected 0 (location)
+2026-12-23 20:45:17,822 - INFO - Within-run dedup: 18 -> 18
 
-CARD https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US&keyword=engineer 12
+## Fortive all=169 matching=18 secs=24 ok=18 err=[]
+   Manager, Mechanical Engineering | Everett, WA, US | 2026-12-23 | https://fortive.eightfold.ai/careers/job/893399246255
+   Associate Manager – Provider Development | US | 2026-12-17 | https://fortive.eightfold.ai/careers/job/893399313562
+   Associate Manager – Provider Development | US | 2026-12-17 | https://fortive.eightfold.ai/careers/job/893399313580
+   Sr. Product Manager - Industrial & Network Services | Everett, WA, US | 2026-12-16 | https://fortive.eightfold.ai/careers/job/893398914157
+   Quality Engineer | Remote, OR, US | 2026-12-08 | https://fortive.eightfold.ai/careers/job/893399095136
+2026-12-23 20:45:17,822 - INFO - Scraping Modine...
+2026-12-23 20:45:21,332 - INFO - [Applied Materials] Found 250 postings
+2026-12-23 20:45:21,335 - INFO - Filter results: kept 60, rejected 190 (keyword), rejected 0 (location)
+2026-12-23 20:45:21,335 - INFO - Within-run dedup: 60 -> 60
+
+## Applied Materials all=250 matching=60 secs=31 ok=25 err=[]
+   Capital Equipment Hardware engineer - Advanced Packaging | Santa Clara, CA, US | 2026-12-23 | https://careers.appliedmaterials.com/careers/job/790317610767
+   Product Quality & Reliability Engineer IV | Santa Clara, CA, US | 2026-12-22 | https://careers.appliedmaterials.com/careers/job/790320308576
+   2027 Process Support Engineer, New College Grad - Bachelor's or Master's (Multiple Locations!) | Austin, TX, US | 2026-12-22 | https://careers.appliedmaterials.com/careers/job/790319187535
+   Product Quality & Reliability Engineer V | Kalispell, MT, US | 2026-12-22 | https://careers.appliedmaterials.com/careers/job/790320309152
+   Manufacturing Engineer III | Chandler, AZ, US | 2026-12-22 | https://careers.appliedmaterials.com/careers/job/790320283881
+2026-12-23 20:45:21,335 - INFO - Scraping Atlas Copco...
+2026-12-23 20:45:49,017 - INFO - [Modine] Found 199 postings
+2026-12-23 20:45:49,020 - INFO - Filter results: kept 26, rejected 173 (keyword), rejected 0 (location)
+2026-12-23 20:45:49,020 - INFO - Within-run dedup: 26 -> 26
+
+## Modine all=199 matching=26 secs=31 ok=25 err=[]
+   Manufacturing Engineer II | Franklin, WI, USA | 2026-12-23 | https://careers.modine.com/job/Manufacturing-Engineer-II/11401-en_US
+   Production Supervisor | West Kingston, RI, USA | 2026-12-21 | https://careers.modine.com/job/Production-Supervisor/11679-en_US
+   Manufacturing Engineer II | Jefferson City, MO, USA | 2026-12-21 | https://careers.modine.com/job/Manufacturing-Engineer-II/10356-en_US
+   Mechanical Assembler 1st Shift (7am - 5pm Mon - Thurs) | Grand Prairie, TX, USA | 2026-12-21 | https://careers.modine.com/job/Mechanical-Assembler-1st-Shift-%287am-5pm-Mon-Thurs%29/6309-en_US
+   Production Team Leader 1st Shift (Mon-Thur 7a-5p) | Grand Prairie, TX, USA | 2026-12-17 | https://careers.modine.com/job/Production-Team-Leader-1st-Shift-%28Mon-Thur-7a-5p%29/9496-en_US
+2026-12-23 20:45:49,020 - INFO - Scraping Bendix (Knorr-Bremse)...
+2026-12-23 20:45:52,962 - ERROR - [Bendix (Knorr-Bremse)] error: 'int' object is not subscriptable
+2026-12-23 20:45:52,962 - INFO - [Bendix (Knorr-Bremse)] Found 0 postings
+2026-12-23 20:45:52,962 - INFO - Filter results: kept 0, rejected 0 (keyword), rejected 0 (location)
+2026-12-23 20:45:52,962 - INFO - Within-run dedup: 0 -> 0
+
+## Bendix (Knorr-Bremse) all=0 matching=0 secs=4 ok=1 err=["KnorrBremseScraper error: TypeError: 'int' object is not subscriptable"]
+2026-12-23 20:45:55,221 - INFO - [Atlas Copco] Found 250 postings
+2026-12-23 20:45:55,225 - INFO - Filter results: kept 25, rejected 225 (keyword), rejected 0 (location)
+2026-12-23 20:45:55,225 - INFO - Within-run dedup: 25 -> 25
+
+## Atlas Copco all=250 matching=25 secs=34 ok=25 err=[]
+   Production Planner | Voorheesville, NY, USA, 12186 | 2026-12-23 | https://www.jobs.atlascopcogroup.com/job/Production-Planner/179201-en_US
+   Service Product Manager | Auburn Hills, MI, USA, 48326 | 2026-12-22 | https://www.jobs.atlascopcogroup.com/job/Service-Product-Manager/179527-en_US
+   Manufacturing Engineer | United States | 2026-12-21 | https://www.jobs.atlascopcogroup.com/job/Manufacturing-Engineer/170300-en_US
+   Facilities Engineer | Voorheesville, NY, USA, 12186 | 2026-12-18 | https://www.jobs.atlascopcogroup.com/job/Facilities-Engineer/177005-en_US
+   Product Development & Technical Competence Manager | Pasadena, TX, USA, 77507 | 2026-12-17 | https://www.jobs.atlascopcogroup.com/job/Product-Development-&amp;-Technical-Competence-Manager/177575-en_US
+2026-12-23 20:46:04,834 - INFO - [AECOM] Found 250 postings
+2026-12-23 20:46:04,837 - INFO - Filter results: kept 27, rejected 223 (keyword), rejected 0 (location)
+2026-12-23 20:46:04,837 - INFO - Within-run dedup: 27 -> 27
+
+## AECOM all=250 matching=27 secs=68 ok=25 err=[]
+   Senior Roadway Design Engineer | Franklin, TN, US | 2026-12-22 | https://aecom.jobs/franklin-tn/senior-roadway-design-engineer/F531D870752449738546807B620C1281/job/
+   Hydraulics Structural Engineer | Oakland, CA, US | 2026-12-22 | https://aecom.jobs/oakland-ca/hydraulics-structural-engineer/130620951894416F88FFB76A3C7CD876/job/
+   Mechanical Engineer - Camp Lejune, NC | Wilmington, NC, US | 2026-12-21 | https://aecom.jobs/wilmington-nc/mechanical-engineer-camp-lejune-nc/2E34FDB35B1544109E098E04BF7D0D39/job/
+   Mechanical Engineer - Cherrie Point, NC | Raleigh, NC, US | 2026-12-21 | https://aecom.jobs/raleigh-nc/mechanical-engineer-cherrie-point-nc/05DED346E49444FA84ADE406AF616C33/job/
+   Mechanical Engineer - Parris Island, NC | Greenville, SC, US | 2026-12-21 | https://aecom.jobs/greenville-sc/mechanical-engineer-parris-island-nc/78E3F26FEFD748AABE2C801BF4A1FDFA/job/
+2026-12-23 20:46:46,210 - INFO - [Cummins] Found 250 postings
+2026-12-23 20:46:46,214 - INFO - Filter results: kept 38, rejected 212 (keyword), rejected 0 (location)
+2026-12-23 20:46:46,214 - INFO - Within-run dedup: 38 -> 38
+
+## Cummins all=250 matching=38 secs=106 ok=25 err=[]
+   Combustion and Emissions Systems Engineer | Seymour, IN, US | 2026-12-19 | https://cummins.jobs/seymour-in/combustion-and-emissions-systems-engineer/FA7C59AF18354F80BF781F6DE0DAEAB7/job/
+   Production Support Associate IV - 1st Shift | Fletcher, NC, US | 2026-12-19 | https://cummins.jobs/fletcher-nc/production-support-associate-iv-1st-shift/C89D974DD6F844A1A0E31C023E5DF8C4/job/
+   Technical Project Leader Product Advisor | Fridley, MN, US | 2026-12-18 | https://cummins.jobs/fridley-mn/technical-project-leader-product-advisor/90A31BC637C04A3485ED372547D2426A/job/
+   Product Systems Design Engineer | De Pere, WI, US | 2026-12-17 | https://cummins.jobs/de-pere-wi/product-systems-design-engineer/0DEEEBADB2D34934B36E6EB2ED07D59C/job/
+   Product Systems Design Engineer | De Pere, WI, US | 2026-12-17 | https://cummins.jobs/de-pere-wi/product-systems-design-engineer/7935ADBFD7EB4FD688F0B93EE3E665B3/job/
+LINK Fellow Products 200 title on page: True Creative Director @ Fellow
+LINK Dyno Nobel 200 title on page: True Position Description
+LINK Fresenius Medical Care 429 title on page: False Just a moment...
+LINK Nokia 200 title on page: False Nokia Careers
+LINK Landis+Gyr 200 title on page: True Meter Systems Engineer Job Details | Landis+Gyr
+LINK ASML 200 title on page: True System Integration and Test Engineer
+LINK Hyundai 200 title on page: True ECU Design Engineer Job Details | Hyundai Motor Company
+LINK ZF Group 200 title on page: True ADAS Application Engineer Job Details | ZF Group
+LINK ITW 200 title on page: True Manufacturing Engineer in Decatur, Alabama, United States of America | Engineering at ITW
+LINK Apple 200 title on page: True Product Design Engineer - Power - Jobs - Careers at Apple
+LINK Fortive 200 title on page: True Manager, Mechanical Engineering | Fortive
+LINK Applied Materials 200 title on page: True Capital Equipment Hardware engineer - Advanced Packaging | Applied Materials
+LINK Modine 200 title on page: True Manufacturing Engineer II Job Details | Modexus Solutions
+LINK Atlas Copco 200 title on page: True Production Planner Job Details | Atlas Copco Group
+LINK AECOM 200 title on page: True Senior Roadway Design Engineer | AECOM
+LINK Cummins 200 title on page: True Combustion and Emissions Systems Engineer
+LINK ASMLlist 200 title on page:  Find your job - Careers at ASML
+<a target="_self" rel="noopener" title="" class="search-results__item" href="https://www.asml.com/en/careers/find-your-job/field-service-engineer-hmi-mbi-j00350332"><p class="search-results__date-posted">New</p><div class="search-results__title"><h3 class="search-results-title-text">Field Service Engineer - HMI MBI</h3><button aria-label="Save job Field Service Engineer - HMI MBI" class="favorite-button" data-job-id="J-00350332"><output class="sr-only" aria-live="polite"></output><svg class="h-full w-full object-cover object-center like-fade-enter-active" role="img" aria-hidden="true"><use href="/images/icons/ui.svg#favorite"></use></svg><svg class="h-full w-full object-cover object-center like-fade-leave-active like-fade-leave-to" role="img" aria-hidden="true"><use href="/images/icons/ui.svg#favorite-solid"></use></svg><svg class="h-full w-full object-cover object-center like-fly-out" role="img" aria-hidden="true"><use href="/images/icons/ui.svg#favorite-solid"></use></svg></button></div><ul class="search-results__fields"><li>Austin, TX, US</li><li>Customer Support</li></ul></a>
+LINK PM 200 title on page:  Join the ProMach Team - ProMach
+https://www.promachbuilt.com/company/life-at-promach/ Consent Details About This site uses cookies We use cookies to personalize content, to provide social media features, and to analyze our site traffic. We also share information about your use of our site with our social media, advertising, and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services. Select the 'Deny' button to refuse non-essential cookies. Select the 'Customize' button to choose the indiv
+[' => https://www.promachbuilt.com/company/career-areas/', ' => https://promachbuilt.wd108.myworkdayjobs.com/promach', ' => https://www.promachbuilt.com/company/career-areas/', ' => https://www.promachbuilt.com/company/career-areas/', ' => https://promachbuilt.wd108.myworkdayjobs.com/promach', ' => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'Career Areas => https://www.promachbuilt.com/company/career-areas/', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach', 'APPLY TODAY => https://promachbuilt.wd108.myworkdayjobs.com/promach']
+LINK PM 200 title on page:  My Job Search
+https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst= Find Opportunities U.S. English Sign In ProMach Careers Search 0 opportunities By job title, company, store or requisition number By city, state, zip or address Esri, TomTom, Garmin, FAO, NOAA, USGS, EPA, USFWS Powered by Esri Showing 0 of 0 opportunities Sort Filter by Location Filter by Category Filter by Schedule Filter by Location type Clear all filters There were no opportunities matching your criteria. Try removing some filters or searching on different keywords to broaden your results. We
+['View Locations => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'View Job Categories => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'Skip => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'Skip => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'Skip => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'Skip => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', ' => https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=#', 'CAREERS => https://www.promachbuilt.com/working-here/career-areas/', ' => https://www.promachbuilt.com/working-here/career-areas/']
+DANFOSS ['{"facetingOnly":true,"categoryId":0,"brand":"","locale":"en_GB","keywords":"","location":"","facetFields":["jobLocationCountry"],"facetFilters":{"jobLocationCountry":["United States"]},"alertId":"","skills":[],"rcmCandidateId":""}', '{"locale":"en_GB","pageNumber":0,"sortBy":"date","keywords":"","location":"","facetFilters":{"jobLocationCountry":["United States"]},"brand":"","skills":[],"categoryId":0,"alertId":"","rcmCandidateId":""}'] We use cookies to offer you the best possible website experience. Your cookie preferences will be stored in your browser’s local storage. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailo
