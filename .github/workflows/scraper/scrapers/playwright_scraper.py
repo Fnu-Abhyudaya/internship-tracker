@@ -120,6 +120,7 @@ class PlaywrightScraper(BaseScraper):
                  wait_selector=None,
                  job_link_pattern=None,
                  pattern_only=False,
+                 next_button=None,
                  filter_internships=True,
                  wait_seconds=4):
         super().__init__(company_name, base_url)
@@ -127,6 +128,8 @@ class PlaywrightScraper(BaseScraper):
         self.job_link_pattern = job_link_pattern
         # True = ignore every link that doesn't match job_link_pattern
         self.pattern_only = pattern_only
+        # For sites whose page 2+ only opens by clicking "next"
+        self.next_button = next_button
         self.filter_internships = filter_internships
         self.wait_seconds = wait_seconds
 
@@ -154,6 +157,24 @@ class PlaywrightScraper(BaseScraper):
                 page_url = _build_paginated_url(
                     self.base_url, page_num
                 )
+
+                if self.next_button and page_num > 1:
+                    try:
+                        await page.locator(self.next_button).first.click(
+                            timeout=8000)
+                    except Exception:
+                        break       # no further pages
+                    await page.wait_for_timeout(self.wait_seconds * 1000)
+                    before = len(seen_urls)
+                    for r in self._parse_html(
+                            await page.content(), page.url):
+                        if r.url not in seen_urls:
+                            seen_urls.add(r.url)
+                            all_results.append(r)
+                    if len(seen_urls) == before and \
+                            not self.filter_internships:
+                        break
+                    continue
 
                 try:
                     response = await page.goto(

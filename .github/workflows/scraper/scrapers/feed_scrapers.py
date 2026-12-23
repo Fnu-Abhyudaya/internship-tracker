@@ -393,12 +393,14 @@ class KnorrBremseScraper(_FilteredScraper):
                 jobs.append(JobPosting(
                     title=clean_text(j.get('title', '')),
                     company=self.company_name,
-                    url=('https://careers.knorr-bremse.com/job-invite/'
-                         f"{j.get('jobId')}/?locale=en_US"),
-                    date_posted=str(j.get('datePosted') or '')[:10] or None,
+                    url=j.get('link') or self.base_url,
+                    # Sent as milliseconds since 1970
+                    date_posted=datetime.fromtimestamp(
+                        j['datePosted'] / 1000, timezone.utc
+                    ).strftime('%Y-%m-%d') if j.get('datePosted') else None,
                     location=', '.join(
-                        x for x in (addr.get('city'), addr.get('state'),
-                                    addr.get('country')) if x) or 'N/A',
+                        x for x in (addr.get('city'), addr.get('country'))
+                        if x) or 'N/A',
                 ))
             return jobs
         finally:

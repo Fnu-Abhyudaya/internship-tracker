@@ -179,7 +179,8 @@ def get_all_scrapers() -> List[BaseScraper]:
          'pattern': r'/details/\d+', 'strict': True},
         {'company': 'ASML',
          'url': 'https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Fix',
-         'pattern': r'/find-your-job/[^/?]+-j\d+', 'strict': True},
+         'pattern': r'/find-your-job/[^/?]+-j\d+', 'strict': True,
+         'next': 'button[aria-label="Next page"]:not([disabled])'},
         {'company': 'Veeco',
          'url': 'https://careers.veeco.com/'},
         {'company': 'HARMAN',
@@ -263,6 +264,7 @@ def get_all_scrapers() -> List[BaseScraper]:
             wait_selector=cfg.get('wait'),
             job_link_pattern=cfg.get('pattern'),
             pattern_only=cfg.get('strict', False),
+            next_button=cfg.get('next'),
         ))
 
     # ===== ADP (myjobs sites and Workforce Now widgets) =====

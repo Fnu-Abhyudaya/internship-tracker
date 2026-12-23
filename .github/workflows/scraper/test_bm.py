@@ -5,7 +5,7 @@ from .scrapers import oracle_scraper as o, workday_scraper as w
 o._is_recent=lambda *_:True; w.is_within_last_24_hours=lambda *_:True; o.MAX_PAGES=1; w.MAX_PAGES=2
 from .scrapers.company_configs import get_all_scrapers
 from .scrapers.playwright_scraper import get_browser, shutdown_browser
-N='ProMach|Danfoss|Bendix (Knorr-Bremse)|HARMAN'.split('|')
+N='ASML|Bendix (Knorr-Bremse)'.split('|')
 cut=lambda x,n=900: re.sub(r'\s+',' ',str(x))[:n]
 async def main():
     S=[s for s in get_all_scrapers() if s.company_name in N]; print('found',len(S),'of',len(N)); sem=asyncio.Semaphore(4); U=[]
@@ -25,22 +25,11 @@ async def main():
         except Exception as e: print('LINK',n,repr(e)[:150])
         return p
     for n,u,t in U: await (await g(n,u,t)).close()
-    p=await g('ASMLlist','https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Fix','',9000)
-    J=lambda p:p.eval_on_selector_all('a[href*="-j0"]','e=>e.map(a=>a.href.split("/").pop().slice(0,40)).slice(0,3)')
-    print(await J(p)); print(await p.evaluate("()=>[...document.querySelectorAll('[class*=pagin] a,[class*=pagin] button,button[aria-label*=age],a[aria-label*=age]')].map(e=>e.outerHTML.slice(0,250)).slice(0,8)"))
-    for q in ('&page=2','&p=2','&job_page=2','&pageNumber=2'):
-        x=await g('ASML'+q,'https://www.asml.com/en/careers/find-your-job?job_country=US&job_type=Fix'+q,'',7000); print(await J(x)); await x.close()
-    try:
-        await p.locator("button[aria-label*='ext'],a[aria-label*='ext']").last.click(timeout=8000); await p.wait_for_timeout(5000); print('CLICK',p.url,await J(p))
-    except Exception as e: print(repr(e)[:300])
     p=await g('HAR','https://jobsearch.harman.com/en_US/careers/SearchJobs/?2039=%5B60006%5D&2039_format=2669&listFilterMode=1&jobRecordsPerPage=20&jobOffset=0','',7000)
-    h=await p.eval_on_selector_all('a[href]','e=>e.map(a=>a.innerText.trim().slice(0,60)+" => "+a.href)'); print([x[:170] for x in h if re.search(r'/\d{4,}|Folder|Detail|obId',x)][:12]); print(cut(await p.inner_text('main') if await p.locator('main').count() else '',900))
-    c2=await b.new_context(); p=await c2.new_page(); R=[]
-    p.on('request',lambda q:R.append(q) if 'recruiting-solutions' in q.url and q.method=='POST' else None)
-    await p.goto('https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US'); await p.wait_for_timeout(9000)
-    hd={k:v for k,v in R[0].headers.items() if k not in('host','content-length')}
-    for flt in ("language eq 'en_US' and brand eq 'Bendix'","language eq 'en_US'"):
-        x=await c2.request.post(R[0].url,headers=hd,data=json.dumps({"count":True,"search":"*","skip":0,"top":2,"filter":flt,"orderby":"datePosted desc"})); print('KB',x.status,cut(re.sub(r'"description": ?".*?[^\\\\]"','""',await x.text()),1800))
-    print([q.post_data[:300] for q in R][:4])
+    print(cut(await p.locator('a[href*="/JobDetail/"]').first.evaluate('e=>(e.closest("article,li,tr")||e.parentElement.parentElement.parentElement).outerHTML'),1800))
+    print(await p.evaluate("()=>[...document.querySelectorAll('select')].map(s=>[s.name,s.id,[...s.options].filter(o=>o.selected||/united states|usa/i.test(o.text)).map(o=>o.value+'='+o.text)])"))
+    print(await p.evaluate("()=>[...document.querySelectorAll('[class*=ilter] a, [class*=ilter] span, [class*=ilter] label')].map(e=>e.innerText.trim().slice(0,60)).filter(Boolean).slice(0,40)"))
+    print(await p.evaluate("()=>[...document.querySelectorAll('input[type=checkbox],input[type=hidden]')].map(e=>[e.name,e.value,(e.labels&&e.labels[0]||{}).innerText||'']).filter(x=>/united states|2039/i.test(x.join())).slice(0,12)"))
+    print(await p.evaluate("()=>[...document.querySelectorAll('[aria-label*=\"ort\"]')].map(e=>e.outerHTML.slice(0,200)).slice(0,4)"))
     await shutdown_browser()
 asyncio.run(main())
