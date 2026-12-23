@@ -1,6 +1,7 @@
 """Scraper for Oracle Cloud HCM career pages."""
 
 import logging
+from datetime import datetime
 from typing import List
 from urllib.parse import urlparse
 
@@ -14,6 +15,18 @@ logger = logging.getLogger(__name__)
 
 MAX_PAGES = 10
 PAGE_SIZE = 25
+
+
+def _is_recent(posted: str) -> bool:
+    """Oracle gives only the day a job was posted, not the time, so jobs
+    dated yesterday must count too or anything posted after the daily
+    run would never be reported. Repeats are removed by the job history.
+    """
+    try:
+        day = datetime.strptime(str(posted)[:10], '%Y-%m-%d').date()
+    except ValueError:
+        return is_within_last_24_hours(posted)
+    return (datetime.now().date() - day).days <= 1
 
 
 class OracleHCMScraper(BaseScraper):
@@ -77,7 +90,7 @@ class OracleHCMScraper(BaseScraper):
                     item.get('primaryLocation', '')
                 )
 
-                if not is_within_last_24_hours(posted):
+                if not _is_recent(posted):
                     continue
                 page_recent += 1
                 if self.filter_internships and \
