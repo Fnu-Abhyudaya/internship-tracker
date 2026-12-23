@@ -13,12 +13,13 @@
 """
 
 import asyncio
+import html
 import json
 import logging
 import re
 from datetime import datetime, timezone
 from typing import List
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -155,11 +156,11 @@ class PaycorScraper(_FilteredScraper):
     """base_url is .../career/CareerHome.action?clientId=<id>"""
 
     async def collect(self):
-        html = await self.fetch(self.base_url)
-        if not html:
+        page_html = await self.fetch(self.base_url)
+        if not page_html:
             return []
         jobs, seen = [], set()
-        for link in BeautifulSoup(html, 'lxml').select(
+        for link in BeautifulSoup(page_html, 'lxml').select(
                 'a[href*="JobIntroduction.action"]'):
             url = normalize_url(self.base_url, link['href'])
             title = clean_text(link.get_text())
@@ -177,11 +178,11 @@ class HeadingListScraper(_FilteredScraper):
     """Reads headings that sit next to an "#apply" link."""
 
     async def collect(self):
-        html = await self.fetch(self.base_url)
-        if not html:
+        page_html = await self.fetch(self.base_url)
+        if not page_html:
             return []
         jobs = []
-        for link in BeautifulSoup(html, 'lxml').select('a[href$="#apply"]'):
+        for link in BeautifulSoup(page_html, 'lxml').select('a[href$="#apply"]'):
             heading = link.parent.find(['h2', 'h3', 'h4'])
             if not heading:
                 continue
@@ -280,8 +281,10 @@ class SuccessFactorsApiScraper(_FilteredScraper):
 
     MAX_PAGES = 25      # 10 jobs per page, newest first
 
-    def __init__(self, company_name, base_url, us_filter=None, **kw):
+    def __init__(self, company_name, base_url, us_filter=None,
+                 locale='en_US', **kw):
         super().__init__(company_name, base_url, **kw)
+        self.locale = locale
         self.us_filter = us_filter or {}
 
     async def collect(self):
@@ -292,7 +295,7 @@ class SuccessFactorsApiScraper(_FilteredScraper):
             await asyncio.sleep(self.rate_limit)
             async with self.session.post(
                 f'{host}/services/recruiting/v1/jobs',
-                json={'locale': 'en_US', 'pageNumber': page_num,
+                json={'locale': self.locale, 'pageNumber': page_num,
                       'sortBy': 'date', 'keywords': '', 'location': '',
                       'facetFilters': self.us_filter, 'brand': '',
                       'skills': [], 'categoryId': 0, 'alertId': '',
@@ -322,11 +325,13 @@ class SuccessFactorsApiScraper(_FilteredScraper):
                     ).strftime('%Y-%m-%d')
                 except ValueError:
                     posted = None
-                slug = j.get('unifiedUrlTitle') or j.get('urlTitle') or 'job'
+                slug = quote(html.unescape(
+                    j.get('unifiedUrlTitle') or j.get('urlTitle') or 'job'
+                ), safe='-_%')
                 jobs.append(JobPosting(
                     title=clean_text(j.get('unifiedStandardTitle', '')),
                     company=self.company_name,
-                    url=f"{host}/job/{slug}/{j.get('id')}-en_US",
+                    url=f"{host}/job/{slug}/{j.get('id')}-{self.locale}",
                     date_posted=posted,
                     location=next((x for x in locs if is_us_location(x)),
                                   locs[0] if locs else
@@ -390,7 +395,7 @@ class KnorrBremseScraper(_FilteredScraper):
                     company=self.company_name,
                     url=('https://careers.knorr-bremse.com/job-invite/'
                          f"{j.get('jobId')}/?locale=en_US"),
-                    date_posted=(j.get('datePosted') or '')[:10] or None,
+                    date_posted=str(j.get('datePosted') or '')[:10] or None,
                     location=', '.join(
                         x for x in (addr.get('city'), addr.get('state'),
                                     addr.get('country')) if x) or 'N/A',

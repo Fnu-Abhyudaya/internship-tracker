@@ -49,6 +49,8 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://insulet.wd5.myworkdayjobs.com/insuletcareers'},
         {'company': 'Fresenius Medical Care',
          'url': 'https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme'},
+        {'company': 'ProMach',
+         'url': 'https://promachbuilt.wd108.myworkdayjobs.com/promach'},
     ]
     for cfg in workday_configs:
         scrapers.append(WorkdayScraper(
@@ -144,8 +146,6 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://jobs.bd.com/en/search-jobs/'},
         {'company': 'Tenneco',
          'url': 'https://jobs.tenneco.com/search/'},
-        {'company': 'Danfoss',
-         'url': 'https://jobs.danfoss.com/search/'},
         {'company': 'ASSA ABLOY',
          'url': 'https://assaabloy.jobs2web.com/search/'},
         {'company': 'Schaeffler',
@@ -211,8 +211,6 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://recruiting.paylocity.com/recruiting/jobs/All/73eb21ac-b2c3-4172-930c-67b6252d5b8b/Vantedge-Medical-Group'},
         {'company': 'Halo Industries',
          'url': 'https://apply.workable.com/halo-industries/'},
-        {'company': 'ProMach',
-         'url': 'https://recruiting.ultipro.com/PRO1027PROMA/JobBoard/4f2e6cdb-74ae-4dd0-a40e-ad85f30f189c/?q=intern'},
         {'company': 'Amperesand.io',
          'url': 'https://amperesand.io/careers'},
         {'company': 'Legence',
@@ -307,6 +305,9 @@ def get_all_scrapers() -> List[BaseScraper]:
     scrapers.append(SuccessFactorsApiScraper(
         'Atlas Copco', 'https://www.jobs.atlascopcogroup.com/',
         us_filter={'mfield3': ['United States']}))
+    scrapers.append(SuccessFactorsApiScraper(
+        'Danfoss', 'https://jobs.danfoss.com/', locale='en_GB',
+        us_filter={'jobLocationCountry': ['United States']}))
     scrapers.append(KnorrBremseScraper(
         'Bendix (Knorr-Bremse)',
         'https://careers.knorr-bremse.com/Bendix/content/search/?locale=en_US'))
