@@ -38,6 +38,7 @@ class OracleHCMScraper(BaseScraper):
     async def _fetch_keyword(self, api_url, site_name,
                              base_host, keyword):
         results = []
+        seen_ids = set()
 
         # Oracle sortBy=POSTING_DATES_DESC = newest first
         # ALWAYS start at offset 0 (page 1)
@@ -47,14 +48,13 @@ class OracleHCMScraper(BaseScraper):
             finder = (
                 f'findReqs;siteNumber={site_name},'
                 f'keyword={keyword},'
-                f'sortBy=POSTING_DATES_DESC'
+                f'sortBy=POSTING_DATES_DESC,'
+                f'limit={PAGE_SIZE},offset={offset}'
             )
             params = {
                 'onlyData': 'true',
                 'expand': 'requisitionList',
                 'finder': finder,
-                'limit': PAGE_SIZE,
-                'offset': offset,
             }
 
             data = await self.fetch_json(api_url, params=params)
@@ -75,6 +75,12 @@ class OracleHCMScraper(BaseScraper):
 
             if not items:
                 break
+
+            # Stop if the site keeps sending the same page back
+            ids = {i.get('Id') or i.get('id') for i in items}
+            if ids <= seen_ids:
+                break
+            seen_ids |= ids
 
             page_added = 0
             page_recent = 0
