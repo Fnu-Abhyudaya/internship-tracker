@@ -100,9 +100,10 @@ class ADPScraper(BaseScraper):
                        if k.lower() not in SKIP_HEADERS
                        and not k.startswith(':')}
             raw_jobs = []
-            for skip in range(0, MAX_JOBS, PAGE_SIZE):
+            seen_ids = set()
+            while len(raw_jobs) < MAX_JOBS:
                 url = _set_query(feed['url'], **{'$top': PAGE_SIZE,
-                                                 '$skip': skip})
+                                                 '$skip': len(raw_jobs)})
                 resp = await context.request.get(url, headers=headers)
                 if resp.status != 200:
                     self.record_error(
@@ -112,10 +113,18 @@ class ADPScraper(BaseScraper):
                 data = await resp.json()
                 self.record_success()
                 batch = data.get('jobRequisitions') or []
-                raw_jobs.extend(batch)
+                # Workforce Now sends at most 20 jobs per request no matter
+                # how many we ask for, so keep going until none are new.
+                fresh = []
+                for job in batch:
+                    key = job.get('itemID') or job.get('reqId')
+                    if key is None or key not in seen_ids:
+                        seen_ids.add(key)
+                        fresh.append(job)
+                raw_jobs.extend(fresh)
                 total = data.get('count') or data.get('meta', {}).get(
                     'totalNumber')
-                if len(batch) < PAGE_SIZE or (
+                if not fresh or (
                         total and len(raw_jobs) >= int(total)):
                     break
 

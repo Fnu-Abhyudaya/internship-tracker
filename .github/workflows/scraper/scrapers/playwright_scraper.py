@@ -82,6 +82,8 @@ def _build_paginated_url(base_url: str, page_num: int) -> str:
          rf'\g<1>offset={(page_num - 1) * 25}'),
         (r'([?&])from=\d+',
          rf'\g<1>from={(page_num - 1) * 10}'),
+        (r'([?&])folderOffset=\d+',
+         rf'\g<1>folderOffset={(page_num - 1) * 20}'),
     ]
     for pattern, replacement in patterns:
         if re.search(pattern, base_url):
@@ -115,11 +117,14 @@ class PlaywrightScraper(BaseScraper):
     def __init__(self, company_name, base_url,
                  wait_selector=None,
                  job_link_pattern=None,
+                 pattern_only=False,
                  filter_internships=True,
                  wait_seconds=4):
         super().__init__(company_name, base_url)
         self.wait_selector = wait_selector
         self.job_link_pattern = job_link_pattern
+        # True = ignore every link that doesn't match job_link_pattern
+        self.pattern_only = pattern_only
         self.filter_internships = filter_internships
         self.wait_seconds = wait_seconds
 
@@ -281,7 +286,7 @@ class PlaywrightScraper(BaseScraper):
         ]
 
         all_links = []
-        for sel in selectors:
+        for sel in ([] if self.pattern_only else selectors):
             all_links.extend(soup.select(sel))
 
         if self.job_link_pattern:
