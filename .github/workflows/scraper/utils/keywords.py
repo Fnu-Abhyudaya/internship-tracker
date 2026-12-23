@@ -51,6 +51,32 @@ ROLE_PATTERNS = [
     r'\bearly\b',       # early career, early talent
 ]
 
+# New-grad / early-career matches for mechanical engineers. These only
+# apply when the title does not look senior (see SENIOR_PATTERN).
+NEW_GRAD_PATTERNS = [
+    # New-grad level words, only when the title is also an engineering one
+    # (so "Entry Level Warehouse Associate" is not picked up)
+    r'\b(entry[- ]level|junior|jr|associate|trainee|rotation(al)?|'
+    r'university|college|apprentice)\b.*\b(engineer|engineering|cad|drafter)\b',
+    r'\b(engineer|engineering|cad|drafter)\b.*\b(entry[- ]level|junior|jr|'
+    r'associate|trainee|rotation(al)?|university|college|apprentice)\b',
+    r'\bengineer(ing)?,? (i|1)\b',               # Engineer I, Engineer 1
+    r'\bengineer[- ]in[- ]training\b', r'\beit\b',
+    # Common first jobs for mechanical graduates
+    r'\bapplications? engineer', r'\bfield engineer',
+    r'\bindustrial engineer', r'\bpackaging engineer',
+    r'\bcontinuous improvement engineer', r'\bnpi engineer',
+    r'\bcommissioning engineer', r'\benergy engineer',
+    r'\bpiping (engineer|designer)', r'\bcad (designer|technician|drafter)',
+    r'\bhvac designer', r'\bdrafter\b',
+]
+
+SENIOR_PATTERN = (
+    r'\b(senior|sr|staff|principal|lead|leader|manager|director|head|chief|'
+    r'supervisor|expert|mid[- ]level|ii|iii|iv|v|[2-5])\b'
+)
+
+
 
 # ===== ROLES TO EXCLUDE =====
 # Any role title containing these will be REJECTED,
@@ -92,6 +118,8 @@ SEARCH_KEYWORDS = [
     '2027',
     'career',
     'early',
+    'entry level',
+    'rotational',
 ]
 
 
@@ -164,6 +192,11 @@ def matches_role_keywords(title: str) -> bool:
     for pattern in ROLE_PATTERNS:
         if re.search(pattern, lower):
             return True
+
+    if not re.search(SENIOR_PATTERN, lower):
+        for pattern in NEW_GRAD_PATTERNS:
+            if re.search(pattern, lower):
+                return True
 
     return False
 
