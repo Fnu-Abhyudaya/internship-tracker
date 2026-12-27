@@ -1,5 +1,6 @@
 """Scraper for Workday-based career pages."""
 
+import asyncio
 import json
 import logging
 import re
@@ -17,6 +18,11 @@ logger = logging.getLogger(__name__)
 MAX_PAGES = 10
 PAGE_SIZE = 20  # Workday's default
 
+# All Workday sites share one limit, or Workday starts refusing requests
+# (HTTP 429). Refused requests are tried again after these waits (seconds).
+_workday_slots = asyncio.Semaphore(4)
+RETRY_WAITS = (5, 15, 30)
+
 
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
@@ -26,28 +32,33 @@ class WorkdayScraper(BaseScraper):
         self.filter_internships = filter_internships
 
     async def _post_search(self, api_url, payload):
-        import aiohttp
         await self.create_session()
+        headers = dict(self.headers)
+        headers['Content-Type'] = 'application/json'
+        headers['Accept'] = 'application/json'
         try:
-            headers = dict(self.headers)
-            headers['Content-Type'] = 'application/json'
-            headers['Accept'] = 'application/json'
-            async with self.session.post(
-                api_url, json=payload, headers=headers,
-                allow_redirects=True
-            ) as response:
-                if response.status == 200:
-                    data = await response.json(content_type=None)
-                    self.record_success()
-                    return data
-                logger.warning(
-                    f"[{self.company_name}] "
-                    f"POST {api_url} returned {response.status}"
-                )
-                self.record_error(
-                    f"HTTP {response.status} from Workday search API "
-                    f"({api_url})"
-                )
+            for wait in (*RETRY_WAITS, None):
+                async with _workday_slots:
+                    async with self.session.post(
+                        api_url, json=payload, headers=headers,
+                        allow_redirects=True
+                    ) as response:
+                        status = response.status
+                        if status == 200:
+                            data = await response.json(content_type=None)
+                            self.record_success()
+                            return data
+                if status != 429 or wait is None:
+                    break
+                await asyncio.sleep(wait)
+            logger.warning(
+                f"[{self.company_name}] "
+                f"POST {api_url} returned {status}"
+            )
+            self.record_error(
+                f"HTTP {status} from Workday search API "
+                f"({api_url})"
+            )
         except Exception as e:
             logger.error(
                 f"[{self.company_name}] POST error: {e}"
