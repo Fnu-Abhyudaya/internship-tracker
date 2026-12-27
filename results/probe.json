@@ -1,0 +1,1412 @@
+{
+"Tesla": [
+{
+"u": "https://www.tesla.com/careers/search/",
+"st": 403,
+"final": "https://www.tesla.com/careers/search/",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"WSP": [
+{
+"u": "https://www.wsp.com/en-us/careers",
+"st": 403,
+"final": "https://www.wsp.com/en-us/careers",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Stellantis": [
+{
+"u": "https://careers.stellantis.com/",
+"st": 200,
+"final": "https://careers.stellantis.com/",
+"title": "Careers at Stellantis | Explore global opportunities",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Intuitive Surgical": [
+{
+"u": "https://careers.intuitive.com/en/",
+"st": 403,
+"final": "https://careers.intuitive.com/en/",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://www.intuitive.com/en-us/about-us/careers",
+"st": 403,
+"final": "https://careers.intuitive.com/us/en",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Rivian": [
+{
+"u": "https://careers.rivian.com/",
+"st": 403,
+"final": "https://events.riviancareers.com/riviancareersinterim",
+"title": "riviancareers.com",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://rivian.com/careers",
+"st": 403,
+"final": "https://events.riviancareers.com/riviancareersinterim",
+"title": "riviancareers.com",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Zimmer Biomet": [
+{
+"u": "https://www.zimmerbiomet.com/en/careers.html",
+"st": 200,
+"final": "https://careers.zimmerbiomet.com/us/en",
+"title": "Join Zimmer Biomet for Exceptional Career Opportunities",
+"ats": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/quote3.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/video_play.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/ZB_Map_Updated-1702419611987.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-2jK1m-1694806443601.png",
+"https://career8.successfactors.com/career?career_company=zimmerin01&amp;lang=en_US&amp;company=zimmerin01&amp;site=&amp;loginFlowRequired=true&amp;_s.crb=D25Ncvwr9i3JO%2FF7U%2BvkS3V6x4duesKgdmY2YpiQa2g%3D",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798411961661",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.css",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v=1798411961160"
+],
+"net": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/quote3.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/video_play.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/ZB_Map_Updated-1702419611987.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-2jK1m-1694806443601.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-S2yaL-1695328617731.png",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679682489.woff2",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679683980.woff2",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679686260.woff2"
+],
+"links": [
+"Search results => https://careers.zimmerbiomet.com/us/search-results",
+"Browse All Openings => https://careers.zimmerbiomet.com/us/en/all-jobs",
+"Research & Development => https://careers.zimmerbiomet.com/us/en/research-development-careers",
+"SAVED JOBS\n(0) => https://careers.zimmerbiomet.com/us/en/jobcart",
+"Sales Representative => https://careers.zimmerbiomet.com/us/en/job/7050/Sales-Representative",
+"Medical Education Specialist => https://careers.zimmerbiomet.com/us/en/job/7426/Medical-Education-Specialist"
+]
+},
+{
+"u": "https://careers.zimmerbiomet.com/",
+"st": 200,
+"final": "https://careers.zimmerbiomet.com/us/en",
+"title": "Join Zimmer Biomet for Exceptional Career Opportunities",
+"ats": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/quote3.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/video_play.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/ZB_Map_Updated-1702419611987.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-2jK1m-1694806443601.png",
+"https://career8.successfactors.com/career?career_company=zimmerin01&amp;lang=en_US&amp;company=zimmerin01&amp;site=&amp;loginFlowRequired=true&amp;_s.crb=D25Ncvwr9i3JO%2FF7U%2BvkS3V6x4duesKgdmY2YpiQa2g%3D",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798411968114",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.css",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v=1798411967890"
+],
+"net": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/quote3.png",
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/image-placeholders/video_play.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/ZB_Map_Updated-1702419611987.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-2jK1m-1694806443601.png",
+"https://assets.phenompeople.com/CareerConnectResources/pp/ZBUZBRUS/images/cropChild-S2yaL-1695328617731.png",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679682489.woff2",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679683980.woff2",
+"https://assets.phenompeople.com/CareerConnectResources/prod/ZBUZBRUS/canvas/font/font-1769679686260.woff2"
+],
+"links": [
+"Search results => https://careers.zimmerbiomet.com/us/search-results",
+"Browse All Openings => https://careers.zimmerbiomet.com/us/en/all-jobs",
+"Research & Development => https://careers.zimmerbiomet.com/us/en/research-development-careers",
+"SAVED JOBS\n(0) => https://careers.zimmerbiomet.com/us/en/jobcart",
+"Sales Representative => https://careers.zimmerbiomet.com/us/en/job/7050/Sales-Representative",
+"Medical Education Specialist => https://careers.zimmerbiomet.com/us/en/job/7426/Medical-Education-Specialist"
+]
+}
+],
+"Samsung Austin Semiconductor": [
+{
+"u": "https://semiconductor.samsung.com/us/sas/careers/",
+"st": 404,
+"final": "https://semiconductor.samsung.com/sas/careers/",
+"title": "error | Samsung Semiconductor Global",
+"ats": [],
+"net": [],
+"links": [
+"Job Applicant Privacy Policy(U => https://semiconductor.samsung.com/about-us/careers/us/privacy/"
+]
+},
+{
+"u": "https://www.samsungaustinsemiconductor.com/careers",
+"st": 404,
+"final": "https://www.samsungaustinsemiconductor.com/careers",
+"title": "",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"SLB": [
+{
+"u": "https://careers.slb.com/",
+"st": 200,
+"final": "https://careers.slb.com/",
+"title": "Careers | SLB Careers 2026",
+"ats": [],
+"net": [],
+"links": [
+"Find a Job => https://careers.slb.com/job-listing",
+"Job Categories => https://careers.slb.com/job-categories",
+"Corporate => https://careers.slb.com/job-categories/corporate",
+"Digital Technology => https://careers.slb.com/job-categories/digital-technology",
+"Engineering and Manufacturing => https://careers.slb.com/job-categories/engineering-and-manufacturing",
+"Field Operations and Services => https://careers.slb.com/job-categories/field-operations-and-services",
+"Global Business Services => https://careers.slb.com/job-categories/global-business-services",
+"HSE, Quality and Sustainabilit => https://careers.slb.com/job-categories/hse-quality-and-sustainability",
+"Information Technology => https://careers.slb.com/job-categories/information-technology",
+"Sales, Commercial and Marketin => https://careers.slb.com/job-categories/sales-commercial-and-marketing",
+"Planning and Supply Chain => https://careers.slb.com/job-categories/planning-and-supply-chain",
+"Internships => https://careers.slb.com/job-categories/internships",
+"venezuela => https://careers.slb.com/search#q=venezuela",
+"petrel => https://careers.slb.com/search#q=petrel",
+"kelvion => https://careers.slb.com/search#q=kelvion"
+]
+},
+{
+"u": "https://careers.slb.com/job-listing",
+"st": 200,
+"final": "https://careers.slb.com/job-listing#cq=%40source%3D%3D%24%22ATS_Jobs_Source%20-%20Prod%22",
+"title": "Jobs | SLB Careers 2026",
+"ats": [],
+"net": [],
+"links": [
+"Find a Job => https://careers.slb.com/job-listing",
+"Job Categories => https://careers.slb.com/job-categories",
+"Corporate => https://careers.slb.com/job-categories/corporate",
+"Digital Technology => https://careers.slb.com/job-categories/digital-technology",
+"Engineering and Manufacturing => https://careers.slb.com/job-categories/engineering-and-manufacturing",
+"Field Operations and Services => https://careers.slb.com/job-categories/field-operations-and-services",
+"Global Business Services => https://careers.slb.com/job-categories/global-business-services",
+"HSE, Quality and Sustainabilit => https://careers.slb.com/job-categories/hse-quality-and-sustainability",
+"Information Technology => https://careers.slb.com/job-categories/information-technology",
+"Sales, Commercial and Marketin => https://careers.slb.com/job-categories/sales-commercial-and-marketing",
+"Planning and Supply Chain => https://careers.slb.com/job-categories/planning-and-supply-chain",
+"Internships => https://careers.slb.com/job-categories/internships",
+"venezuela => https://careers.slb.com/search#q=venezuela",
+"petrel => https://careers.slb.com/search#q=petrel",
+"kelvion => https://careers.slb.com/search#q=kelvion"
+]
+}
+],
+"Schneider Electric": [
+{
+"u": "https://careers.se.com/",
+"st": 403,
+"final": "https://careers.se.com/",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://careers.se.com/global/en/search-results",
+"st": 403,
+"final": "https://careers.se.com/global/en/search-results",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Kiewit": [
+{
+"u": "https://kiewitcareers.kiewit.com/",
+"st": 200,
+"final": "https://kiewitcareers.kiewit.com/",
+"title": "Jobs at Kiewit",
+"ats": [
+"https://career4.successfactors.com",
+"https://olivia.paradox.ai",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js",
+"https://rmkcdn.successfactors.com/cc62658f/0a26629c-2595-4959-937a-f.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/111ab290-972d-4c3b-be48-4.png",
+"https://rmkcdn.successfactors.com/cc62658f/131dfe7c-1d28-41c0-b278-a.png",
+"https://rmkcdn.successfactors.com/cc62658f/1b7bddd9-70b8-4d4d-88db-f.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/26ea5430-1473-4805-8941-b.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/3c960fa0-4e27-432f-a9c2-1.png",
+"https://rmkcdn.successfactors.com/cc62658f/4dd1fe56-0557-4b7c-874a-e.png",
+"https://rmkcdn.successfactors.com/cc62658f/55ae05ea-78ca-43eb-b914-f.png"
+],
+"net": [
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js",
+"https://rmkcdn.successfactors.com/cc62658f/020edc6e-8181-4eb3-a4e7-e.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/0a26629c-2595-4959-937a-f.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/111ab290-972d-4c3b-be48-4.png",
+"https://rmkcdn.successfactors.com/cc62658f/131dfe7c-1d28-41c0-b278-a.png",
+"https://rmkcdn.successfactors.com/cc62658f/1b7bddd9-70b8-4d4d-88db-f.jpg",
+"https://rmkcdn.successfactors.com/cc62658f/26ea5430-1473-4805-8941-b.jpg"
+],
+"links": [
+"STAFF OPENINGS => https://kiewitcareers.kiewit.com/#",
+"INDIA JOBS => https://kiewitcareers.kiewit.com/content/India/?locale=en_US",
+"CRAFT OPENINGS => https://jobs.allcraftjobs.com/Kiewit_Craft/go/View-All-Jobs_Kiewit/8178900/?locale=en_US&previewCategory=true&referrerSave=false&token=B1hw%2BT4pp%2Bbd52WiDXmNLQ%3D%3D",
+"Advanced Search => javascript:void(0)",
+"SKILLED CRAFT => https://jobs.allcraftjobs.com/Kiewit_Craft/go/View-All-Jobs_Kiewit/8178900/",
+"Professionals => https://kiewitcareers.kiewit.com/search/?createNewAlert=false&optionsFacetsDD_facility=Executive%2FSenior+Level+Management&optionsFacetsDD_department=&q=",
+"Internships => https://kiewitcareers.kiewit.com/search/?createNewAlert=false&optionsFacetsDD_facility=Internship&optionsFacetsDD_department=&q="
+]
+},
+{
+"u": "https://www.kiewit.com/careers/",
+"st": 200,
+"final": "https://www.kiewit.com/careers/",
+"title": "Careers at Kiewit - Kiewit Corporation",
+"ats": [],
+"net": [],
+"links": [
+"Search Staff Jobs => https://kiewitcareers.kiewit.com/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporate_careers_navigation_menu",
+"Search Craft Jobs => https://jobs.allcraftjobs.com/Kiewit_Craft/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporate_careers_navigation_menu",
+"Vendor Participation => https://www.kiewit.com/business-with-us/opportunities/",
+"Search staff openings (OPENS I => https://kiewitcareers.kiewit.com/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporate_careers_main",
+"Search craft openings (OPENS I => https://jobs.allcraftjobs.com/Kiewit_Craft/go/View-All-Jobs_Kiewit/8178900/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporat",
+"Staff openings => https://kiewitcareers.kiewit.com/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporate_careers_main",
+"Craft openings => https://jobs.allcraftjobs.com/Kiewit_Craft/?utm_source=CorpSite&utm_medium=kiewit_corporate_site_redirect&utm_campaign=kiewit_corporate_careers_main"
+]
+}
+],
+"Burns & McDonnell": [
+{
+"u": "https://www.burnsmcd.com/careers",
+"st": 200,
+"final": "https://www.burnsmcd.com/careers",
+"title": "Careers | Burns & McDonnell",
+"ats": [],
+"net": [],
+"links": [
+"Search Jobs => https://hubs.li/Q01hwWgt0",
+"Applying & Interviewing => https://www.burnsmcd.com/careers/applying-interviewing",
+"Search Jobs => https://burnsmcd.jobs/",
+"Search Jobs => https://hubs.li/Q01hx6Qf0",
+"Search Jobs => https://hubs.li/Q01hx6Cs0",
+"Equal Employment Opportunity P => https://www.burnsmcd.com/careers/faqs?section=accordion-2"
+]
+},
+{
+"u": "https://burnsmcd.jobs/",
+"st": 200,
+"final": "https://burnsmcd.jobs/",
+"title": "Home | Burns & McDonnell",
+"ats": [],
+"net": [],
+"links": [
+"Skip To Main Content => https://burnsmcd.jobs/#main",
+"Job Map => https://burnsmcd.jobs/jobmap/",
+"Previous Applicant => https://apply.burnsmcd.com/mysubmissions?section=external&login=true",
+"Veterans => https://burnsmcd-veterans.jobs/",
+"Engineering Careers (1,312) => https://burnsmcd.jobs/career-area/engineering-careers/jobs/",
+"Scientific Careers (874) => https://burnsmcd.jobs/career-area/scientific-careers/jobs/",
+"Construction Services ... (326 => https://burnsmcd.jobs/career-area/construction-services-careers/jobs/",
+"Project Management Car... (261 => https://burnsmcd.jobs/career-area/project-management-careers/jobs/",
+"Design Technology (CAD... (58) => https://burnsmcd.jobs/career-area/design-technology-cad-careers/jobs/",
+"Engineering (438) => https://burnsmcd.jobs/job-function/engineering/jobs/",
+"Project Management (267) => https://burnsmcd.jobs/job-function/project-management/jobs/",
+"Electrical Engineering (238) => https://burnsmcd.jobs/job-function/electrical-engineering/jobs/",
+"Field Construction Man... (194 => https://burnsmcd.jobs/job-function/field-construction-management/jobs/",
+"Intern (174) => https://burnsmcd.jobs/job-function/intern/jobs/",
+"Burns & McDonnell (2,020) => https://burnsmcd.jobs/brand/burns-mcdonnell/jobs/"
+]
+}
+],
+"Microchip": [
+{
+"u": "https://careers.microchip.com/",
+"st": 403,
+"final": "https://www.microchip.com/en-us/about/careers",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://www.microchip.com/en-us/about/careers",
+"st": 403,
+"final": "https://www.microchip.com/en-us/about/careers",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"TSMC Arizona": [
+{
+"u": "https://careers.tsmc.com/",
+"st": 403,
+"final": "https://careers.tsmc.com/",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+"st": 403,
+"final": "https://www.tsmc.com/static/abouttsmcaz/index.htm",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Western Digital": [
+{
+"u": "https://jobs.smartrecruiters.com/WesternDigital",
+"st": 200,
+"final": "https://careers.smartrecruiters.com/WesternDigital",
+"title": "Careers at Western Digital",
+"ats": [
+"https://av-www.smartrecruiters.com/sr-logo/1.0.23/sr-sap/wordmark.svg",
+"https://av-www.smartrecruiters.com/sr-logo/1.0.23/winston/apple-touch-icon.png",
+"https://av-www.smartrecruiters.com/sr-logo/1.0.23/winston/favicon.ico",
+"https://av-www.smartrecruiters.com/sr-logo/1.0.23/winston/favicon.svg",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/69d03379-f361-4453-80fd-969749b67d53?r=s3-eu-central-1&quot;);",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/80b12f44-ce45-4c3b-afbd-ea70ab9da9d0?r=s3-eu-central-1",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/8934e012-8e28-4049-9de6-28c2e4b13f9b?r=s3-eu-central-1",
+"https://css-www.smartrecruiters.com/career-site-ui/static/css/app.9a7f037658e9576d288a.css",
+"https://eu.winstonchat.smartrecruiters.com/injectV2.css",
+"https://eu.winstonchat.smartrecruiters.com/v2?options=%7B%22config%22%3A%7B%22botId%22%3A%22c1520691-e647-40a5-afdb-84221094dbaa%22%2C%22clientId%22%3A%220p8hq45j5f3n2%22%2C%22partnerId%22%3A%220kgt8ffpqsb3v%22%2C%22hostUrl%22%3A%22https%3A%2F%2Feu.winstonchat.smartrecruiters.com%22%2C%22mode%22%3A%22published%22%2C%22juid%22%3Anull%2C%22parentUrl%22%3A%22https%3A%2F%2Fcareers.smartrecruiters.com%2FWesternDigital%22%2C%22browserLanguages%22%3A%5B%22en-US%40posix%22%5D%2C%22deviceContext%22%3A%7B%22screenWidth%22%3A1400%2C%22screenHeight%22%3A900%2C%22actualScreenWidth%22%3A1400%2C%22actualScreenHeight%22%3A900%2C%22userAgent%22%3A%22Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36%22%7D%7D%7D",
+"https://help.smartrecruiters.com/Getting_Started/Platform/Supported_Web_Browsers",
+"https://help.smartrecruiters.com/Getting_Started/Platform/Supported_Web_Browsers&quot;}}"
+],
+"net": [
+"https://av-www.smartrecruiters.com/sr-logo/1.0.23/sr-sap/wordmark.svg",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/69d03379-f361-4453-80fd-969749b67d53?r=s3-eu-central-1",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/80b12f44-ce45-4c3b-afbd-ea70ab9da9d0?r=s3-eu-central-1",
+"https://c.smartrecruiters.com/sr-careersite-image-prod-aws-dc5/606f5a8a307c314d0b94c588/8934e012-8e28-4049-9de6-28c2e4b13f9b?r=s3-eu-central-1",
+"https://careers.smartrecruiters.com/WesternDigital",
+"https://careers.smartrecruiters.com/cdn-cgi/challenge-platform/h/g/jsd/oneshot/17ee31ac63b7/0.7939524058677198:1798409423:WPnctoZRRvzjCTjtkCjxs0ehaeUKwmmv7rg6UttYVuQ/a70be611c976d6fb",
+"https://careers.smartrecruiters.com/cdn-cgi/challenge-platform/h/g/scripts/jsd/17ee31ac63b7/main.js?ray=a70be611c976d6fb",
+"https://careers.smartrecruiters.com/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a70be611c976d6fb"
+],
+"links": [
+"Skip content section => https://careers.smartrecruiters.com/WesternDigital#st-openings",
+"Jobs.Accommodations@wdc.com => mailto:Jobs.Accommodations@wdc.com",
+"Skip openings section => https://careers.smartrecruiters.com/WesternDigital#st-footer",
+"Clear search results => https://careers.smartrecruiters.com/WesternDigital",
+"Summer 2027 Intern - Signal Pr => https://jobs.smartrecruiters.com/WesternDigital/744000167945329-summer-2027-intern-signal-processing-engineer-?scriptId=IHLvMkybr",
+"Intern, Firmware Engineering\n\n => https://jobs.smartrecruiters.com/WesternDigital/744000167364669-intern-firmware-engineering?scriptId=IHLvMkybr",
+"Principal Engineer - Data Engi => https://jobs.smartrecruiters.com/WesternDigital/744000167108719-principal-engineer-data-engineering-?scriptId=IHLvMkybr",
+"Senior Intern - Technologist,  => https://jobs.smartrecruiters.com/WesternDigital/744000166886389-senior-intern-technologist-hardware-development-engineering-studying-ph-d-and-master-s-degree-?scriptI",
+"Research Intern, Hardware Deve => https://jobs.smartrecruiters.com/WesternDigital/744000166809988-research-intern-hardware-development-engineering-studying-master-s-degree-?scriptId=IHLvMkybr",
+"Reliability Integration Engine => https://jobs.smartrecruiters.com/WesternDigital/744000166589929-reliability-integration-engineer-systems-design-engineering-?scriptId=IHLvMkybr",
+"Research Lithography Technolog => https://jobs.smartrecruiters.com/WesternDigital/744000166535977-research-lithography-technologist?scriptId=IHLvMkybr",
+"Principal Process Engineer \u2014 A => https://jobs.smartrecruiters.com/WesternDigital/744000166125959-principal-process-engineer-advanced-semiconductor-device-development?scriptId=IHLvMkybr",
+"Technologist R&D Engineer \u2014 Op => https://jobs.smartrecruiters.com/WesternDigital/744000166125899-technologist-r-d-engineer-optical-design-computational-photonics?scriptId=IHLvMkybr",
+"Show more jobs => https://careers.smartrecruiters.com/WesternDigital?search=&page=0&department=16588896",
+"Senior Manager, Strategic Comm => https://jobs.smartrecruiters.com/WesternDigital/744000167950861-senior-manager-strategic-communications-ceo-and-strategy?scriptId=IHLvMkybr"
+]
+},
+{
+"u": "https://www.westerndigital.com/company/careers",
+"st": 404,
+"final": "https://www.westerndigital.com/company/careers",
+"title": "Page Not Found | WD",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"AMD": [
+{
+"u": "https://careers.amd.com/careers-home/jobs",
+"err": "Page.goto: Timeout 40000ms exceeded.\nCall log:\n  - navigating to \"https://careers.amd.com/careers-home/jobs\", waiting until \"domcontentloaded\"\n"
+}
+],
+"Joby Aviation": [
+{
+"u": "https://www.jobyaviation.com/careers/",
+"st": 200,
+"final": "https://www.jobyaviation.com/careers",
+"title": "Careers | Joby Aviation \u2013 Shape the Future of Electric Air Travel | Joby Aviatio",
+"ats": [
+"https://careers-jobyaviation.icims.com/jobs"
+],
+"net": [],
+"links": [
+"Privacy Policy => https://www.jobyaviation.com/privacy-policy",
+"Terms => https://www.jobyaviation.com/terms-of-use",
+" => https://www.jobyaviation.com/",
+"Investors => https://ir.jobyaviation.com/",
+" => https://ir.jobyaviation.com/",
+"Experience => https://www.jobyaviation.com/experience",
+"Technology => https://www.jobyaviation.com/technology",
+"Company => https://www.jobyaviation.com/company",
+"News => https://www.jobyaviation.com/news",
+"Careers => https://www.jobyaviation.com/careers",
+"Locations => https://www.jobyaviation.com/locations",
+"Electric Skies => https://www.jobyaviation.com/electric-skies",
+"Joby Shop => https://shop.jobyaviation.com/",
+"YouTube => https://www.youtube.com/@JobyAviation",
+"Instagram => https://www.instagram.com/jobyaviation/"
+]
+}
+],
+"onsemi": [
+{
+"u": "https://www.onsemi.com/careers",
+"st": 200,
+"final": "https://www.onsemi.com/careers",
+"title": "Careers | onsemi",
+"ats": [
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?keyword=Intern",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&amp;selectedCategoriesFacet=300000006382305",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&amp;selectedCategoriesFacet=300000006382317",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&amp;selectedCategoriesFacet=300000006382320",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?mode=location",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?selectedCategoriesFacet=300000006382317",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?selectedCategoriesFacet=300000006382320",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/tc-join?mode=location"
+],
+"net": [],
+"links": [
+"Material Composition (RoHS) => https://www.onsemi.com/PowerSolutions/MaterialComposition.do",
+"Material Composition (China Ro => https://www.onsemi.com/PowerSolutions/MaterialCompositionChina.do",
+"Search & Apply => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+"Manufacturing Jobs => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?selectedCategoriesFacet=300000006382320",
+"Engineering Jobs => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?selectedCategoriesFacet=300000006382317",
+"Career Opportunities => https://www.onsemi.com/careers/professionals/career-opportunities",
+"Current Openings => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?mode=location",
+"Engineering Jobs => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000006382317",
+"Manufacturing Jobs => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000006382320",
+"Technician Jobs => https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions?lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000006382305",
+"New Opportunities => https://www.onsemi.com/careers/professionals/career-opportunities",
+"Visit Now => https://www.indeed.com/cmp/On-Semiconductor/jobs"
+]
+},
+{
+"u": "https://www.onsemi.com/company/careers",
+"err": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), <anonymous>:1:56)\n    at Array"
+}
+],
+"NXP": [
+{
+"u": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
+"st": 200,
+"final": "https://www.nxp.com/company/about-nxp/careers:CAREERS",
+"title": "Careers at NXP | NXP Semiconductors",
+"ats": [
+"https://nxp.myworkdayjobs.com/careers"
+],
+"net": [],
+"links": [
+"Chemical Content => https://www.nxp.com/webapp/chemical-content/search",
+"Analyst Center => https://vbench.virtuaresearch.com/IAC/?Ticker=NXPI&Exchange=NASDAQGS",
+"Job Search => https://nxp.myworkdayjobs.com/careers",
+"SEARCH JOBS => https://nxp.myworkdayjobs.com/careers",
+"join our team => https://nxp.myworkdayjobs.com/careers",
+"Explore contractor opportuniti => https://contractjobs.nxp.com/"
+]
+}
+],
+"Molex": [
+{
+"u": "https://www.molex.com/en-us/about/careers",
+"err": "Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.molex.com/en-us/about/careers\nCall log:\n  - navigating to \"https://www.molex.com/en-us/about/c"
+},
+{
+"u": "https://jobs.kochcareers.com/",
+"st": 200,
+"final": "https://www.kochinc.com/career-opportunities",
+"title": "Jobs | Career Opportunities Across Our Companies | Koch",
+"ats": [
+"https://koch.avature.net/en_US/careers/Login?tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs/",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=21683775&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=21683842&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=21684010&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6039&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6040&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6041&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6042&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6043&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6044&amp;tags=rm.kcm.web.kcm-004",
+"https://koch.avature.net/en_US/careers/SearchJobs?731=6045&amp;tags=rm.kcm.web.kcm-004"
+],
+"net": [],
+"links": [
+"Skip to main content => https://www.kochinc.com/career-opportunities#main-content",
+"Career Opportunities => https://www.kochinc.com/career-opportunities",
+"Koch => https://www.kochinc.com/career-opportunities/koch",
+"Flint Hills Resources => https://www.kochinc.com/career-opportunities/flint-hills-resources",
+"Georgia-Pacific => https://www.kochinc.com/career-opportunities/georgia-pacific",
+"Guardian Industries => https://www.kochinc.com/career-opportunities/guardian-industries",
+"i360 => https://www.kochinc.com/career-opportunities/i360",
+"Infor => https://www.kochinc.com/career-opportunities/infor",
+"INVISTA => https://www.kochinc.com/career-opportunities/invista",
+"KBX Logistics => https://www.kochinc.com/career-opportunities/kbx",
+"Koch Ag & Energy Solutions => https://www.kochinc.com/career-opportunities/koch-ag-and-energy-solutions",
+"Koch Disruptive Technologies => https://www.kochinc.com/career-opportunities/koch-disruptive-technologies",
+"Koch Engineered Solutions => https://www.kochinc.com/career-opportunities/koch-engineered-solutions",
+"Koch Investment Companies => https://www.kochinc.com/career-opportunities/koch-investment-companies",
+"Koch Minerals & Trading => https://www.kochinc.com/career-opportunities/koch-minerals-and-trading"
+]
+},
+{
+"u": "https://careers.molex.com/",
+"err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.molex.com/\nCall log:\n  - navigating to \"https://careers.molex.com/\", waiting until \"domconten"
+}
+],
+"Keysight": [
+{
+"u": "https://jobs.keysight.com/",
+"st": 403,
+"final": "https://www.keysight.com/us/en/other/err/careers-downtime.html",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://www.keysight.com/us/en/about/careers.html",
+"st": 403,
+"final": "https://www.keysight.com/us/en/about/careers.html",
+"title": "Access Denied",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Symbotic": [
+{
+"u": "https://www.symbotic.com/careers/",
+"st": 200,
+"final": "https://www.symbotic.com/careers/",
+"title": "Careers at Symbotic | Build the Future of Supply Chain",
+"ats": [],
+"net": [],
+"links": [
+"Search => https://www.symbotic.com/?s=",
+" => https://www.symbotic.com/careers/jobs/",
+"JOIN OUR TEAM => https://www.symbotic.com/careers/jobs/",
+"VIEW OPEN ROLES => https://www.symbotic.com/careers/jobs/",
+"OPEN POSITIONS => https://www.symbotic.com/careers/jobs/"
+]
+},
+{
+"u": "https://www.symbotic.com/about/careers/",
+"st": 404,
+"final": "https://www.symbotic.com/about/careers/",
+"title": "Page not found - Symbotic",
+"ats": [],
+"net": [],
+"links": [
+"Search => https://www.symbotic.com/?s=",
+" => https://www.symbotic.com/careers/jobs/",
+"Open Positions => https://www.symbotic.com/careers/jobs/"
+]
+}
+],
+"Infineon": [
+{
+"u": "https://www.infineon.com/careers",
+"st": 200,
+"final": "https://www.infineon.com/careers",
+"title": "Careers | Infineon Technologies",
+"ats": [],
+"net": [],
+"links": [
+" => https://www.infineon.com/product-table/inductive-position-sensing",
+"Inductive position sensors => https://www.infineon.com/products/sensor/inductive-position-sensors",
+" => https://www.infineon.com/product-table/magnetic-position-sensors",
+"Magnetic position sensors => https://www.infineon.com/products/sensor/magnetic-position-sensors",
+"Overview => https://www.infineon.com/products/sensor/magnetic-position-sensors",
+"3D sensors => https://www.infineon.com/products/sensor/magnetic-position-sensors/3d-sensors",
+"Angle sensors => https://www.infineon.com/products/sensor/magnetic-position-sensors/angle-sensors",
+"Linear sensors => https://www.infineon.com/products/sensor/magnetic-position-sensors/linear-sensors",
+"Switches and latches => https://www.infineon.com/products/sensor/magnetic-position-sensors/switches-latches",
+"Search Tools => https://www.infineon.com/careers#",
+"Cross Reference Search => https://www.infineon.com/search/cross-reference-search.html",
+"Discontinued Products Search => https://www.infineon.com/search/discontinued-search.html",
+"ECCN & HTS Finder => https://www.infineon.com/search/eccn-hts-finder.html",
+"Material Search => https://www.infineon.com/search/material-search.html",
+"Document Finder => https://www.infineon.com/search/document-finder.html"
+]
+},
+{
+"u": "https://jobs.infineon.com/",
+"st": 200,
+"final": "https://jobs.infineon.com/careers?start=0&pid=563808972568392&sort_by=timestamp",
+"title": "Infineon Jobs | Infineon",
+"ats": [
+"https://eightfold.ai",
+"https://infineon.eightfold.ai/careerhub"
+],
+"net": [
+"https://jobs.infineon.com/api/pcsx/job_cart?domain=infineon.com",
+"https://jobs.infineon.com/api/pcsx/match_details?position_id=563808972568392&domain=infineon.com",
+"https://jobs.infineon.com/api/pcsx/notifications_boot_data",
+"https://jobs.infineon.com/api/pcsx/overrides?position_id=563808972568392&domain=infineon.com&hl=en",
+"https://jobs.infineon.com/api/pcsx/position_details?position_id=563808972568392&domain=infineon.com&hl=en",
+"https://jobs.infineon.com/api/pcsx/position_insights?position_id=563808972568392&domain=infineon.com",
+"https://jobs.infineon.com/api/pcsx/search?domain=infineon.com&query=&location=&start=0&",
+"https://jobs.infineon.com/api/pcsx/similar_positions?domain=infineon.com&position_id=563808972568392"
+],
+"links": [
+"Skip to main content => https://jobs.infineon.com/careers?start=0&pid=563808972568392&sort_by=timestamp#main-content",
+"Job Search => https://jobs.infineon.com/careers",
+"My Activity => https://jobs.infineon.com/careers/dashboard",
+"Profile => https://jobs.infineon.com/careers/profile",
+"FAQs => https://www.infineon.com/careers/how-to-apply",
+"Join Talent Network => https://jobs.infineon.com/careers/join?domain=infineon.com",
+"Sign In => https://jobs.infineon.com/careers/login",
+"Manage => https://jobs.infineon.com/careers/settings",
+"Senior Engineer Chip Verificat => https://jobs.infineon.com/careers/job/563808972568392",
+"Technical Translator Intern\nSh => https://jobs.infineon.com/careers/job/563808972531509",
+"Internship - Talent Acquisitio => https://jobs.infineon.com/careers/job/563808972677837",
+"Industrial Trainee - Talent Ac => https://jobs.infineon.com/careers/job/563808972677688",
+"Staff Supervisor Production Sh => https://jobs.infineon.com/careers/job/563808972677519",
+"Senior Project Leader Software => https://jobs.infineon.com/careers/job/563808968539638",
+"Director Software Program Mana => https://jobs.infineon.com/careers/job/563808972414141"
+]
+}
+],
+"Fuyao Glass America": [
+{
+"u": "https://www.fuyaousa.com/careers",
+"st": 200,
+"final": "https://fuyaousa.com/careers/",
+"title": "Careers | Fuyao Glass America",
+"ats": [
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&amp;ccId=19000101_000001&amp;type=JS&amp;lang=en_US"
+],
+"net": [],
+"links": [
+"APPLY HERE! => https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&type=JS&lang=en_US"
+]
+},
+{
+"u": "https://fuyaousa.com/",
+"st": 200,
+"final": "https://fuyaousa.com/",
+"title": "Fuyao Glass America | We are the top manufacturing and distribution centers in A",
+"ats": [
+"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&amp;ccId=19000101_000001&amp;type=JS&amp;lang=en_US"
+],
+"net": [],
+"links": [
+"SEARCH OPEN POSITIONS => https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=25319558-d6a9-48ab-93d2-99e4878a8ffc&ccId=19000101_000001&type=JS&lang=en_US"
+]
+}
+],
+"PACCAR": [
+{
+"u": "https://www.paccar.com/careers/",
+"err": "Page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')\n    at eval (eval at evaluate (:234:30), <anonymous>:1:56)\n    at Array"
+},
+{
+"u": "https://jobs.paccar.com/",
+"st": 200,
+"final": "https://jobs.paccar.com/",
+"title": "PACCAR",
+"ats": [
+"https://career5.successfactors.eu",
+"https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js"
+],
+"net": [
+"https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager5.successfactors.eu/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js",
+"https://rmkcdn.successfactors.com/70da4541/06fb5554-f18f-4447-ab0f-3.jpg",
+"https://rmkcdn.successfactors.com/70da4541/0a30dd4f-21f5-46e6-9d69-a.jpg",
+"https://rmkcdn.successfactors.com/70da4541/14252245-75a2-4134-9811-f.jpg",
+"https://rmkcdn.successfactors.com/70da4541/2392fbab-6bb3-4484-a305-e.jpg",
+"https://rmkcdn.successfactors.com/70da4541/298f35e8-8d2e-45ed-92f4-7.jpg",
+"https://rmkcdn.successfactors.com/70da4541/2afdcab3-6414-46ee-af69-6.jpg"
+],
+"links": [
+" => https://jobs.paccar.com/#content",
+" => https://jobs.paccar.com/",
+"Why Work With Us => https://jobs.paccar.com/#",
+"Get to Know PACCAR => https://jobs.paccar.com/content/PACCAR/?locale=en_US",
+"A Great Place to Work => https://jobs.paccar.com/content/A-Great-Place-to-Work/?locale=en_US",
+"Diversity and Inclusion => https://jobs.paccar.com/content/Diversity-and-Inclusion/?locale=en_US",
+"US Benefits => https://jobs.paccar.com/content/US-Benefits/?locale=en_US",
+"Job Opportunities => https://jobs.paccar.com/#",
+"Engineering Jobs => https://jobs.paccar.com/go/Engineering-Jobs/2706200/",
+"Finance & Accounting Jobs => https://jobs.paccar.com/go/Finance-&-Accounting-Jobs/2706300/",
+"Human Resources & Admin Jobs => https://jobs.paccar.com/go/Human-Resources-&-Admin-Jobs/2706400/",
+"Information Technology Jobs => https://jobs.paccar.com/go/Information-Technology-Jobs/2706500/",
+"Customer Service Jobs => https://jobs.paccar.com/go/Customer-Service-Jobs/2706100/",
+"Marketing, Sales & Services Jo => https://jobs.paccar.com/go/Marketing%2C-Sales-&-Services-Jobs/2706800/",
+"Supply Chain & Operations Jobs => https://jobs.paccar.com/go/Supply-Chain-&-Operations-Jobs/2706900/"
+]
+}
+],
+"Honda": [
+{
+"u": "https://careers.honda.com/",
+"st": 200,
+"final": "https://careers.honda.com/us/en",
+"title": "American Honda Motor Company Careers: Explore Endless Possibilities for Your Fut",
+"ats": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798412000360",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.css",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v=1798412000167",
+"https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js",
+"https://cdn.phenompeople.com/CareerConnectResources",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/assets/css/bluetech/canvas-site-custom-styles-1770819049466.css",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/bluetech/common/canvas-global-branding1763044317338.css",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/bluetech/common/fontfaces/fontface-1742830765154.css",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/css/template-theme-1698129135931.css"
+],
+"net": [
+"https://assets.phenompeople.com/CareerConnectResources/prod/AHMAHMUS/images/2022AcuraRDX_PMCEdition_010-1744290498544.jpg",
+"https://careers.honda.com/widgets",
+"https://cdn-bot.phenompeople.com/chatbot-builds/fonts/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+"https://cdn-bot.phenompeople.com/chatbot-builds/fonts/poppins/v20/pxiEyp8kv8JHgFVrJJfecg.woff2",
+"https://cdn-bot.phenompeople.com/chatbot-builds/icons/chatbot-icons.json?v=v0.6.60",
+"https://cdn-bot.phenompeople.com/chatbot-builds/icons/chatbot-tc-icons.json?v=v0.6.60",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798412000360",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.css"
+],
+"links": [
+"Search results => https://careers.honda.com/us/search-results",
+"ALL JOBS => https://careers.honda.com/us/en/search-results",
+"SAVED JOBS\n(0) => https://careers.honda.com/us/en/jobcart",
+"Explore Careers => https://careers.honda.com/us/en/search-results",
+"View Open Jobs => https://careers.honda.com/us/en/c/coop-internship-program-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/entrylevel-rotational-programs-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/production-warehousing-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/design-engineering-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/supply-chain-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/manufacturing-engineering-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/sales-marketing-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/information-technology-jobs",
+"View Open Jobs => https://careers.honda.com/us/en/c/corporate-operations-jobs",
+"Prop 65 Info => https://www.honda.com/-/media/Honda-Homepage/PDF/Proposition-65-Consumer-Website-Statement-072518"
+]
+},
+{
+"u": "https://careers.honda.com/us/en/search-results",
+"st": 200,
+"final": "https://careers.honda.com/us/en/search-results",
+"title": "job openings at American Honda Motor Company",
+"ats": [
+"https://assets.phenompeople.com/CareerConnectResources/common/assets/images/gray.png",
+"https://assets.phenompeople.com/CareerConnectResources/migration/common/js/vendor/nouislider.min.js",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798412007883",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.css",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/phenom-chatbot-v0.6.270.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js",
+"https://cdn-bot.phenompeople.com/txm-bot/prod/prod.js?v=1798412007425",
+"https://cdn-prod-static.phenompeople.com/CareerConnectResources/COMMON/js/applyStudioBundles/uex/V1/apply-utils.umd.min.js",
+"https://cdn.phenompeople.com/CareerConnectResources",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/assets/css/bluetech/canvas-site-custom-styles-1778072147236.css",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/bluetech/common/canvas-global-branding1763044317338.css",
+"https://cdn.phenompeople.com/CareerConnectResources/AHMAHMUS/canvas/bluetech/common/fontfaces/fontface-1742830765154.css"
+],
+"net": [
+"https://assets.phenompeople.com/CareerConnectResources/migration/common/js/vendor/nouislider.min.js",
+"https://assets.phenompeople.com/CareerConnectResources/prod/AHMAHMUS/images/LinkedInRecruitmentGraphics2-1770736846112.svg",
+"https://careers.honda.com/widgets",
+"https://cdn-bot.phenompeople.com/chatbot-builds/fonts/poppins/v20/pxiByp8kv8JHgFVrLEj6Z1xlFQ.woff2",
+"https://cdn-bot.phenompeople.com/chatbot-builds/fonts/poppins/v20/pxiEyp8kv8JHgFVrJJfecg.woff2",
+"https://cdn-bot.phenompeople.com/chatbot-builds/icons/chatbot-icons.json?v=v0.6.60",
+"https://cdn-bot.phenompeople.com/chatbot-builds/icons/chatbot-tc-icons.json?v=v0.6.60",
+"https://cdn-bot.phenompeople.com/chatbot-builds/prod-us/initiators/cx/chatbot-trigger.js?v=1798412007883"
+],
+"links": [
+"Skip to main content => https://careers.honda.com/us/en/search-results#skipToMainContent",
+"ALL JOBS => https://careers.honda.com/us/en/search-results",
+"SAVED JOBS\n(0) => https://careers.honda.com/us/en/jobcart",
+"Mechanical Design Engineer => https://careers.honda.com/us/en/job/10139/Mechanical-Design-Engineer",
+"Analyst-Financial Sr (100040) => https://careers.honda.com/us/en/job/11030/Analyst-Financial-Sr-100040",
+"Skip to Search results => https://careers.honda.com/us/en/search-results#skip-facet",
+"View jobs(327) => javascript:void(0)",
+"Engineering Co-op/Intern - Fal => https://careers.honda.com/us/en/job/13667/Engineering-Co-op-Intern-Fall-2027",
+"Apply Now => https://careers.honda.com/us/en/hvhapply?jobSeqNo=AHMAHMUS13667EXTERNALENUS",
+"Senior Cost Accountant => https://careers.honda.com/us/en/job/13706/Senior-Cost-Accountant",
+"Apply Now => https://careers.honda.com/us/en/hvhapply?jobSeqNo=AHMAHMUS13706EXTERNALENUS",
+"Senior Product Quality & Root  => https://careers.honda.com/us/en/job/12877/Senior-Product-Quality-Root-Cause-Engineer",
+"Apply Now => https://careers.honda.com/us/en/hvhapply?jobSeqNo=AHMAHMUS12877EXTERNALENUS",
+"Mechanical Senior Design Engin => https://careers.honda.com/us/en/job/12962/Mechanical-Senior-Design-Engineer",
+"Apply Now => https://careers.honda.com/us/en/hvhapply?jobSeqNo=AHMAHMUS12962EXTERNALENUS"
+]
+}
+],
+"Dematic": [
+{
+"u": "https://www.dematic.com/en-us/about/careers/",
+"st": 200,
+"final": "https://www.dematic.com/en-us/about/careers/",
+"title": "Logistics and Supply Chain Careers at Dematic",
+"ats": [
+"https://kiongroup.wd3.myworkdayjobs.com/KION_SCS",
+"https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS"
+],
+"net": [],
+"links": [
+"Search open job opportunities => https://kiongroup.wd3.myworkdayjobs.com/KION_SCS",
+"Job search => https://www.dematic.com/en-us/about/careers/#job",
+"Search jobs => https://kiongroup.wd3.myworkdayjobs.com/KION_SCS",
+"Search jobs => https://kiongroup.wd3.myworkdayjobs.com/en-US/KION_SCS"
+]
+},
+{
+"u": "https://www.kiongroup.com/en/Career/",
+"st": 200,
+"final": "https://www.kiongroup.com/en/Service/error.html",
+"title": "Site not found",
+"ats": [
+"https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup"
+],
+"net": [],
+"links": [
+"Annual Report => https://www.kiongroup.com/en/Service/search/?query=Annual%20Report",
+"Sustainability => https://www.kiongroup.com/en/Service/search/?query=Sustainability",
+"Job Opportunities => https://www.kiongroup.com/en/Service/search/?query=Job%20Opportunities",
+"Values => https://www.kiongroup.com/en/Service/search/?query=Values",
+"Jobportal => https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup"
+]
+}
+],
+"Gulfstream": [
+{
+"u": "https://www.gulfstream.com/en/careers/",
+"st": 403,
+"final": "https://www.gulfstream.com/en/careers/",
+"title": "",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://careers.gulfstream.com/",
+"st": 403,
+"final": "https://careers.gulfstream.com/",
+"title": "Just a moment...",
+"ats": [],
+"net": [],
+"links": []
+}
+],
+"Valeo": [
+{
+"u": "https://www.valeo.com/en/find-a-job-or-internship/",
+"st": 200,
+"final": "https://www.valeo.com/en/find-a-job-or-internship/",
+"title": "Automotive jobs & careers: Find a job or internship | Valeo",
+"ats": [
+"https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs",
+"https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs"
+],
+"net": [],
+"links": [
+"Skip to content => https://www.valeo.com/en/find-a-job-or-internship/#contenu",
+"EN => https://www.valeo.com/en/find-a-job-or-internship/",
+"JOIN US => https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs",
+"Research and Development => https://www.valeo.com/en/research-development/",
+"Technologies => https://www.valeo.com/en/find-a-job-or-internship/",
+"A place for every talent => https://www.valeo.com/en/find-a-job-or-internship/",
+"JOBS FOR YOU! => https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs",
+"Valeo Privacy Notice for Job A => https://www.valeo.com/wp-content/uploads/2021/10/Privacy_Notice_for_Job_Applicants_09242021-.pdf",
+"SEE MORE => https://www.valeo.com/en/alexandre-research-scientist-in-ai-at-valeo-ai/",
+" => https://www.valeo.com/en/find-a-job-or-internship/#"
+]
+},
+{
+"u": "https://www.valeo.com/en/careers/",
+"st": 200,
+"final": "https://www.valeo.com/en/careers/",
+"title": "Careers: Jobs, internships & recruitment | Valeo",
+"ats": [
+"https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs"
+],
+"net": [],
+"links": [
+"JOIN US => https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs",
+"Research and Development => https://www.valeo.com/en/research-development/",
+"A place for every talent => https://www.valeo.com/en/find-a-job-or-internship/",
+"SIGN ME UP! => https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs",
+"Our job offers\nDISCOVER => https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs"
+]
+}
+],
+"Qorvo": [
+{
+"u": "https://www.qorvo.com/careers",
+"st": 429,
+"final": "https://www.qorvo.com/careers",
+"title": "Vercel Security Checkpoint",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://careers.qorvo.com/",
+"st": 200,
+"final": "https://careers.qorvo.com/",
+"title": "Jobs",
+"ats": [
+"https://rmk-map.jobs2web.com/map/?esid=efSuLHTzu%2F0U3xVrOVv8pg%3D%3D&amp;locale=en_US&amp;uselcl=false&amp;jobdomain=careers.qorvo.com&amp;maplbljob=Job&amp;maplbljobs=jobs&amp;mapbtnsearchjobs=Search+jobs&amp;centerpoint=25,5&amp;mapzoom=2&amp;keyword=&amp;regionCode=US&amp;mapbrand=&amp;limittobrand=false&amp;parentURL=http%3A%2F%2Fcareers.qorvo.com%2F",
+"https://rmkcdn.successfactors.com/4da92e59/39274b43-5033-4ec6-8583-7.png"
+],
+"net": [
+"https://rmk-map.jobs2web.com/map/?esid=efSuLHTzu%2F0U3xVrOVv8pg%3D%3D&locale=en_US&uselcl=false&jobdomain=careers.qorvo.com&maplbljob=Job&maplbljobs=jobs&mapbtnsearchjobs=Search+jobs&centerpoint=25,5&",
+"https://rmk-map.jobs2web.com/platform/css/googlemap.css?h=c15e5bcb",
+"https://rmk-map.jobs2web.com/platform/fontawesome4.7/css/font-awesome-4.7.0.min.css",
+"https://rmk-map.jobs2web.com/platform/fontawesome4.7/fonts/fontawesome-webfont.woff2?v=4.7.0",
+"https://rmk-map.jobs2web.com/platform/js/google/markerclusterer/2.5.3/index.min.js",
+"https://rmk-map.jobs2web.com/platform/js/j2w/j2w.fallbacks.js",
+"https://rmk-map.jobs2web.com/platform/js/j2w/min/j2w.core.min.js?h=c15e5bcb",
+"https://rmk-map.jobs2web.com/platform/js/j2w/min/j2w.map.min.js?h=c15e5bcb"
+],
+"links": [
+"Jobs by Career Area => https://careers.qorvo.com/#",
+"JOBS BY CAREER AREA => https://careers.qorvo.com/#",
+"equal employment opportunity => https://www.qorvo.com/resources/d/qorvo-equal-employment-opportunity-statement",
+"Follow this link to reach our  => https://careers.qorvo.com/search/"
+]
+}
+],
+"Lennox": [
+{
+"u": "https://www.lennox.com/careers",
+"st": 200,
+"final": "https://www.lennox.com/careers/",
+"title": "Careers | Lennox",
+"ats": [
+"https://globalcareers-lennox.icims.com/"
+],
+"net": [],
+"links": [
+"Opportunities => https://www.lennox.com/careers/#opportunities"
+]
+},
+{
+"u": "https://jobs.lennox.com/",
+"err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://jobs.lennox.com/\nCall log:\n  - navigating to \"https://jobs.lennox.com/\", waiting until \"domcontentloa"
+},
+{
+"u": "https://careers.lennox.com/",
+"err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.lennox.com/\nCall log:\n  - navigating to \"https://careers.lennox.com/\", waiting until \"domcont"
+}
+],
+"Garmin": [
+{
+"u": "https://careers.garmin.com/",
+"st": 200,
+"final": "https://www.garmin.com/en-US/careers/job-listings/",
+"title": "Garmin Job Listings",
+"ats": [],
+"net": [],
+"links": [
+"Skip navigation links => https://www.garmin.com/en-US/careers/job-listings/#js__support__dropdown",
+" => https://www.garmin.com/en-US/account/orderhistory/search/",
+" => https://www.garmin.com/en-US/account/?redirect=https%3A%2F%2Fwww.garmin.com%2Fen-US%2Fcareers%2Fjob-listings%2F",
+"TEMPORARY CAREERS SITE DISRUPT => https://www.garmin.com/en-US/careers/job-listings/",
+"Garmin\u2019s online application sy => https://www.garmin.com/en-US/careers/job-listings/",
+"JOBS => https://www.garmin.com/en-US/careers/job-listings/",
+"LinkedIn => https://www.linkedin.com/company/garmin/jobs/",
+"Order Support => https://www.garmin.com/en-US/account/orderhistory/search/",
+"Career Opportunities => https://www.garmin.com/en-US/careers/"
+]
+},
+{
+"u": "https://www.garmin.com/en-US/careers/",
+"st": 200,
+"final": "https://www.garmin.com/en-US/careers/",
+"title": "Garmin Careers | Job Opportunities at Garmin",
+"ats": [],
+"net": [],
+"links": [
+" => https://www.garmin.com/en-US/account/orderhistory/search/",
+"CAREERS AT GARMIN\n\nSEARCH JOBS => https://careers.garmin.com/careers-home/jobs",
+"SEARCH JOBS => https://careers.garmin.com/careers-home/jobs",
+"JOBS => https://www.garmin.com/en-US/careers/job-listings/",
+"Seasonal Opportunities\n\nSEASON => https://careers.garmin.com/jobs?tags3=Seasonal&page=1",
+"LEARN MORE => https://careers.garmin.com/jobs?tags3=Seasonal&page=1",
+"Order Support => https://www.garmin.com/en-US/account/orderhistory/search/",
+"Career Opportunities => https://www.garmin.com/en-US/careers/"
+]
+}
+],
+"Black & Veatch": [
+{
+"u": "https://www.bv.com/careers",
+"st": 200,
+"final": "https://www.bv.com/en-US/careers",
+"title": "Careers | Black & Veatch",
+"ats": [],
+"net": [],
+"links": [
+"Water Resources and Stormwater => https://careers.bv.com/job-invite/115387/",
+"Millwright Superintendent - Co => https://careers.bv.com/OCI/job/Beech-Island-Millwright-Superintendent-Combined-Cycle-South-Carolina-SC-29841/1456234433/",
+"Senior Data Engineer - Microso => https://careers.bv.com/job-invite/117989/",
+"Project Manager \u2013 Grid Connect => https://careers.bv.com/job/Madrid-Project-Manager-Grid-Connection-and-Power-Delivery/1440639933/",
+"Field Environmental Specialist => https://careers.bv.com/job-invite/117900/",
+"Equal opportunity and accessib => https://www.bv.com/en-US/careers/equal-opportunity-and-accessibility",
+"Accessibility => https://www.bv.com/en-US/careers/equal-opportunity-and-accessibility"
+]
+},
+{
+"u": "https://www.bv.com/en-US/careers",
+"st": 200,
+"final": "https://www.bv.com/en-US/careers",
+"title": "Careers | Black & Veatch",
+"ats": [],
+"net": [],
+"links": [
+"Water Resources and Stormwater => https://careers.bv.com/job-invite/115387/",
+"Millwright Superintendent - Co => https://careers.bv.com/OCI/job/Beech-Island-Millwright-Superintendent-Combined-Cycle-South-Carolina-SC-29841/1456234433/",
+"Senior Data Engineer - Microso => https://careers.bv.com/job-invite/117989/",
+"Project Manager \u2013 Grid Connect => https://careers.bv.com/job/Madrid-Project-Manager-Grid-Connection-and-Power-Delivery/1440639933/",
+"Field Environmental Specialist => https://careers.bv.com/job-invite/117900/",
+"Equal opportunity and accessib => https://www.bv.com/en-US/careers/equal-opportunity-and-accessibility",
+"Accessibility => https://www.bv.com/en-US/careers/equal-opportunity-and-accessibility"
+]
+},
+{
+"u": "https://careers.bv.com/",
+"st": 200,
+"final": "https://careers.bv.com/",
+"title": "Black & Veatch Careers",
+"ats": [
+"https://career4.successfactors.com",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js",
+"https://rmkcdn.successfactors.com/7df07d3d/f96276f3-3340-4072-9445-5.jpg);"
+],
+"net": [
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery-migrate.js",
+"https://performancemanager4.successfactors.com/verp/vmod_v1/ui/extlib/jquery_3.5.1/jquery.js",
+"https://rmkcdn.successfactors.com/7df07d3d/0ef5425b-e301-45e2-8132-3.jpg",
+"https://rmkcdn.successfactors.com/7df07d3d/1881569e-40a7-4ea9-890f-b.jpg",
+"https://rmkcdn.successfactors.com/7df07d3d/2e25bb8b-af5e-4748-b4b3-8.jpg",
+"https://rmkcdn.successfactors.com/7df07d3d/6fff2f76-7266-49cc-b82e-7.jpg",
+"https://rmkcdn.successfactors.com/7df07d3d/7a86f67b-040c-4de8-b3ed-7.css",
+"https://rmkcdn.successfactors.com/7df07d3d/a2ce581f-925e-4ff2-a1d5-6.jpg"
+],
+"links": [
+"Black & Veatch => https://careers.bv.com/search/",
+"Bird Electric => https://careers.bv.com/BirdElectric/search/?searchby=location&createNewAlert=false&q=&locationsearch=&geolocation=&optionsFacetsDD_customfield3=&optionsFacetsDD_customfield5=",
+"BVCI => https://careers.bv.com/BVCI/search/?searchby=location&createNewAlert=false&q=&locationsearch=&geolocation=&optionsFacetsDD_customfield3=&optionsFacetsDD_customfield5=",
+"Diode Ventures => https://careers.bv.com/DiodeVentures/search/?searchby=location&createNewAlert=false&q=&locationsearch=&geolocation=&optionsFacetsDD_customfield3=&optionsFacetsDD_customfield5=",
+"Overland Contracting Inc. => https://careers.bv.com/OCI/search/?searchby=location&createNewAlert=false&q=&locationsearch=&geolocation=&optionsFacetsDD_customfield3=&optionsFacetsDD_customfield5="
+]
+}
+],
+"First Solar": [
+{
+"u": "https://www.firstsolar.com/en/About-Us/Careers",
+"st": 200,
+"final": "https://www.firstsolar.com/Careers",
+"title": "Careers | First Solar",
+"ats": [
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1012967?keyword=manufacturing&amp;location=Perrysburg%2C+OH%2C+United+States&amp;locationId=300000003177414&amp;locationLevel=city&amp;mode=location&amp;radius=25&amp;radiusUnit=MI",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013781",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013782?keyword=technician&amp;location=Perrysburg%2C+OH%2C+United+States&amp;locationId=300000003177414&amp;locationLevel=city&amp;mode=location&amp;radius=25&amp;radiusUnit=MI",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_10",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_7"
+],
+"net": [],
+"links": [
+"View Open Jobs => https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+"Maintenance Technician => https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013781",
+"Manufacturing Engineering Tech => https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1012967?keyword=manufacturing&location=Perrysburg%2C+OH%2C+United+State",
+"Electrical and Controls Techni => https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1013782?keyword=technician&location=Perrysburg%2C+OH%2C+United+States&l",
+"Explore Open Positions => https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+"jobs@firstsolar.com => mailto:jobs@firstsolar.com"
+]
+},
+{
+"u": "https://careers.firstsolar.com/",
+"err": "Page.goto: net::ERR_CONNECTION_REFUSED at https://careers.firstsolar.com/\nCall log:\n  - navigating to \"https://careers.firstsolar.com/\", waiting until"
+}
+],
+"CNH Industrial": [
+{
+"u": "https://www.cnh.com/en-US/Careers",
+"st": 200,
+"final": "https://join.cnh.com/",
+"title": "CNH Careers",
+"ats": [
+"https://rmkcdn.successfactors.com/88ea743a/00dbadc0-0385-4c69-a697-a.png",
+"https://rmkcdn.successfactors.com/88ea743a/00e98971-3114-4d82-b7a7-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/01c3457f-c365-4e96-b47d-5.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/04db979c-c0ff-432c-9953-7.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/05e483e5-1601-4a68-8acf-3.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/0eb335a7-fb1b-4549-b69c-4.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/15bc6e12-25d9-4e48-a684-c.png",
+"https://rmkcdn.successfactors.com/88ea743a/19ae9a6f-313d-4ec3-9499-2.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/1d66891a-add1-4d10-a115-e.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/2065a367-5c1c-460d-80ee-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/25102452-8bbf-42e8-874a-3.png",
+"https://rmkcdn.successfactors.com/88ea743a/2a1a6ad1-12d6-4cc4-ac4f-5.png"
+],
+"net": [
+"https://rmkcdn.successfactors.com/88ea743a/0eb335a7-fb1b-4549-b69c-4.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/15bc6e12-25d9-4e48-a684-c.png",
+"https://rmkcdn.successfactors.com/88ea743a/1d66891a-add1-4d10-a115-e.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/1e541295-bec7-43eb-be89-e.css",
+"https://rmkcdn.successfactors.com/88ea743a/2065a367-5c1c-460d-80ee-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/2fd3ec82-0590-4bb1-b994-3.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/3228873b-d681-4939-9a24-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/35faa2ba-d345-419e-823a-3.png"
+],
+"links": [
+" => https://join.cnh.com/job/Pune-QUALITY-ENGINEER-PRODUCT-&-PROCESS-QUALITY/1382402655/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Gurgaon-SENIOR-ENGINEER-WARRANTY-DATA-ANALYSIS/1382305255/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Gurgaon-Senior-Engineer-Vehicle-Data-Analysis/1382304355/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Pithampur-Electrical-&-Electronics-Maintenance-%28Assembly-&-Paint-Shop%29/1382172455/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Olympia-Aftersales-Service-Manager-WA-98501/1382282355/?feedId=433555&utm_source=CorpSite",
+"SEARCH ALL JOBS => https://join.cnh.com/search",
+"SEARCH JOBS NOW => https://join.cnh.com/search"
+]
+},
+{
+"u": "https://careers.cnh.com/",
+"st": 200,
+"final": "https://join.cnh.com/",
+"title": "CNH Careers",
+"ats": [
+"https://rmkcdn.successfactors.com/88ea743a/00dbadc0-0385-4c69-a697-a.png",
+"https://rmkcdn.successfactors.com/88ea743a/00e98971-3114-4d82-b7a7-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/01c3457f-c365-4e96-b47d-5.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/04db979c-c0ff-432c-9953-7.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/05e483e5-1601-4a68-8acf-3.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/0eb335a7-fb1b-4549-b69c-4.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/15bc6e12-25d9-4e48-a684-c.png",
+"https://rmkcdn.successfactors.com/88ea743a/19ae9a6f-313d-4ec3-9499-2.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/1d66891a-add1-4d10-a115-e.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/2065a367-5c1c-460d-80ee-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/25102452-8bbf-42e8-874a-3.png",
+"https://rmkcdn.successfactors.com/88ea743a/2a1a6ad1-12d6-4cc4-ac4f-5.png"
+],
+"net": [
+"https://rmkcdn.successfactors.com/88ea743a/0eb335a7-fb1b-4549-b69c-4.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/15bc6e12-25d9-4e48-a684-c.png",
+"https://rmkcdn.successfactors.com/88ea743a/1d66891a-add1-4d10-a115-e.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/1e541295-bec7-43eb-be89-e.css",
+"https://rmkcdn.successfactors.com/88ea743a/2065a367-5c1c-460d-80ee-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/2fd3ec82-0590-4bb1-b994-3.jpg",
+"https://rmkcdn.successfactors.com/88ea743a/3228873b-d681-4939-9a24-6.png",
+"https://rmkcdn.successfactors.com/88ea743a/35faa2ba-d345-419e-823a-3.png"
+],
+"links": [
+" => https://join.cnh.com/job/Pune-QUALITY-ENGINEER-PRODUCT-&-PROCESS-QUALITY/1382402655/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Gurgaon-SENIOR-ENGINEER-WARRANTY-DATA-ANALYSIS/1382305255/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Gurgaon-Senior-Engineer-Vehicle-Data-Analysis/1382304355/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Pithampur-Electrical-&-Electronics-Maintenance-%28Assembly-&-Paint-Shop%29/1382172455/?feedId=433555&utm_source=CorpSite",
+" => https://join.cnh.com/job/Olympia-Aftersales-Service-Manager-WA-98501/1382282355/?feedId=433555&utm_source=CorpSite",
+"SEARCH ALL JOBS => https://join.cnh.com/search",
+"SEARCH JOBS NOW => https://join.cnh.com/search"
+]
+}
+],
+"Bloom Energy": [
+{
+"u": "https://www.bloomenergy.com/careers/",
+"st": 200,
+"final": "https://www.bloomenergy.com/careers/",
+"title": "Careers - Bloom Energy",
+"ats": [
+"https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers"
+],
+"net": [],
+"links": [
+"Explore Open Jobs => https://www.bloomenergy.com/careers/#jobs",
+"Explore all open jobs => https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers",
+"Adecco Jobs => https://www.adecco.com/en-us/job-seekers/companies/bloom-energy-jobs?jobTitle=bloom",
+"Randstad Jobs => https://www.randstadusa.com/jobs/q-%23bloomcareeroportunity/zip-19713/mi-25/",
+"Manpower Jobs => https://www.manpower.com/en/job-search/bloom-energy-jobs"
+]
+}
+],
+"Lear": [
+{
+"u": "https://jobs.lear.com/",
+"st": 200,
+"final": "https://jobs.lear.com/",
+"title": "",
+"ats": [
+"https://career5.successfactors.eu",
+"https://career5.successfactors.eu/career?site=&amp;company=learcorporP2&amp;lang=en%5FUS&amp;login_ns=register&amp;career_ns=home&amp;navBarLevel=MY_PROFILE",
+"https://cdn.olivia.paradox.ai/fonts/opensans-314e666f.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-53307795.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-54c56834.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-65300b82.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-75b80269.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-92395c38.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-9ef4e5b1.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-f3042a5b.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-fa0402f8.woff2)",
+"https://cdn.olivia.paradox.ai/fonts/opensans-fc0528d1.woff2)"
+],
+"net": [
+"https://api.paradox.ai/",
+"https://api.paradox.ai/api/v3/widget/prtbowidmwkvrqvyyjty/w/init?widget_page_url=https:%2F%2Fjobs.lear.com%2F&source=2&widget_apply_type=0&init_widget=1&catch_all_on=0&is_mapping_job_req_id=false&widg",
+"https://api.paradox.ai/api/v3/widget/prtbowidmwkvrqvyyjty/w/rules?widget_page_url=https:%2F%2Fjobs.lear.com%2F",
+"https://cdn.olivia.paradox.ai/fonts/opensans-fc0528d1.woff2",
+"https://cdn.olivia.paradox.ai/widget/_nuxt/-1J2pTy-.js",
+"https://cdn.olivia.paradox.ai/widget/_nuxt/8o44nuFf.js",
+"https://cdn.olivia.paradox.ai/widget/_nuxt/B0Z9INg1.js",
+"https://cdn.olivia.paradox.ai/widget/_nuxt/B0lKXpZL.js"
+],
+"links": [
+" => https://jobs.lear.com/#content",
+" => https://jobs.lear.com/Careers/",
+" => https://jobs.lear.com/#",
+"JOBS HOME => https://jobs.lear.com/",
+"JOBS BY COUNTRY => https://jobs.lear.com/#",
+"Argentina => https://jobs.lear.com/go/Argentina/3934601/",
+"Australia => https://jobs.lear.com/go/Australia/4539701/",
+"Belgium => https://jobs.lear.com/go/Belgium/4785501/",
+"Brazil => https://jobs.lear.com/go/Brazil/3935101/",
+"Canada => https://jobs.lear.com/go/Canada/4239101/",
+"China => https://jobs.lear.com/go/China/4534901/",
+"Czech Republic => https://jobs.lear.com/go/Czech-Republic/4792301/",
+"Dominican Republic => https://jobs.lear.com/go/Dominican-Republic/4239201/",
+"France => https://jobs.lear.com/go/France/4351301/",
+"Germany => https://jobs.lear.com/go/Germany/4351401/"
+]
+},
+{
+"u": "https://www.lear.com/careers",
+"st": 200,
+"final": "https://www.lear.com/careers",
+"title": "Lear Careers | Lear Corporation",
+"ats": [],
+"net": [],
+"links": [
+"VIEW JOBS => https://jobs.lear.com/go",
+"VIEW JOBS => https://jobs.lear.com/search/?createNewAlert=false&q=&locationsearch=",
+"Argentina => https://jobs.lear.com/go/Argentina/3934601/",
+"Australia => https://jobs.lear.com/go/Australia/4539701/",
+"Belgium => https://jobs.lear.com/go/Belgium/4785501/",
+"Brazil => https://jobs.lear.com/go/Brazil/3935101/",
+"Canada => https://jobs.lear.com/go/Canada/4239101/",
+"China => https://jobs.lear.com/go/China/4534901/",
+"Czech Republic => https://jobs.lear.com/go/Czech-Republic/4792301/",
+"Dominican Republic => https://jobs.lear.com/go/Dominican-Republic/4239201/",
+"France => https://jobs.lear.com/go/France/4351301/",
+"Germany => https://jobs.lear.com/go/Germany/4351401/",
+"Honduras => https://jobs.lear.com/go/Honduras/4239301/",
+"Hungary => https://jobs.lear.com/go/Hungary/4782001/",
+"India => https://jobs.lear.com/go/India/4556201/"
+]
+}
+],
+"Whirlpool": [
+{
+"u": "https://www.whirlpoolcareers.com/",
+"st": 200,
+"final": "https://www.whirlpoolcareers.com/",
+"title": "Whirlpool Corporation Careers - Whirlpool Corporation Careers",
+"ats": [],
+"net": [],
+"links": [
+"WORK WITH US => https://www.whirlpoolcareers.com/work-with-us/jobs-redirect.html",
+"SEARCH JOBS => https://www.whirlpoolcareers.com/work-with-us/jobs-redirect.html",
+"Search Jobs => https://jobs.whirlpool.com/"
+]
+},
+{
+"u": "https://careers.whirlpool.com/",
+"err": "Page.goto: net::ERR_NAME_NOT_RESOLVED at https://careers.whirlpool.com/\nCall log:\n  - navigating to \"https://careers.whirlpool.com/\", waiting until \"d"
+}
+],
+"Teradyne": [
+{
+"u": "https://www.teradyne.com/careers/",
+"st": 403,
+"final": "https://www.teradyne.com/careers/",
+"title": "403 Forbidden",
+"ats": [],
+"net": [],
+"links": []
+},
+{
+"u": "https://jobs.teradyne.com/",
+"st": 200,
+"final": "https://jobs.teradyne.com/",
+"title": "Careers | Explore job openings across Teradyne companies",
+"ats": [
+"https://rmk-map.jobs2web.com/map/?esid=EjZ3C6kFlJRuIdob%2BGPYqA%3D%3D&amp;locale=en_US&amp;uselcl=false&amp;jobdomain=jobs.teradyne.com&amp;maplbljob=Job&amp;maplbljobs=jobs&amp;mapbtnsearchjobs=Search+jobs&amp;centerpoint=25,5&amp;mapzoom=2&amp;keyword=&amp;regionCode=US&amp;mapbrand=&amp;limittobrand=true&amp;parentURL=http%3A%2F%2Fjobs.teradyne.com%2F",
+"https://rmkcdn.successfactors.com/85593154/036709b2-7575-4b27-89dd-2.png",
+"https://rmkcdn.successfactors.com/85593154/1fbc9a4f-93fe-4da2-acee-7.png",
+"https://rmkcdn.successfactors.com/85593154/2ad01236-0258-494f-9215-b.jpg",
+"https://rmkcdn.successfactors.com/85593154/3b924084-42ff-45f5-9de2-8.png",
+"https://rmkcdn.successfactors.com/85593154/51f1fe8d-4e57-4586-8c42-f.png",
+"https://rmkcdn.successfactors.com/85593154/6b4c6d03-c98e-4b09-a95b-6.jpg",
+"https://rmkcdn.successfactors.com/85593154/807fa0d7-3e83-4357-983f-1.png",
+"https://rmkcdn.successfactors.com/85593154/ce6831dc-d43b-4eac-aaf0-7.png",
+"https://rmkcdn.successfactors.com/85593154/db90889d-1f55-40f4-84e5-0.png",
+"https://rmkcdn.successfactors.com/85593154/df4a6cb2-dc3e-460f-8fae-9.png",
+"https://rmkcdn.successfactors.com/85593154/e8d5569b-92e8-4d35-b8fc-6.png"
+],
+"net": [
+"https://rmk-map.jobs2web.com/map/?esid=EjZ3C6kFlJRuIdob%2BGPYqA%3D%3D&locale=en_US&uselcl=false&jobdomain=jobs.teradyne.com&maplbljob=Job&maplbljobs=jobs&mapbtnsearchjobs=Search+jobs&centerpoint=25,5&",
+"https://rmk-map.jobs2web.com/platform/css/googlemap.css?h=c15e5bcb",
+"https://rmk-map.jobs2web.com/platform/fontawesome4.7/css/font-awesome-4.7.0.min.css",
+"https://rmk-map.jobs2web.com/platform/fontawesome4.7/fonts/fontawesome-webfont.woff2?v=4.7.0",
+"https://rmk-map.jobs2web.com/platform/js/google/markerclusterer/2.5.3/index.min.js",
+"https://rmk-map.jobs2web.com/platform/js/j2w/j2w.fallbacks.js",
+"https://rmk-map.jobs2web.com/platform/js/j2w/min/j2w.core.min.js?h=c15e5bcb",
+"https://rmk-map.jobs2web.com/platform/js/j2w/min/j2w.map.min.js?h=c15e5bcb"
+],
+"links": [
+" => https://jobs.teradyne.com/#content",
+" => https://jobs.teradyne.com/",
+" => https://jobs.teradyne.com/#",
+"About Us => https://jobs.teradyne.com/#",
+"Who We Are => https://jobs.teradyne.com/content/Teradyne/?locale=en_US",
+"Benefits => https://jobs.teradyne.com/content/Benefits/?locale=en_US",
+"Grant Program => https://jobs.teradyne.com/content/Grant-Program/?locale=en_US",
+"Our Careers => https://jobs.teradyne.com/#",
+"Engineering => https://jobs.teradyne.com/go/Engineering/8455900/",
+"Finance => https://jobs.teradyne.com/go/Finance/8457900/",
+"Human Resources => https://jobs.teradyne.com/go/Human-Resources/8458700/",
+"Information Technology => https://jobs.teradyne.com/go/Information-Technology/8459200/",
+"Internships & Co-Ops => https://jobs.teradyne.com/go/Internships-&-Co-Ops/8459800/",
+"Operations => https://jobs.teradyne.com/go/Operations/8462200/",
+"Recent Graduates => https://jobs.teradyne.com/go/Recent-Graduates/8462700/"
+]
+}
+]
+}
