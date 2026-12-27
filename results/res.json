@@ -1,234 +1,10 @@
 {
-"total": 326,
+"total": 580,
 "res": [
 {
-"name": "Marvell",
-"n": 26,
-"sec": 14,
-"ok": 27,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Principal Digital IC Design Engineer (Ethernet Connectivity)",
-"Santa Clara, CA",
-"Posted 9 Days Ago",
-"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Senior-Principal-Digital-IC-Design-Engineer--Ethernet-Connectivity-_2605741"
-],
-[
-"Staff Application Engineer - High-Speed SerDes",
-"Santa Clara, CA",
-"Posted 6 Days Ago",
-"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Staff-Application-Engineer---High-Speed-SerDes_2605633"
-],
-[
-"Principal Applications Engineer - High-Speed SerDes",
-"Santa Clara, CA",
-"Posted 6 Days Ago",
-"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Principal-Applications-Engineer---High-Speed-SerDes_2605630"
-]
-]
-},
-{
-"name": "KLA",
-"n": 76,
-"sec": 17,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Mechanical Design Engineer",
-"Totowa, NJ",
-"Posted 9 Days Ago",
-"https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Mechanical-Design-Engineer_2644818-1"
-],
-[
-"Mechanical Design Engineer",
-"Totowa, NJ",
-"Posted 6 Days Ago",
-"https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Mechanical-Design-Engineer_2639637"
-],
-[
-"Sr. Mechanical Assembly Technician",
-"Milpitas, CA",
-"Posted 6 Days Ago",
-"https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Sr-Mechanical-Assembly-Technician_2644753-1"
-]
-]
-},
-{
-"name": "Intel",
-"n": 68,
-"sec": 22,
-"ok": 29,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Facilities Mechanical Engineer",
-"US, Oregon, Hillsboro",
-"Posted 9 Days Ago",
-"https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Facilities-Mechanical-Engineer_JR0290258"
-],
-[
-"Production Industrial Engineer",
-"US, Arizona, Phoenix",
-"Posted 9 Days Ago",
-"https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Production-Industrial-Engineer_JR0289841-1"
-],
-[
-"Wafer Level Test Engineering Technician",
-"US, New Mexico, Albuquerque",
-"Posted 9 Days Ago",
-"https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Wafer-Level-Test-Engineering-Technician_JR0290170"
-]
-]
-},
-{
-"name": "Caterpillar",
-"n": 50,
-"sec": 22,
-"ok": 30,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Electronics Hardware Engineer",
-"Woodridge, Illinois",
-"Posted 9 Days Ago",
-"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Woodridge-Illinois/Senior-Electronics-Hardware-Engineer_R0000409790-1"
-],
-[
-"Manufacturing Project Engineer (Manufacturing Systems)",
-"Mossville, Illinois",
-"Posted 9 Days Ago",
-"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Manufacturing-Project-Engineer--Manufacturing-Systems-_R0000410467"
-],
-[
-"Manager Manufacturing Engineering",
-"East Peoria, Illinois",
-"Posted 9 Days Ago",
-"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/East-Peoria-Illinois/Manager-Manufacturing-Engineering_R0000410285"
-]
-]
-},
-{
-"name": "Analog Devices",
-"n": 44,
-"sec": 13,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior PCB Layout Design Engineer",
-"US, MA, Chelmsford, Elizabeth",
-"Posted 9 Days Ago",
-"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Designer--PCB-Layout-Engineering_R267543"
-],
-[
-"Staff Systems Engineer",
-"US, MA, Wilmington",
-"Posted 6 Days Ago",
-"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Staff-Systems-Engineer_R269980"
-],
-[
-"Product Applications",
-"US, CA, San Jose, Rio Robles",
-"Posted 5 Days Ago",
-"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Product-Applications_R266643"
-]
-]
-},
-{
-"name": "Abbott",
-"n": 59,
-"sec": 29,
-"ok": 30,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Production Equipment Operator - Night Shift - Altavista, VA Plant",
-"United States - Virginia - Altavista",
-"Posted 9 Days Ago",
-"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Virginia---Altavista/Production-Equipment-Operator---Night-Shift---Altavista--VA-Plant_31170266-1"
-],
-[
-"Development Quality Engineer II",
-"United States - Texas - Plano",
-"Posted 9 Days Ago",
-"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Development-Quality-Engineer-II_31169965-1"
-],
-[
-"Production Cleaning Supervisor - Night Shift - Nutrition - Casa Grande, AZ",
-"United States - Arizona - Casa Grande",
-"Posted 9 Days Ago",
-"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Arizona---Casa-Grande/Production-Cleaning-Supervisor---Night-Shift---Nutrition---Casa-Grande--AZ_31170107-1"
-]
-]
-},
-{
-"name": "General Motors",
-"n": 61,
-"sec": 29,
-"ok": 30,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Manufacturing Engineer",
-"Wentzville, Missouri, United States of America",
-"Posted Today",
-"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Wentzville-Missouri-United-States-of-America/Manufacturing-Engineer_JR-202623563"
-],
-[
-"Quality Engineer",
-"Buffalo, New York, United States of America",
-"Posted 9 Days Ago",
-"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Buffalo-New-York-United-States-of-America/Quality-Engineer_JR-202625509"
-],
-[
-"Senior Advanced Process Engineer",
-"Warren, Michigan, United States of America",
-"Posted 9 Days Ago",
-"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/Senior-Advanced-Process-Engineer_JR-202621283-1"
-]
-]
-},
-{
-"name": "Medtronic",
-"n": 25,
-"sec": 34,
-"ok": 29,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Quality Engineer",
-"Boulder, Colorado, United States of America",
-"Posted 9 Days Ago",
-"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Boulder-Colorado-United-States-of-America/Senior-Quality-Engineer_R82362-1"
-],
-[
-"Quality Engineer II",
-"Boulder, Colorado, United States of America",
-"Posted 6 Days Ago",
-"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Boulder-Colorado-United-States-of-America/Quality-Engineer-II_R84207-1"
-],
-[
-"Quality Engineer II - North Haven, CT",
-"North Haven, Connecticut, United States of America",
-"Posted 6 Days Ago",
-"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-II---North-Haven--CT_R84161-1"
-]
-]
-},
-{
 "name": "Micron",
-"n": 125,
-"sec": 35,
+"n": 141,
+"sec": 33,
 "ok": 121,
 "err": [],
 "nerr": 0,
@@ -254,10 +30,262 @@
 ]
 },
 {
+"name": "Marvell",
+"n": 68,
+"sec": 44,
+"ok": 82,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Silicon Photonics Packaging Engineer - Signal Integrity",
+"Westlake Village CA (+ others)",
+"Posted 9 Days Ago",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westlake-Village-CA/Silicon-Photonics-Packaging-Engineer---Signal-Integrity_2605697"
+],
+[
+"Senior Principal Digital IC Design Engineer (Ethernet Connectivity)",
+"Santa Clara, CA",
+"Posted 9 Days Ago",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Senior-Principal-Digital-IC-Design-Engineer--Ethernet-Connectivity-_2605741"
+],
+[
+"Staff Application Engineer - High-Speed SerDes",
+"Santa Clara, CA",
+"Posted 6 Days Ago",
+"https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Staff-Application-Engineer---High-Speed-SerDes_2605633"
+]
+]
+},
+{
+"name": "KLA",
+"n": 162,
+"sec": 63,
+"ok": 110,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Mechanical Design Engineer",
+"Totowa, NJ",
+"Posted 9 Days Ago",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Mechanical-Design-Engineer_2644818-1"
+],
+[
+"Regional Development Application Engineer - eBeam",
+"Austin, TX",
+"Posted 9 Days Ago",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Regional-Development-Application-Engineer---eBeam_2639408"
+],
+[
+"Mechanical Design Engineer",
+"Totowa, NJ",
+"Posted 6 Days Ago",
+"https://kla.wd1.myworkdayjobs.com/Search/job/Totowa-NJ/Mechanical-Design-Engineer_2639637"
+]
+]
+},
+{
+"name": "Intel",
+"n": 150,
+"sec": 78,
+"ok": 111,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Wafer Level Test Engineering Technician",
+"US, New Mexico, Albuquerque",
+"Posted 9 Days Ago",
+"https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Wafer-Level-Test-Engineering-Technician_JR0290170"
+],
+[
+"Facilities Mechanical Engineer",
+"US, Oregon, Hillsboro",
+"Posted 9 Days Ago",
+"https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Facilities-Mechanical-Engineer_JR0290258"
+],
+[
+"Process Integration Defect Development Engineer",
+"US New Mexico Albuquerque (+ others)",
+"Posted 9 Days Ago",
+"https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/Process-Integration-Defect-Development-Engineer_JR0290168-1"
+]
+]
+},
+{
+"name": "Caterpillar",
+"n": 88,
+"sec": 80,
+"ok": 119,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Manager Manufacturing Engineering",
+"East Peoria, Illinois",
+"Posted 9 Days Ago",
+"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/East-Peoria-Illinois/Manager-Manufacturing-Engineering_R0000410285"
+],
+[
+"Manufacturing Project Engineer (Manufacturing Systems)",
+"Mossville, Illinois",
+"Posted 9 Days Ago",
+"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Mossville-Illinois/Manufacturing-Project-Engineer--Manufacturing-Systems-_R0000410467"
+],
+[
+"Senior Electronics Hardware Engineer",
+"Woodridge, Illinois",
+"Posted 9 Days Ago",
+"https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Woodridge-Illinois/Senior-Electronics-Hardware-Engineer_R0000409790-1"
+]
+]
+},
+{
+"name": "Analog Devices",
+"n": 95,
+"sec": 56,
+"ok": 108,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior PCB Layout Design Engineer",
+"US, MA, Chelmsford, Elizabeth",
+"Posted 9 Days Ago",
+"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Chelmsford-Elizabeth/Designer--PCB-Layout-Engineering_R267543"
+],
+[
+"Staff Systems Engineer",
+"US, MA, Wilmington",
+"Posted 6 Days Ago",
+"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Staff-Systems-Engineer_R269980"
+],
+[
+"Staff Power (IVR) IC Design Engineer",
+"US, CA, Milpitas, Tasman",
+"Posted 6 Days Ago",
+"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-Milpitas-Tasman/Staff-Analog-IC-Designer_R266812"
+]
+]
+},
+{
+"name": "Abbott",
+"n": 94,
+"sec": 103,
+"ok": 121,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Production Equipment Operator - Night Shift - Altavista, VA Plant",
+"United States - Virginia - Altavista",
+"Posted 9 Days Ago",
+"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Virginia---Altavista/Production-Equipment-Operator---Night-Shift---Altavista--VA-Plant_31170266-1"
+],
+[
+"Development Quality Engineer II",
+"United States - Texas - Plano",
+"Posted 9 Days Ago",
+"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Development-Quality-Engineer-II_31169965-1"
+],
+[
+"Production Cleaning Supervisor - Night Shift - Nutrition - Casa Grande, AZ",
+"United States - Arizona - Casa Grande",
+"Posted 9 Days Ago",
+"https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Arizona---Casa-Grande/Production-Cleaning-Supervisor---Night-Shift---Nutrition---Casa-Grande--AZ_31170107-1"
+]
+]
+},
+{
+"name": "Broadcom",
+"n": 127,
+"sec": 19,
+"ok": 78,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Analog and Mixed Signal Design Engineer",
+"USA CA Irvine Alton Parkway Bldg 1 (+ others)",
+"Posted 9 Days Ago",
+"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-1/Analog-and-Mixed-Signal-Design-Engineer_R026922"
+],
+[
+"PCIe Validation Engineer",
+"USA CA San Jose Innovation Drive (+ others)",
+"Posted 6 Days Ago",
+"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/PCIe-Validation-Engineer_R028350"
+],
+[
+"Physical Design Engineer",
+"USA-CA San Jose Innovation Drive",
+"Posted 6 Days Ago",
+"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028390"
+]
+]
+},
+{
+"name": "General Motors",
+"n": 79,
+"sec": 112,
+"ok": 121,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Manufacturing Engineer",
+"Wentzville, Missouri, United States of America",
+"Posted Today",
+"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Wentzville-Missouri-United-States-of-America/Manufacturing-Engineer_JR-202623563"
+],
+[
+"Quality Engineer",
+"Buffalo, New York, United States of America",
+"Posted 9 Days Ago",
+"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Buffalo-New-York-United-States-of-America/Quality-Engineer_JR-202625509"
+],
+[
+"Quality Engineering Manager - Arlington Assembly",
+"Arlington, Texas, United States of America",
+"Posted 9 Days Ago",
+"https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Arlington-Texas-United-States-of-America/Quality-Engineering-Manager---Arlington-Assembly_JR-202621243"
+]
+]
+},
+{
+"name": "Medtronic",
+"n": 34,
+"sec": 130,
+"ok": 124,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Quality Engineer",
+"Boulder, Colorado, United States of America",
+"Posted 9 Days Ago",
+"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Boulder-Colorado-United-States-of-America/Senior-Quality-Engineer_R82362-1"
+],
+[
+"Market Development Consultant, Coronary Renal Denervation - Miami, FL",
+"Miami, Florida, United States of America",
+"Posted 9 Days Ago",
+"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Miami-Florida-United-States-of-America/Market-Development-Consultant--Coronary-Renal-Denervation---Miami--FL_R83252-1"
+],
+[
+"Director of Product Security, Surgical",
+"Lafayette Colorado United States of America (+ others)",
+"Posted 6 Days Ago",
+"https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Lafayette-Colorado-United-States-of-America/Director-of-Cybersecurity--Surgical_R83135-1"
+]
+]
+},
+{
 "name": "Motorola Solutions",
-"n": 43,
-"sec": 17,
-"ok": 29,
+"n": 67,
+"sec": 55,
+"ok": 104,
 "err": [],
 "nerr": 0,
 "sample": [
@@ -268,80 +296,24 @@
 "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Buenos-Aires-Ar---bus-cntr-ZAR20/Sr-Engineer-II-Engineering---Field---Buenos-Aires_R70316"
 ],
 [
-"Mechanical Engineer II (Allen, TX Hybrid)",
-"Allen, TX (TX139)",
-"Posted 30+ Days Ago",
-"https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Mechanical-Engineer-II--Allen--TX-Hybrid-_R69767"
-],
-[
-"Director of Product Quality",
-"Chicago, IL",
-"Posted 30+ Days Ago",
-"https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Director-of-Product-Quality_R63848-1"
-]
-]
-},
-{
-"name": "HP",
-"n": 11,
-"sec": 23,
-"ok": 27,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Hardware Product Integration Engineer",
-"Corvallis, Oregon, United States",
-"Posted 9 Days Ago",
-"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States/Hardware-Product-Integration-Engineer_3169853-1"
-],
-[
-"HP Advanced Compute Solutions Mechanical - Thermal Architecture Engineer",
-"Fort Collins, Colorado, United States",
-"Posted 6 Days Ago",
-"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Fort-Collins-Colorado-United-States/HP-Advanced-Compute-Solutions-Mechanical---Thermal-Architecture-Engineer_3171757-1"
-],
-[
-"MEMS Product Engineer",
-"Corvallis, Oregon, United States of America",
-"Posted 30+ Days Ago",
-"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/MEMS-Product-Engineer_3168982-2"
-]
-]
-},
-{
-"name": "Hitachi",
-"n": 34,
-"sec": 29,
-"ok": 30,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Protection & Control CAD Designer",
-"Raleigh, North Carolina, United States",
+"Site Reliability Engineer",
+"Chicago, IL, More...",
 "Posted 5 Days Ago",
-"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Protection---Control-CAD-Designer_R0152290"
+"https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Site-Reliability-Engineer_R70510"
 ],
 [
-"Senior Mechanical Engineer",
-"Greenville, South Carolina, United States",
-"Posted 30+ Days Ago",
-"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Greenville-South-Carolina-United-States/Senior-Mechanical-Engineer_R0113199"
-],
-[
-"Electro-Mechanical Engineer",
-"Raleigh, North Carolina, United States",
-"Posted 30+ Days Ago",
-"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Raleigh-North-Carolina-United-States/Electro-Mechanical-Engineer_R0109333"
+"Product Manager - Remote",
+"New Hampshire, US Offsite, More...",
+"Posted 5 Days Ago",
+"https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/New-Hampshire-US-Offsite/Product-Manager_R68164"
 ]
 ]
 },
 {
 "name": "Aptiv",
-"n": 6,
-"sec": 18,
-"ok": 26,
+"n": 16,
+"sec": 57,
+"ok": 81,
 "err": [],
 "nerr": 0,
 "sample": [
@@ -352,136 +324,80 @@
 "https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Troy-MI---USA/Project-Engineer_J000706827-1"
 ],
 [
-"Materials Engineer - Metals",
-"Warren, OH - USA",
-"Posted 20 Days Ago",
-"https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Warren-OH---USA/Materials-Engineer---Metals_J000705451"
+"Quality Engineer",
+"Vienna, OH - USA",
+"Posted 30+ Days Ago",
+"https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Vienna-OH---USA/Quality-Engineer_J000706164"
 ],
 [
-"Senior Mechanical Design Engineer \u2013 Radar & Antenna Systems",
-"Carmel, IN - USA",
-"Posted 13 Days Ago",
-"https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Carmel-IN---USA/Senior-Mechanical-Design-Engineer---Radar---Antenna-Systems_J000707440"
+"Sr. Project Engineer - Connected Services",
+"N/A",
+"Posted 30+ Days Ago",
+"https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS/job/Sr-Project-Engineer---Connected-Services_J000690653"
 ]
 ]
 },
 {
-"name": "Broadcom",
-"n": 77,
-"sec": 19,
-"ok": 78,
+"name": "HP",
+"n": 40,
+"sec": 82,
+"ok": 97,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Physical Design Engineer",
-"USA-CA San Jose Innovation Drive",
-"Posted 6 Days Ago",
-"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028390"
-],
-[
-"Physical Design Engineer",
-"USA-CA San Jose Innovation Drive",
-"Posted 6 Days Ago",
-"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-CA-San-Jose-Innovation-Drive/Physical-Design-Engineer_R028391"
-],
-[
-"IC Package Mechanical FEA Engineer (R&D)",
-"USA-Colorado-Fort Collins-4380 Ziegler Road",
-"Posted 6 Days Ago",
-"https://broadcom.wd1.myworkdayjobs.com/External_Career/job/USA-Colorado-Fort-Collins-4380-Ziegler-Road/IC-Package-Mechanical-FEA-Engineer--R-D-_R028289"
-]
-]
-},
-{
-"name": "Danaher",
-"n": 23,
-"sec": 17,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Associate Field Service Engineer",
-"Indianapolis, Indiana, United States",
+"Materials Compliance Product Engineer",
+"Vancouver Washington United States (+ others)",
 "Posted 9 Days Ago",
-"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Associate-Field-Service-Engineer_R1325385"
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Vancouver-Washington-United-States/Materials-Compliance-Product-Engineer_3171949-2"
 ],
 [
-"Production Associate | Machine Operator - B Shift (Timonium, MD)",
-"Timonium, Maryland, United States",
-"Posted 6 Days Ago",
-"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Timonium-Maryland-United-States/Production-Associate-II---B-Shift--Timonium--MD-_R1320976"
+"Senior Product Manager, AI Compute & Boost AI",
+"Fort Collins Colorado United States (+ others)",
+"Posted 9 Days Ago",
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Fort-Collins-Colorado-United-States/Senior-Product-Manager--AI-Compute---Boost-AI_3172195-1"
 ],
 [
-"Production Associate | Machine Operator - B Shift (Timonium, MD)",
-"Timonium, Maryland, United States",
-"Posted 6 Days Ago",
-"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Timonium-Maryland-United-States/Sr-Production-Associate-I---B-Shift--Timonium--MD-_R1320975"
+"Principal Product Manager, Edge AI Security & Governance",
+"Fort Collins Colorado United States (+ others)",
+"Posted 9 Days Ago",
+"https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Fort-Collins-Colorado-United-States/Principal-Product-Manager--Edge-AI-Security---Governance_3172194-1"
 ]
 ]
 },
 {
-"name": "GlobalFoundries",
-"n": 43,
-"sec": 15,
-"ok": 30,
+"name": "Hitachi",
+"n": 85,
+"sec": 114,
+"ok": 137,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Device Compact Modeling Engineer (2027 New College Graduate)",
-"USA - New York - Malta",
-"Posted 6 Days Ago",
-"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Compact-Modeling-Engineer--2027-New-College-Graduate-_JR-2604318"
+"2nd Shift Production Supervisor",
+"South Boston, Virginia, United States of America",
+"Posted 8 Days Ago",
+"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/South-Boston-Virginia-United-States-of-America/XMLNAME-2nd-Shift-Production-Supervisor_R0155892"
 ],
 [
-"New Product Development Test Engineer (2027 New College Graduate)",
-"USA - Texas - Richardson",
-"Posted 6 Days Ago",
-"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140"
+"3rd Shift Production Supervisor",
+"South Boston, Virginia, United States of America",
+"Posted 8 Days Ago",
+"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/South-Boston-Virginia-United-States-of-America/XMLNAME-3rd-Shift-Production-Supervisor_R0155925"
 ],
 [
-"Reliability Engineering Lab Technician, Associates Degree (2027 New College Graduate)",
-"USA - New York - Malta",
-"Posted 5 Days Ago",
-"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Reliability-Engineering-Lab-Technician--Associates-Degree--2027-New-College-Graduate-_JR-2604396"
-]
-]
-},
-{
-"name": "Magna",
-"n": 84,
-"sec": 26,
-"ok": 29,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Engineer Mechatronics",
-"Bengaluru, IN",
+"Sr. Project Engineer (Substation Design)",
+"Mount Pleasant, Pennsylvania, United States of America",
 "Posted 6 Days Ago",
-"https://magna.wd3.myworkdayjobs.com/Magna/job/Bengaluru-IN/Engineer-Mechatronics_R00250544"
-],
-[
-"Manufacturing Engineer",
-"Penetanguishene, Ontario, CA",
-"Posted 6 Days Ago",
-"https://magna.wd3.myworkdayjobs.com/Magna/job/Penetanguishene-Ontario-CA/Manufacturing-Engineer_R00271260"
-],
-[
-"Spvr, Production",
-"Highland Park, Michigan, US",
-"Posted 6 Days Ago",
-"https://magna.wd3.myworkdayjobs.com/Magna/job/Highland-Park-Michigan-US/Spvr--Production_R00273791"
+"https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Mount-Pleasant-Pennsylvania-United-States-of-America/Sr-Project-Engineer--Substation-Design-_R0148146"
 ]
 ]
 },
 {
 "name": "Illumina",
-"n": 9,
-"sec": 16,
-"ok": 24,
+"n": 11,
+"sec": 38,
+"ok": 63,
 "err": [],
 "nerr": 0,
 "sample": [
@@ -506,209 +422,19 @@
 ]
 },
 {
-"name": "ABB",
-"n": 36,
-"sec": 27,
-"ok": 30,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Industrial Engineer",
-"Richmond, Virginia, United States of America",
-"Posted 9 Days Ago",
-"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Industrial-Engineer_JR00019725"
-],
-[
-"Process Quality Engineer",
-"Richmond, Virginia, United States of America",
-"Posted 9 Days Ago",
-"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Process-Quality-Engineer_JR00053096"
-],
-[
-"Product Support Lead",
-"Alpharetta, Georgia, United States of America",
-"Posted 6 Days Ago",
-"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Alpharetta-Georgia-United-States-of-America/Product-Support-Lead_JR00057235"
-]
-]
-},
-{
-"name": "BorgWarner",
-"n": 35,
-"sec": 14,
-"ok": 26,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Team Leader - Thermal Assembly (Grade F $26.52-$31.83)",
-"Arden - North Carolina - USA",
-"Posted 9 Days Ago",
-"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Team-Leader---Thermal-Assembly--Grade-F--2652--3183-_R2026-4942"
-],
-[
-"Production Supervisor",
-"Kokomo Technical Center - Indiana - USA",
-"Posted 6 Days Ago",
-"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Production-Supervisor_R2026-4983"
-],
-[
-"Staff Product Engineer",
-"Auburn Hills - Michigan - USA",
-"Posted 30+ Days Ago",
-"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Staff-Product-Engineer_R2026-4183"
-]
-]
-},
-{
-"name": "Alcon",
-"n": 18,
-"sec": 15,
-"ok": 24,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Associate, Mechanical Equipment Engineering",
-"Johns Creek, Georgia",
-"Posted 9 Days Ago",
-"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Associate--Mechanical-Equipment-Engineering_R-2026-51101-1"
-],
-[
-"Associate I, Mechanical Engineering",
-"Fort Worth, Texas",
-"Posted 6 Days Ago",
-"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Associate-I--Mechanical-Engineering_R-2026-51350-2"
-],
-[
-"Associate I, Manufacturing Production Process Engineering",
-"Johns Creek, Georgia",
-"Posted 4 Days Ago",
-"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Associate-I--Manufacturing-Production-Process-Engineering_R-2026-51551-1"
-]
-]
-},
-{
-"name": "Jabil",
-"n": 25,
-"sec": 22,
-"ok": 29,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Cloud Test Development Engineer",
-"Florence, KY",
-"Posted Today",
-"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Cloud-Test-Development-Engineer_J2458759"
-],
-[
-"Mechanical Assembler",
-"Memphis, TN",
-"Posted 9 Days Ago",
-"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Memphis-TN/Mechanical-Assembler_J2474602"
-],
-[
-"University Recruiter (Early Career)",
-"St. Petersburg/Tampa, FL",
-"Posted 9 Days Ago",
-"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/University-Recruiter--Early-Career-_J2465574-1"
-]
-]
-},
-{
-"name": "Rockwell Automation",
-"n": 14,
-"sec": 17,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Manufacturing Engineer",
-"Ladysmith, Wisconsin, United States",
-"Posted 5 Days Ago",
-"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Ladysmith-Wisconsin-United-States/Manufacturing-Engineer_R26-9603"
-],
-[
-"Manufacturing Engineer",
-"Twinsburg, Ohio, United States",
-"Posted 30+ Days Ago",
-"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Twinsburg-Ohio-United-States/Manufacturing-Engineer_R26-8896-1"
-],
-[
-"Manufacturing Engineer",
-"Mequon, Wisconsin, United States",
-"Posted 30+ Days Ago",
-"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Manufacturing-Engineer_R26-7436"
-]
-]
-},
-{
-"name": "Stryker",
-"n": 37,
-"sec": 19,
-"ok": 29,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Design Engineer, R&D - Mechanical",
-"Portage, Michigan",
-"Posted 9 Days Ago",
-"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R578157-1"
-],
-[
-"Staff Engineer - Manufacturing Engineering",
-"Arlington, Tennessee",
-"Posted 9 Days Ago",
-"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Arlington-Tennessee/Staff-Engineer---Manufacturing-Engineering_R573537"
-],
-[
-"Quality Engineer",
-"Arlington, Tennessee",
-"Posted 9 Days Ago",
-"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Arlington-Tennessee/Quality-Engineer_R579614"
-]
-]
-},
-{
-"name": "Dexcom",
-"n": 13,
-"sec": 12,
-"ok": 27,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Sr Facilities Engineer",
-"Mesa, Arizona",
-"Posted 5 Days Ago",
-"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Sr-Facilities-Engineer_JR122162-1"
-],
-[
-"Senior Equipment Engineer",
-"Mesa, Arizona",
-"Posted 30+ Days Ago",
-"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Senior-Hardware-Engineer_JR114822"
-],
-[
-"Sr Process Engineer",
-"Mesa, Arizona",
-"Posted 30+ Days Ago",
-"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Sr-Process-Engineer_JR118600"
-]
-]
-},
-{
 "name": "GE Vernova",
-"n": 15,
+"n": 20,
 "sec": 36,
 "ok": 124,
 "err": [],
 "nerr": 0,
 "sample": [
+[
+"Lead Service Engineer \u2013 Mechanical Component",
+"Richmond USA (+ others)",
+"Posted 9 Days Ago",
+"https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Richmond-USA/Lead-Service-Engineer---Mechanical-Component_R5061866-2"
+],
 [
 "Mechanical Technician",
 "Charleroi USA",
@@ -720,75 +446,69 @@
 "Richmond USA",
 "Posted 6 Days Ago",
 "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Richmond-USA/Production-Quality-Control-Supervisor_R5061063-1"
-],
-[
-"Senior Manager - Quality Engineering and Continuous Improvement \u2013 Dead tank Circuit-breakers",
-"Charleroi USA",
-"Posted 4 Days Ago",
-"https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/Senior-Manager---Quality-Engineering-and-Continuous-Improvement---Dead-tank-Circuit-breakers_R5062226-2"
 ]
 ]
 },
 {
-"name": "Flex",
-"n": 20,
-"sec": 26,
-"ok": 24,
+"name": "Danaher",
+"n": 87,
+"sec": 67,
+"ok": 109,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Facilities Engineer",
-"USA, CA, Milpitas",
+"Associate Field Service Engineer",
+"Indianapolis, Indiana, United States",
 "Posted 9 Days Ago",
-"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Facilities-Engineer_WD227444-1"
+"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Indianapolis-Indiana-United-States/Associate-Field-Service-Engineer_R1325385"
 ],
 [
-"Manufacturing Engineer",
-"USA, CA, Milpitas",
+"Manufacturing Project Manager | New Product Introduction (NPI) | Onsite: Duncan, S.C.",
+"Duncan South Carolina United States (+ others)",
 "Posted 9 Days Ago",
-"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Manufacturing-Engineer_WD235051"
+"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Duncan-South-Carolina-United-States/Manufacturing-Project-Manager---New-Product-Introduction--NPI----Onsite--Duncan--SC_R1324188"
 ],
 [
-"Equipment Engineer",
-"USA, CA, Milpitas",
-"Posted 9 Days Ago",
-"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Equipment-Engineer_WD227476"
+"Production Associate | Machine Operator - B Shift (Timonium, MD)",
+"Timonium, Maryland, United States",
+"Posted 6 Days Ago",
+"https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Timonium-Maryland-United-States/Production-Associate-II---B-Shift--Timonium--MD-_R1320976"
 ]
 ]
 },
 {
-"name": "Trimble",
-"n": 3,
-"sec": 11,
-"ok": 22,
+"name": "GlobalFoundries",
+"n": 64,
+"sec": 53,
+"ok": 118,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Functional Safety Engineer (Product Design / FuSa)",
-"US - OH, Dayton",
-"Posted 18 Days Ago",
-"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/System-Engineer_R57835"
+"Facilities Engineering Technician, Bulk & Specialty Gas - Associates Degree (2027 New College Graduate)",
+"USA - Vermont - Essex Junction",
+"Posted 6 Days Ago",
+"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Position-Facilities-Engineering-Technician--Bulk---Specialty-Gas---Associates-Degree--2027-New-College-Graduate-_JR-2604800"
 ],
 [
-"Hardware Development Engineer",
-"US - CA, Sunnyvale",
-"Posted 16 Days Ago",
-"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CA-Sunnyvale/Hardware-Development-Engineer_R52516-1"
+"Facilities Engineering Technician, Bulk & Specialty Gas - Associates Degree (2027 New College Graduate)",
+"USA - Vermont - Essex Junction",
+"Posted 6 Days Ago",
+"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Facilities-Engineering-Technician--Bulk---Specialty-Gas---Associates-Degree--2027-New-College-Graduate-_JR-2604801"
 ],
 [
-"Product Owner",
-"US - CO, Westminster",
-"Posted 11 Days Ago",
-"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Product-Owner_R58305"
+"New Product Development Test Engineer (2027 New College Graduate)",
+"USA - Texas - Richardson",
+"Posted 6 Days Ago",
+"https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/New-Product-Development-Test-Engineer--2027-New-College-Graduate-_JR-2604140"
 ]
 ]
 },
 {
 "name": "Johnson Controls",
-"n": 56,
-"sec": 43,
+"n": 61,
+"sec": 44,
 "ok": 117,
 "err": [],
 "nerr": 0,
@@ -814,9 +534,121 @@
 ]
 },
 {
+"name": "Magna",
+"n": 169,
+"sec": 88,
+"ok": 128,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Supplier Quality Engineer",
+"Spartanburg, South Carolina, US",
+"Posted 9 Days Ago",
+"https://magna.wd3.myworkdayjobs.com/Magna/job/Spartanburg-South-Carolina-US/Supplier-Quality-Engineer_R00274196"
+],
+[
+"Engineer Mechatronics",
+"Bengaluru, IN",
+"Posted 6 Days Ago",
+"https://magna.wd3.myworkdayjobs.com/Magna/job/Bengaluru-IN/Engineer-Mechatronics_R00250544"
+],
+[
+"Manufacturing Engineer",
+"Penetanguishene, Ontario, CA",
+"Posted 6 Days Ago",
+"https://magna.wd3.myworkdayjobs.com/Magna/job/Penetanguishene-Ontario-CA/Manufacturing-Engineer_R00271260"
+]
+]
+},
+{
+"name": "BorgWarner",
+"n": 40,
+"sec": 42,
+"ok": 84,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Team Leader - Thermal Assembly (Grade F $26.52-$31.83)",
+"Arden - North Carolina - USA",
+"Posted 9 Days Ago",
+"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Team-Leader---Thermal-Assembly--Grade-F--2652--3183-_R2026-4942"
+],
+[
+"Supplier Development Engineer, Staff",
+"Kokomo Technical Center - Indiana - USA",
+"Posted 6 Days Ago",
+"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Supplier-Development-Engineer--Staff_R2026-3813-1"
+],
+[
+"Production Supervisor",
+"Kokomo Technical Center - Indiana - USA",
+"Posted 6 Days Ago",
+"https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Production-Supervisor_R2026-4983"
+]
+]
+},
+{
+"name": "ABB",
+"n": 78,
+"sec": 90,
+"ok": 127,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Mechanical Service Engineer - GMD/Hoisting",
+"USA UT Salt Lake City (+ others)",
+"Posted 9 Days Ago",
+"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-UT-Salt-Lake-City/Mechanical-Service-Engineer---GMD-Hoisting_JR00052631"
+],
+[
+"Industrial Engineer",
+"Richmond, Virginia, United States of America",
+"Posted 9 Days Ago",
+"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Richmond-Virginia-United-States-of-America/Industrial-Engineer_JR00019725"
+],
+[
+"R&D Engineer - Lighting Panels Care Engineer",
+"USA CT Bloomfield (+ others)",
+"Posted 9 Days Ago",
+"https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-CT-Bloomfield/R-D-Engineer---Lighting-Panels-Care-Engineer_JR00056337"
+]
+]
+},
+{
+"name": "Alcon",
+"n": 21,
+"sec": 35,
+"ok": 62,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Associate, Mechanical Equipment Engineering",
+"Johns Creek, Georgia",
+"Posted 9 Days Ago",
+"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Associate--Mechanical-Equipment-Engineering_R-2026-51101-1"
+],
+[
+"Associate I, Mechanical Engineering",
+"Fort Worth, Texas",
+"Posted 6 Days Ago",
+"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Fort-Worth-Texas/Associate-I--Mechanical-Engineering_R-2026-51350-2"
+],
+[
+"Associate I, Manufacturing Production Process Engineering",
+"Johns Creek, Georgia",
+"Posted 4 Days Ago",
+"https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Johns-Creek-Georgia/Associate-I--Manufacturing-Production-Process-Engineering_R-2026-51551-1"
+]
+]
+},
+{
 "name": "GE HealthCare",
 "n": 6,
-"sec": 28,
+"sec": 27,
 "ok": 100,
 "err": [],
 "nerr": 0,
@@ -842,10 +674,122 @@
 ]
 },
 {
+"name": "Dexcom",
+"n": 14,
+"sec": 30,
+"ok": 63,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Sr Facilities Engineer",
+"Mesa, Arizona",
+"Posted 5 Days Ago",
+"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Sr-Facilities-Engineer_JR122162-1"
+],
+[
+"Senior Equipment Engineer",
+"Mesa, Arizona",
+"Posted 30+ Days Ago",
+"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Senior-Hardware-Engineer_JR114822"
+],
+[
+"Sr Process Engineer",
+"Mesa, Arizona",
+"Posted 30+ Days Ago",
+"https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/Mesa-Arizona/Sr-Process-Engineer_JR118600"
+]
+]
+},
+{
+"name": "Trimble",
+"n": 9,
+"sec": 32,
+"ok": 57,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Site Reliability Engineer",
+"US CO Westminster (+ others)",
+"Posted 6 Days Ago",
+"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Site-Reliability-Engineer_R57862"
+],
+[
+"Enterprise:Account Executive, New Logo - ENT",
+"US - Remote, OR",
+"Posted 30+ Days Ago",
+"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-OR/Enterprise-Account-Executive--New-Logo---ENT_R51106"
+],
+[
+"Director, SMB New Logo",
+"US - Remote, CO",
+"Posted 26 Days Ago",
+"https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-CO/Director--SMB-New-Logo_R57996"
+]
+]
+},
+{
+"name": "Rockwell Automation",
+"n": 24,
+"sec": 54,
+"ok": 91,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Associate Application Engineer",
+"Milwaukee Wisconsin United States (+ others)",
+"Posted 9 Days Ago",
+"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Associate-Application-Engineer_R26-6825-1"
+],
+[
+"Manufacturing Engineer",
+"Ladysmith, Wisconsin, United States",
+"Posted 5 Days Ago",
+"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Ladysmith-Wisconsin-United-States/Manufacturing-Engineer_R26-9603"
+],
+[
+"Senior Product Manager",
+"Mequon, Wisconsin, United States",
+"Posted 30+ Days Ago",
+"https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mequon-Wisconsin-United-States/Senior-Product-Manager_R26-7347"
+]
+]
+},
+{
+"name": "Stryker",
+"n": 54,
+"sec": 67,
+"ok": 107,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Quality Engineer",
+"Arlington, Tennessee",
+"Posted 9 Days Ago",
+"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Arlington-Tennessee/Quality-Engineer_R579614"
+],
+[
+"Design Engineer, R&D - Mechanical",
+"Portage, Michigan",
+"Posted 9 Days Ago",
+"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Design-Engineer--R-D---Mechanical_R578157-1"
+],
+[
+"Staff Engineer - Manufacturing Engineering",
+"Arlington, Tennessee",
+"Posted 9 Days Ago",
+"https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Arlington-Tennessee/Staff-Engineer---Manufacturing-Engineering_R573537"
+]
+]
+},
+{
 "name": "Edwards Lifesciences",
-"n": 13,
-"sec": 14,
-"ok": 24,
+"n": 26,
+"sec": 43,
+"ok": 66,
 "err": [],
 "nerr": 0,
 "sample": [
@@ -856,51 +800,107 @@
 "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Senior-Product-Manager--Professional-Education_Req-52735-1"
 ],
 [
+"Therapy Market Development Manager, San Francisco CA, TMTT",
+"USA California San Francisco (+ others)",
+"Posted 5 Days Ago",
+"https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--San-Francisco/Therapy-Market-Development-Manager--San-Francisco-CA--TMTT_Req-52883"
+],
+[
 "Product Manager, Professional Education Training",
 "USA - California \u2013 Irvine",
 "Posted 4 Days Ago",
 "https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Product-Manager--Professional-Education-Training_Req-53345"
-],
-[
-"Principal Engineer, Process Development (Lasers & Optics)",
-"USA - California \u2013 Irvine",
-"Posted 30+ Days Ago",
-"https://edwards.wd5.myworkdayjobs.com/EdwardsCareers/job/USA---California--Irvine/Principal-Engineer--Technical-Operations---Process-Development_Req-47982"
 ]
 ]
 },
 {
-"name": "Entegris",
-"n": 40,
-"sec": 14,
-"ok": 30,
+"name": "Jabil",
+"n": 134,
+"sec": 88,
+"ok": 117,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Engineer I, Mechanical Engineering",
-"San Luis Obispo, CA",
-"Posted 30+ Days Ago",
-"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Engineer-I--Mechanical-Engineering_REQ-15080"
+"Cloud Test Development Engineer",
+"Florence, KY",
+"Posted Today",
+"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Cloud-Test-Development-Engineer_J2458759"
 ],
 [
-"Senior Engineer, Mechanical Engineering",
-"San Luis Obispo, CA",
-"Posted 30+ Days Ago",
-"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Senior-Engineer--Mechanical-Engineering_REQ-15083"
+"NPI Hardware Systems Engineering Manager",
+"Remote USA (+ others)",
+"Posted Today",
+"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Remote---USA/NPI-Hardware-Test-Development-Engineer-Manager_J2474447"
 ],
 [
-"Manager, Mechanical Engineering R&D",
-"Round Rock, TX",
-"Posted 30+ Days Ago",
-"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Round-Rock-TX/Manager--Mechanical-Engineering-R-D_REQ-11778-1"
+"University Recruiter (Early Career)",
+"St. Petersburg/Tampa, FL",
+"Posted 9 Days Ago",
+"https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/University-Recruiter--Early-Career-_J2465574-1"
+]
+]
+},
+{
+"name": "Flowserve",
+"n": 27,
+"sec": 17,
+"ok": 66,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Production Planner",
+"Pasadena, Texas US",
+"Posted 9 Days Ago",
+"https://flowserve.wd1.myworkdayjobs.com/applied/job/Pasadena-Texas-US/Production-Planner_R-22211"
+],
+[
+"Mechanical Engineer",
+"Cookeville, Tennessee US",
+"Posted 6 Days Ago",
+"https://flowserve.wd1.myworkdayjobs.com/applied/job/Cookeville-Tennessee-US/Mechanical-Engineer_R-22251-1"
+],
+[
+"Rotating Equipment Project Engineer",
+"West Chicago, Illinois US",
+"Posted 4 Days Ago",
+"https://flowserve.wd1.myworkdayjobs.com/applied/job/West-Chicago-Illinois-US/Rotating-Equipment-Project-Engineer_R-22447"
+]
+]
+},
+{
+"name": "Flex",
+"n": 46,
+"sec": 96,
+"ok": 87,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Facilities Engineer",
+"USA, CA, Milpitas",
+"Posted 9 Days Ago",
+"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Facilities-Engineer_WD227444-1"
+],
+[
+"Manufacturing Engineer",
+"USA, CA, Milpitas",
+"Posted 9 Days Ago",
+"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Manufacturing-Engineer_WD235051"
+],
+[
+"Equipment Engineer",
+"USA, CA, Milpitas",
+"Posted 9 Days Ago",
+"https://flextronics.wd1.myworkdayjobs.com/Careers/job/USA-CA-Milpitas/Equipment-Engineer_WD227476"
 ]
 ]
 },
 {
 "name": "Lucid Motors",
 "n": 41,
-"sec": 1,
+"sec": 2,
 "ok": 1,
 "err": [],
 "nerr": 0,
@@ -922,6 +922,34 @@
 "Southfield, MI",
 "2026-12-16T14:24:36-05:00",
 "https://lucidmotors.com/careers/search/5277799007?gh_jid=5277799007"
+]
+]
+},
+{
+"name": "Entegris",
+"n": 56,
+"sec": 44,
+"ok": 98,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Specialist, Production Planning",
+"Bedford, MA",
+"Posted 9 Days Ago",
+"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Bedford-MA/Specialist--Production-Planning_REQ-16487"
+],
+[
+"Advisor, Production Planning",
+"Chaska, MN",
+"Posted 5 Days Ago",
+"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Advisor--Production-Planning_REQ-16241"
+],
+[
+"Lead Engineer, Product Development Engineering",
+"Colorado Springs, CO",
+"Posted 30+ Days Ago",
+"https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Colorado-Springs-CO/Lead-Engineer--Product-Development-Engineering_REQ-14881"
 ]
 ]
 },
@@ -954,30 +982,30 @@
 ]
 },
 {
-"name": "Agilent",
-"n": 10,
-"sec": 18,
-"ok": 26,
+"name": "Archer Aviation",
+"n": 17,
+"sec": 1,
+"ok": 1,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Product Support Engineer, LC/MS",
-"US-CA-Santa Clara",
-"Posted 30+ Days Ago",
-"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1"
+"Staff Ground Systems Engineer \u2013 UAS Programs",
+"San Jose, California, United States",
+"2026-12-16T19:29:53-05:00",
+"https://job-boards.greenhouse.io/archer56/jobs/7817936003"
 ],
 [
-"LC Consumables Product Manager",
-"US-DE-Wilmington",
-"Posted 30+ Days Ago",
-"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-DE-Wilmington/LC-Consumables-Product-Manager_4040855"
+"Staff Product Designer",
+"San Jose, California, United States",
+"2026-12-16T17:32:18-05:00",
+"https://job-boards.greenhouse.io/archer56/jobs/7805057003"
 ],
 [
-"R&D Mechanical Engineer \u2013 Life Sciences",
-"US-MA-Lexington",
-"Posted 30+ Days Ago",
-"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-MA-Lexington/R-D-Mechanical-Engineer---Life-Sciences_4040777"
+"Flight Test Engineer",
+"Salinas, California, United States",
+"2026-12-16T13:18:12-05:00",
+"https://job-boards.greenhouse.io/archer56/jobs/7985643003"
 ]
 ]
 },
@@ -1010,34 +1038,6 @@
 ]
 },
 {
-"name": "Archer Aviation",
-"n": 17,
-"sec": 1,
-"ok": 1,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Staff Ground Systems Engineer \u2013 UAS Programs",
-"San Jose, California, United States",
-"2026-12-16T19:29:53-05:00",
-"https://job-boards.greenhouse.io/archer56/jobs/7817936003"
-],
-[
-"Staff Product Designer",
-"San Jose, California, United States",
-"2026-12-16T17:32:18-05:00",
-"https://job-boards.greenhouse.io/archer56/jobs/7805057003"
-],
-[
-"Flight Test Engineer",
-"Salinas, California, United States",
-"2026-12-16T13:18:12-05:00",
-"https://job-boards.greenhouse.io/archer56/jobs/7985643003"
-]
-]
-},
-{
 "name": "Astera Labs",
 "n": 38,
 "sec": 1,
@@ -1062,62 +1062,6 @@
 "San Jose, California, United States",
 "2026-12-21T17:43:35-05:00",
 "https://job-boards.greenhouse.io/asteralabs/jobs/4765139005"
-]
-]
-},
-{
-"name": "3M",
-"n": 90,
-"sec": 20,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Global R&D Accelerator Director - Connected Safety Products",
-"US, Minnesota, Maplewood",
-"Posted 6 Days Ago",
-"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Global-Director-PSD-Accelerator_R01174524"
-],
-[
-"Tool Maker (New Ulm)*",
-"US, Minnesota, New Ulm",
-"Posted 6 Days Ago",
-"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-New-Ulm/Tool-Maker--New-Ulm--_R01171163"
-],
-[
-"Production Operator*",
-"US, Minnesota, Cottage Grove",
-"Posted 6 Days Ago",
-"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Cottage-Grove/Production-Operator-_R01172205"
-]
-]
-},
-{
-"name": "Sensata",
-"n": 12,
-"sec": 12,
-"ok": 22,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Embedded Hardware Design Engineer",
-"Dynapower South Burlington, VT",
-"Posted 30+ Days Ago",
-"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Dynapower-South-Burlington-VT/Senior-Embedded-Hardware-Design-Engineer_IRC98499"
-],
-[
-"Senior Motor Design Engineer",
-"Vista, CA",
-"Posted 30+ Days Ago",
-"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Vista-CA/Senior-Motor-Design-Engineer_IRC98682"
-],
-[
-"Process Engineer",
-"Vista, CA",
-"Posted 30+ Days Ago",
-"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Vista-CA/Process-Engineer_IRC98415-1"
 ]
 ]
 },
@@ -1262,6 +1206,34 @@
 ]
 },
 {
+"name": "Sensata",
+"n": 14,
+"sec": 21,
+"ok": 39,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Embedded Hardware Design Engineer",
+"Dynapower South Burlington, VT",
+"Posted 30+ Days Ago",
+"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Dynapower-South-Burlington-VT/Senior-Embedded-Hardware-Design-Engineer_IRC98499"
+],
+[
+"Senior Motor Design Engineer",
+"Vista, CA",
+"Posted 30+ Days Ago",
+"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Vista-CA/Senior-Motor-Design-Engineer_IRC98682"
+],
+[
+"Process Engineer",
+"Vista, CA",
+"Posted 30+ Days Ago",
+"https://sensata.wd1.myworkdayjobs.com/Sensata-Careers/job/Vista-CA/Process-Engineer_IRC98415-1"
+]
+]
+},
+{
 "name": "Kodiak",
 "n": 5,
 "sec": 1,
@@ -1286,34 +1258,6 @@
 "Mountain View, CA",
 "2026-11-25T16:06:28-05:00",
 "https://job-boards.greenhouse.io/kodiak/jobs/4417923009"
-]
-]
-},
-{
-"name": "Flowserve",
-"n": 27,
-"sec": 19,
-"ok": 66,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Production Planner",
-"Pasadena, Texas US",
-"Posted 9 Days Ago",
-"https://flowserve.wd1.myworkdayjobs.com/applied/job/Pasadena-Texas-US/Production-Planner_R-22211"
-],
-[
-"Mechanical Engineer",
-"Cookeville, Tennessee US",
-"Posted 6 Days Ago",
-"https://flowserve.wd1.myworkdayjobs.com/applied/job/Cookeville-Tennessee-US/Mechanical-Engineer_R-22251-1"
-],
-[
-"Rotating Equipment Project Engineer",
-"West Chicago, Illinois US",
-"Posted 4 Days Ago",
-"https://flowserve.wd1.myworkdayjobs.com/applied/job/West-Chicago-Illinois-US/Rotating-Equipment-Project-Engineer_R-22447"
 ]
 ]
 },
@@ -1514,6 +1458,34 @@
 ]
 },
 {
+"name": "Xometry",
+"n": 39,
+"sec": 1,
+"ok": 1,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Principal Product Manager, Strategic Partnerships Platform",
+"Waltham, MA",
+"2026-12-22T16:05:44-05:00",
+"https://job-boards.greenhouse.io/xometry/jobs/5334874007"
+],
+[
+"Principal Product Manager, Strategic Partnerships Platform",
+"North Bethesda, MD",
+"2026-12-22T16:05:41-05:00",
+"https://job-boards.greenhouse.io/xometry/jobs/5334847007"
+],
+[
+"Corporate Summer Law Clerk",
+"North Bethesda, MD",
+"2026-12-17T12:40:22-05:00",
+"https://job-boards.greenhouse.io/xometry/jobs/5329337007"
+]
+]
+},
+{
 "name": "Arc Boat Company",
 "n": 14,
 "sec": 1,
@@ -1570,58 +1542,30 @@
 ]
 },
 {
-"name": "Xometry",
-"n": 39,
-"sec": 1,
-"ok": 1,
+"name": "Agilent",
+"n": 18,
+"sec": 45,
+"ok": 76,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Principal Product Manager, Strategic Partnerships Platform",
-"Waltham, MA",
-"2026-12-22T16:05:44-05:00",
-"https://job-boards.greenhouse.io/xometry/jobs/5334874007"
+"Product Manager, Single Quad and TOF, LC/MS",
+"US-CA-Santa Clara",
+"Posted 9 Days Ago",
+"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Manager--Single-Quad-and-TOF--LC-MS_4040288"
 ],
 [
-"Principal Product Manager, Strategic Partnerships Platform",
-"North Bethesda, MD",
-"2026-12-22T16:05:41-05:00",
-"https://job-boards.greenhouse.io/xometry/jobs/5334847007"
+"Channel Development -  Agilent CrossLab Group",
+"US DE Wilmington (+ others)",
+"Posted 4 Days Ago",
+"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-DE-Wilmington/Channel-Development----Agilent-CrossLab-Group_4040551"
 ],
 [
-"Corporate Summer Law Clerk",
-"North Bethesda, MD",
-"2026-12-17T12:40:22-05:00",
-"https://job-boards.greenhouse.io/xometry/jobs/5329337007"
-]
-]
-},
-{
-"name": "Etched",
-"n": 20,
-"sec": 1,
-"ok": 1,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Physical Design Engineer",
-"San Jose, United States",
-"",
-"https://jobs.ashbyhq.com/etched/92862cf4-3fe6-4317-b771-8fcdf0a95758"
-],
-[
-"Hardware Validation Engineer",
-"San Jose, United States",
-"",
-"https://jobs.ashbyhq.com/etched/ccf2ae62-5490-4a59-87e8-8761f573b22a"
-],
-[
-"RTL Design Engineer ",
-"San Jose, United States",
-"",
-"https://jobs.ashbyhq.com/etched/c3ca158a-015d-413d-bd14-5470e546ed15"
+"Product Support Engineer, LC/MS",
+"US-CA-Santa Clara",
+"Posted 30+ Days Ago",
+"https://agilent.wd5.myworkdayjobs.com/Agilent_Careers/job/US-CA-Santa-Clara/Product-Support-Engineer_4039252-1"
 ]
 ]
 },
@@ -1654,30 +1598,30 @@
 ]
 },
 {
-"name": "Baxter",
-"n": 11,
-"sec": 16,
-"ok": 24,
+"name": "Etched",
+"n": 20,
+"sec": 1,
+"ok": 1,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Production Technician I, Fill (7:00am-7:00pm)",
-"Marion, North Carolina",
-"Posted 6 Days Ago",
-"https://baxter.wd1.myworkdayjobs.com/baxter/job/Marion-North-Carolina/Production-Technician-I--Fill--7-00am-7-00pm-_JR-213307-2"
+"Physical Design Engineer",
+"San Jose, United States",
+"",
+"https://jobs.ashbyhq.com/etched/92862cf4-3fe6-4317-b771-8fcdf0a95758"
 ],
 [
-"Production Associate (Night Shift)",
-"Round Lake, Illinois",
-"Posted 6 Days Ago",
-"https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Production-Associate--Night-Shift-_JR-215517-1"
+"Hardware Validation Engineer",
+"San Jose, United States",
+"",
+"https://jobs.ashbyhq.com/etched/ccf2ae62-5490-4a59-87e8-8761f573b22a"
 ],
 [
-"Lead, Contracts Development",
-"Deerfield, Illinois",
-"Posted 5 Days Ago",
-"https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Lead--Contracts-Development_JR-214884"
+"RTL Design Engineer ",
+"San Jose, United States",
+"",
+"https://jobs.ashbyhq.com/etched/c3ca158a-015d-413d-bd14-5470e546ed15"
 ]
 ]
 },
@@ -1766,34 +1710,6 @@
 ]
 },
 {
-"name": "Sunday Robotics",
-"n": 11,
-"sec": 1,
-"ok": 1,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Mechanical Engineer",
-"Redwood City, CA",
-"",
-"https://jobs.ashbyhq.com/sunday/8b0b00a8-f453-44d8-82a7-9ffac2cd220a"
-],
-[
-"Mechanical Engineer",
-"Redwood City, CA",
-"",
-"https://jobs.ashbyhq.com/sunday/9ce13c41-9349-458c-b77f-30427c9f11c3"
-],
-[
-"Senior Manufacturing Engineer",
-"Mountain View, United States",
-"",
-"https://jobs.ashbyhq.com/sunday/020ebcba-03a1-4c90-b0bd-b943519fbfd3"
-]
-]
-},
-{
 "name": "Lambda",
 "n": 14,
 "sec": 1,
@@ -1822,38 +1738,150 @@
 ]
 },
 {
-"name": "Carrier",
-"n": 59,
-"sec": 23,
-"ok": 29,
+"name": "Sunday Robotics",
+"n": 11,
+"sec": 1,
+"ok": 1,
 "err": [],
 "nerr": 0,
 "sample": [
 [
-"Field Project Engineer",
-"CAFLO: Carrier-Home Florida Remote Location, Remote City, FL, 33412 USA",
-"Posted 9 Days Ago",
-"https://carrier.wd5.myworkdayjobs.com/jobs/job/CAFLO-Carrier-Home-Florida-Remote-Location-Remote-City-FL-33412-USA/Field-Project-Engineer_30223980"
+"Senior Mechanical Engineer",
+"Redwood City, CA",
+"",
+"https://jobs.ashbyhq.com/sunday/8b0b00a8-f453-44d8-82a7-9ffac2cd220a"
 ],
 [
-"Sr. Product Manager- Partner Platforms",
-"CAWIO: Carrier-Home Wisconsin Remote Location, Remote City, WI, 53001 USA",
-"Posted 9 Days Ago",
-"https://carrier.wd5.myworkdayjobs.com/jobs/job/CAWIO-Carrier-Home-Wisconsin-Remote-Location-Remote-City-WI-53001-USA/Sr-Product-Manager--Partner-Platforms_30224269"
+"Mechanical Engineer",
+"Redwood City, CA",
+"",
+"https://jobs.ashbyhq.com/sunday/9ce13c41-9349-458c-b77f-30427c9f11c3"
 ],
 [
-"New Product Development \u2013 Sr. Refrigeration Systems Engineer",
-"CAN01: Carrier-Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
-"Posted 9 Days Ago",
-"https://carrier.wd5.myworkdayjobs.com/jobs/job/CAN01-Carrier-Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/New-Product-Development---Sr-Refrigeration-Systems-Engineer_30218136"
+"Senior Manufacturing Engineer",
+"Mountain View, United States",
+"",
+"https://jobs.ashbyhq.com/sunday/020ebcba-03a1-4c90-b0bd-b943519fbfd3"
+]
+]
+},
+{
+"name": "3M",
+"n": 115,
+"sec": 67,
+"ok": 101,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Ferrule Product Engineering Specialist \u2013 Expanded Beam Optics",
+"US Minnesota Maplewood (+ others)",
+"Posted 6 Days Ago",
+"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Ferrule-Product-Engineering-Specialist---Expanded-Beam-Optics_R01175481"
+],
+[
+"Specialist Central Project Engineer*",
+"US Minnesota Maplewood (+ others)",
+"Posted 6 Days Ago",
+"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Specialist-Central-Project-Engineer-_R01174412-1"
+],
+[
+"Tool Maker (New Ulm)*",
+"US, Minnesota, New Ulm",
+"Posted 6 Days Ago",
+"https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-New-Ulm/Tool-Maker--New-Ulm--_R01171163"
+]
+]
+},
+{
+"name": "Baxter",
+"n": 30,
+"sec": 53,
+"ok": 81,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Production Technician I, Fill (7:00am-7:00pm)",
+"Marion, North Carolina",
+"Posted 6 Days Ago",
+"https://baxter.wd1.myworkdayjobs.com/baxter/job/Marion-North-Carolina/Production-Technician-I--Fill--7-00am-7-00pm-_JR-213307-2"
+],
+[
+"Production Associate (Night Shift)",
+"Round Lake, Illinois",
+"Posted 6 Days Ago",
+"https://baxter.wd1.myworkdayjobs.com/baxter/job/Round-Lake-Illinois/Production-Associate--Night-Shift-_JR-215517-1"
+],
+[
+"Lead, Contracts Development",
+"Deerfield, Illinois",
+"Posted 5 Days Ago",
+"https://baxter.wd1.myworkdayjobs.com/baxter/job/Deerfield-Illinois/Lead--Contracts-Development_JR-214884"
+]
+]
+},
+{
+"name": "Boston Scientific",
+"n": 35,
+"sec": 36,
+"ok": 31,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Supplier Quality Engineer - SFMD",
+"Maple Grove, MN, US, 55311",
+"",
+"https://jobs.bostonscientific.com/job/Maple-Grove-Senior-Supplier-Quality-Engineer-SFMD-MN-55311/1406023900/"
+],
+[
+"Senior Supplier Quality Engineer - Direct Materials Acquisitions",
+"Arden Hills, MN, US, 55112",
+"",
+"https://jobs.bostonscientific.com/job/Arden-Hills-Senior-Supplier-Quality-Engineer-Direct-Materials-Acquisitions-MN-55112/1444656200/"
+],
+[
+"Product Manager III - 18-month Defined Term",
+"Valencia, CA, US, 91355",
+"",
+"https://jobs.bostonscientific.com/job/Valencia-Product-Manager-III-18-month-Defined-Term-CA-91355/1434606500/"
+]
+]
+},
+{
+"name": "Corning",
+"n": 54,
+"sec": 33,
+"ok": 28,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Manufacturing Equipment Engineer",
+"Phoenix, AZ, US, 85353",
+"Dec 5, 2026",
+"https://corningjobs.corning.com/job/Phoenix-Manufacturing-Equipment-Engineer-AZ-85353/1448547200/"
+],
+[
+"Production Development Lead",
+"Salt Lake City, UT, US, 84107",
+"Dec 4, 2026",
+"https://corningjobs.corning.com/job/Salt-Lake-City-Production-Development-Lead-UT-84107/1448314600/"
+],
+[
+"Production Operator",
+"Phoenix, AZ, US, 85353",
+"Dec 4, 2026",
+"https://corningjobs.corning.com/job/Phoenix-Production-Operator-AZ-85353/1456099200/"
 ]
 ]
 },
 {
 "name": "Philips",
-"n": 28,
-"sec": 42,
-"ok": 29,
+"n": 38,
+"sec": 129,
+"ok": 92,
 "err": [],
 "nerr": 0,
 "sample": [
@@ -1870,39 +1898,45 @@
 "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Reedsville-Pennsylvania-United-States/Manufacturing-Engineer_593970"
 ],
 [
-"R&D Engineer, Mechanical",
-"Latham, New York, United States",
-"Posted 30+ Days Ago",
-"https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Latham-New-York-United-States/R-D-Engineer--Mechanical_593559"
+"Systems Engineer - Ultrasound (Cambridge, MA or Bothell, WA)",
+"Bothell, Washington, United States",
+"Posted 6 Days Ago",
+"https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bothell-Washington-United-States/Systems-Engineer---Ultrasound--Cambridge--MA-or-Bothell--WA-_592311"
 ]
 ]
 },
 {
-"name": "Honeywell",
-"n": 0,
-"sec": 24,
-"ok": 0,
-"err": [
-"Bad/unreadable response from https://careers.honeywell.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))"
+"name": "Carrier",
+"n": 78,
+"sec": 73,
+"ok": 102,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Field Project Engineer",
+"CAFLO: Carrier-Home Florida Remote Location, Remote City, FL, 33412 USA",
+"Posted 9 Days Ago",
+"https://carrier.wd5.myworkdayjobs.com/jobs/job/CAFLO-Carrier-Home-Florida-Remote-Location-Remote-City-FL-33412-USA/Field-Project-Engineer_30223980"
 ],
-"nerr": 15,
-"sample": []
-},
-{
-"name": "Texas Instruments",
-"n": 0,
-"sec": 24,
-"ok": 0,
-"err": [
-"Bad/unreadable response from https://careers.ti.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions (JSONDecodeError: Expecting value: line 1 column 1 (char 0))"
+[
+"Sr. Product Manager- Partner Platforms",
+"CAWIO: Carrier-Home Wisconsin Remote Location, Remote City, WI, 53001 USA",
+"Posted 9 Days Ago",
+"https://carrier.wd5.myworkdayjobs.com/jobs/job/CAWIO-Carrier-Home-Wisconsin-Remote-Location-Remote-City-WI-53001-USA/Sr-Product-Manager--Partner-Platforms_30224269"
 ],
-"nerr": 15,
-"sample": []
+[
+"Controls Field Engineer",
+"CANCS: HVAC CS - Syracuse, 6304 Carrier Parkway, East Syracuse, NY, 13057 USA",
+"Posted 9 Days Ago",
+"https://carrier.wd5.myworkdayjobs.com/jobs/job/CANCS-HVAC-CS---Syracuse-6304-Carrier-Parkway-East-Syracuse-NY-13057-USA/Controls-Field-Engineer_30224286"
+]
+]
 },
 {
 "name": "Zoox",
 "n": 33,
-"sec": 4,
+"sec": 2,
 "ok": 1,
 "err": [],
 "nerr": 0,
@@ -1993,96 +2027,12 @@
 ]
 },
 {
-"name": "Milwaukee Tool",
-"n": 5,
-"sec": 11,
-"ok": 2,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Advanced Manufacturing Project Engineer",
-"Menomonee Falls, Wisconsin",
-"2026-12-16T00:00:00",
-"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R78308"
-],
-[
-"Sr Project Engineer - Power Tools",
-"Milwaukee, Wisconsin",
-"2026-12-16T00:00:00",
-"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R78314"
-],
-[
-"Quality Engineer",
-"West Bend, Wisconsin",
-"2026-12-10T00:00:00",
-"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R78312"
-]
-]
-},
-{
-"name": "Corning",
-"n": 54,
-"sec": 33,
-"ok": 28,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Manufacturing Equipment Engineer",
-"Phoenix, AZ, US, 85353",
-"Dec 5, 2026",
-"https://corningjobs.corning.com/job/Phoenix-Manufacturing-Equipment-Engineer-AZ-85353/1448547200/"
-],
-[
-"Production Development Lead",
-"Salt Lake City, UT, US, 84107",
-"Dec 4, 2026",
-"https://corningjobs.corning.com/job/Salt-Lake-City-Production-Development-Lead-UT-84107/1448314600/"
-],
-[
-"Production Operator",
-"Phoenix, AZ, US, 85353",
-"Dec 4, 2026",
-"https://corningjobs.corning.com/job/Phoenix-Production-Operator-AZ-85353/1456099200/"
-]
-]
-},
-{
-"name": "Boston Scientific",
-"n": 35,
-"sec": 36,
-"ok": 31,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Senior Supplier Quality Engineer - SFMD",
-"Maple Grove, MN, US, 55311",
-"",
-"https://jobs.bostonscientific.com/job/Maple-Grove-Senior-Supplier-Quality-Engineer-SFMD-MN-55311/1406023900/"
-],
-[
-"Senior Supplier Quality Engineer - Direct Materials Acquisitions",
-"Arden Hills, MN, US, 55112",
-"",
-"https://jobs.bostonscientific.com/job/Arden-Hills-Senior-Supplier-Quality-Engineer-Direct-Materials-Acquisitions-MN-55112/1444656200/"
-],
-[
-"Product Manager III - 18-month Defined Term",
-"Valencia, CA, US, 91355",
-"",
-"https://jobs.bostonscientific.com/job/Valencia-Product-Manager-III-18-month-Defined-Term-CA-91355/1434606500/"
-]
-]
-},
-{
-"name": "Eaton",
+"name": "Qualcomm",
 "n": 0,
 "sec": 1,
 "ok": 0,
 "err": [
-"HTTP 429 from https://eaton.eightfold.ai/api/pcsx/search"
+"HTTP 429 from https://careers.qualcomm.com/api/pcsx/search"
 ],
 "nerr": 1,
 "sample": []
@@ -2116,34 +2066,6 @@
 ]
 },
 {
-"name": "Trane Technologies",
-"n": 63,
-"sec": 9,
-"ok": 8,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Manufacturing Engineer - 1st Shift",
-"Columbia, South Carolina, United States of America",
-"2026-12-22",
-"https://careers.tranetechnologies.com/global/en/job/JR-19774"
-],
-[
-"Technical Engineer I",
-"Wellesley, Massachusetts, United States of America",
-"2026-12-22",
-"https://careers.tranetechnologies.com/global/en/job/JR-21742"
-],
-[
-"Technical Engineer I",
-"Wellesley, Massachusetts, United States of America",
-"2026-12-22",
-"https://careers.tranetechnologies.com/global/en/job/JR-21741"
-]
-]
-},
-{
 "name": "John Deere",
 "n": 38,
 "sec": 22,
@@ -2172,37 +2094,9 @@
 ]
 },
 {
-"name": "Qualcomm",
-"n": 51,
-"sec": 32,
-"ok": 25,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"System Integration & Test Engineer",
-"San Diego, CA, US",
-"2026-12-24",
-"https://careers.qualcomm.com/careers/job/446722980571"
-],
-[
-"Senior Systems Engineer",
-"Santa Clara, CA, US",
-"2026-12-21",
-"https://careers.qualcomm.com/careers/job/446721646681"
-],
-[
-"Digital Hardware Engineer, Senior",
-"San Diego, CA, US",
-"2026-12-21",
-"https://careers.qualcomm.com/careers/job/446721689446"
-]
-]
-},
-{
 "name": "Lam Research",
 "n": 82,
-"sec": 30,
+"sec": 31,
 "ok": 25,
 "err": [],
 "nerr": 0,
@@ -2228,9 +2122,149 @@
 ]
 },
 {
+"name": "Milwaukee Tool",
+"n": 23,
+"sec": 44,
+"ok": 1,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Material Handler (Menomonee Falls - 2nd Shift)",
+"Menomonee Falls, Wisconsin",
+"2026-12-23T00:00:00",
+"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R80153"
+],
+[
+"Associate Product Manager - Service Parts",
+"Brookfield, Wisconsin",
+"2026-12-22T00:00:00",
+"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R80385"
+],
+[
+"Sr Reliability Engineer",
+"Brookfield, Wisconsin",
+"2026-12-18T00:00:00",
+"https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R79627"
+]
+]
+},
+{
+"name": "Trane Technologies",
+"n": 63,
+"sec": 9,
+"ok": 8,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Technical Engineer I",
+"Wellesley, Massachusetts, United States of America",
+"2026-12-22",
+"https://careers.tranetechnologies.com/global/en/job/JR-21742"
+],
+[
+"Technical Engineer I",
+"Wellesley, Massachusetts, United States of America",
+"2026-12-22",
+"https://careers.tranetechnologies.com/global/en/job/JR-21741"
+],
+[
+"Manufacturing Engineer - 1st Shift",
+"Columbia, South Carolina, United States of America",
+"2026-12-22",
+"https://careers.tranetechnologies.com/global/en/job/JR-19774"
+]
+]
+},
+{
+"name": "Jacobs",
+"n": 13,
+"sec": 58,
+"ok": 10,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Process Mechanical Engineer - Federal",
+"Fort Worth, Texas, United States",
+"",
+"https://careers.jacobs.com/en_US/careers/JobDetail/Process-Mechanical-Engineer-Federal/50222"
+],
+[
+"Process Mechanical Engineering SME - Federal",
+"Fort Worth, Texas, United States",
+"",
+"https://careers.jacobs.com/en_US/careers/JobDetail/Process-Mechanical-Engineering-SME-Federal/50220"
+],
+[
+"Process-Mechanical Engineer",
+"Corvallis, Oregon, United States",
+"",
+"https://careers.jacobs.com/en_US/careers/JobDetail/Process-Mechanical-Engineer/50115"
+]
+]
+},
+{
+"name": "Siemens",
+"n": 4,
+"sec": 71,
+"ok": 10,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Industrial Engineer",
+"Broken Arrow, Oklahoma, United States of America",
+"",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/534062"
+],
+[
+"Manufacturing Test Engineer",
+"Buffalo Grove, Illinois, United States of America",
+"",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/533106"
+],
+[
+"Senior Project Engineer-LVMCC",
+"Wendell, North Carolina, United States of America",
+"",
+"https://jobs.siemens.com/en_US/externaljobs/JobDetail/532538"
+]
+]
+},
+{
+"name": "Eaton",
+"n": 54,
+"sec": 34,
+"ok": 25,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"HK FAE & Project Engineer",
+"Cleveland, OH, US",
+"2026-12-24",
+"https://eaton.eightfold.ai/careers/job/687241046116"
+],
+[
+"Lead Automation / Manufacturing Engineer",
+"Roxboro, NC, US",
+"2026-12-23",
+"https://eaton.eightfold.ai/careers/job/687237272575"
+],
+[
+"Manufacturing Engineer - CNC Programmer",
+"Cleveland, OH, US",
+"2026-12-23",
+"https://eaton.eightfold.ai/careers/job/687239086009"
+]
+]
+},
+{
 "name": "TE Connectivity",
 "n": 24,
-"sec": 29,
+"sec": 30,
 "ok": 25,
 "err": [],
 "nerr": 0,
@@ -2256,65 +2290,9 @@
 ]
 },
 {
-"name": "Jacobs",
-"n": 39,
-"sec": 57,
-"ok": 10,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Mechanical Engineer",
-"Kiryat Gat, All IL Regions, Israel",
-"",
-"https://careers.jacobs.com/en_US/careers/JobDetail/Mechanical-Engineer/47067"
-],
-[
-"Mechanical Engineer",
-"Philadelphia, Pennsylvania, United States",
-"",
-"https://careers.jacobs.com/en_US/careers/JobDetail/Mechanical-Engineer/45493"
-],
-[
-"Mechanical Engineer",
-"San Francisco, California, United States",
-"",
-"https://careers.jacobs.com/en_US/careers/JobDetail/Mechanical-Engineer/47973"
-]
-]
-},
-{
-"name": "Siemens",
-"n": 11,
-"sec": 64,
-"ok": 10,
-"err": [],
-"nerr": 0,
-"sample": [
-[
-"Mechanical Engineer",
-"Buffalo Grove, Illinois, United States of America",
-"",
-"https://jobs.siemens.com/en_US/externaljobs/JobDetail/527155"
-],
-[
-"Mechanical Order Engineer",
-"Hingham, Massachusetts, United States of America",
-"",
-"https://jobs.siemens.com/en_US/externaljobs/JobDetail/529074"
-],
-[
-"Mechanical Design Engineer- PACS",
-"Wendell, North Carolina, United States of America",
-"",
-"https://jobs.siemens.com/en_US/externaljobs/JobDetail/496977"
-]
-]
-},
-{
 "name": "Skyworks",
 "n": 55,
-"sec": 32,
+"sec": 29,
 "ok": 25,
 "err": [],
 "nerr": 0,
@@ -2340,9 +2318,404 @@
 ]
 },
 {
+"name": "X NXP",
+"n": 0,
+"sec": 44,
+"ok": 95,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Bloom Energy",
+"n": 29,
+"sec": 37,
+"ok": 77,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Principal Applications Engineer",
+"San Jose, California",
+"Posted 9 Days Ago",
+"https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Principal-Applications-Engineer_JR-20113"
+],
+[
+"Mechanical Facilities Engineer",
+"Fremont, California",
+"Posted 9 Days Ago",
+"https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/Fremont-California/Mechanical-Facilities-Engineer_JR-24520"
+],
+[
+"Power Systems Engineer",
+"San Jose, California",
+"Posted 5 Days Ago",
+"https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Power-Systems-Engineer_JR-25942"
+]
+]
+},
+{
+"name": "Texas Instruments",
+"n": 149,
+"sec": 168,
+"ok": 91,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Industrial Engineer",
+"Lehi, UT, United States",
+"2026-12-23",
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018255"
+],
+[
+"PVD/CVD Manufacturing Process Engineer (DMOS6)",
+"Dallas, TX, United States",
+"2026-12-23",
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25021038"
+],
+[
+"Digital IC Design Engineer | BCP",
+"Santa Clara, CA, United States",
+"2026-12-22",
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25009567"
+]
+]
+},
+{
+"name": "X Zimmer Biomet",
+"n": 0,
+"sec": 1,
+"ok": 1,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Honda",
+"n": 0,
+"sec": 1,
+"ok": 1,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Dematic",
+"n": 43,
+"sec": 57,
+"ok": 81,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Electro-Mechanical Technician 2",
+"Salt Lake City, UT, United States",
+"Posted 6 Days Ago",
+"https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Salt-Lake-City-UT-United-States/Electro-Mechanical-Technician-2_JR-0100468"
+],
+[
+"Electro-Mechanical Tech 4",
+"Minden, Nevada, United States",
+"Posted 6 Days Ago",
+"https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Minden-Nevada-United-States/Electro-Mechanical-Tech-4_JR-0100517-2"
+],
+[
+"Mechanical Solution Design Engineer",
+"Grand Rapids MI United States (+ others)",
+"Posted 5 Days Ago",
+"https://kiongroup.wd3.myworkdayjobs.com/KION_SCS/job/Grand-Rapids-MI-United-States/Mechanical-Solution-Design-Engineer_JR-0100255"
+]
+]
+},
+{
+"name": "Honeywell",
+"n": 32,
+"sec": 184,
+"ok": 100,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Sr Quality Engineering Manager",
+"Northford, CT, United States",
+"2026-12-24",
+"https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164528"
+],
+[
+"Senior Advanced Manufacturing Engineer",
+"Arvada, CO, United States",
+"2026-12-22",
+"https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/164389"
+],
+[
+"HSE Field Engineer II",
+"Charlotte, NC, United States",
+"2026-12-22",
+"https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163792"
+]
+]
+},
+{
+"name": "X Joby",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"Could not load https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1 (ClientConnectorError: Cannot connect to host careers-jobyaviation.icims.com:443 ssl:default [Name or service not known])"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Lennox",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"Could not load https://globalcareers-lennox.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1 (ClientConnectorError: Cannot connect to host globalcareers-lennox.icims.com:443 ssl:default [Name or service not known])"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Infineon",
+"n": 40,
+"sec": 17,
+"ok": 13,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Director Field Applications Engineering",
+"Andover, MA, US",
+"2026-12-17",
+"https://jobs.infineon.com/careers/job/563808972303011"
+],
+[
+"Graduate - Regional Account Manager Space and Defense",
+"Dallas, TX, US",
+"2026-12-17",
+"https://jobs.infineon.com/careers/job/563808972163821"
+],
+[
+"Equipment Engineering Technician",
+"Leominster, MA, US",
+"2026-12-17",
+"https://jobs.infineon.com/careers/job/563808969425131"
+]
+]
+},
+{
+"name": "X Valeo",
+"n": 16,
+"sec": 69,
+"ok": 100,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Product Technical Manager",
+"Auburn Hills, MI",
+"Posted 9 Days Ago",
+"https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Auburn-Hills-MI/Product-Technical-Manager_REQ2026084379"
+],
+[
+"Test & Validation Engineer",
+"Auburn Hills, MI",
+"Posted 30+ Days Ago",
+"https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Auburn-Hills-MI/Test---Validation-Engineer_REQ2026083243-1"
+],
+[
+"Advanced Manufacturing Engineer",
+"Seymour, IN",
+"Posted 30+ Days Ago",
+"https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Seymour-IN/Advanced-Manufacturing-Engineer_REQ2026074941"
+]
+]
+},
+{
+"name": "X Symbotic",
+"n": 16,
+"sec": 11,
+"ok": 2,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"New Grad- Quality Engineer",
+"N/A",
+"",
+"https://www.symbotic.com/careers/jobs/R8418/"
+],
+[
+"New Grad- Field Services Engineer",
+"N/A",
+"",
+"https://www.symbotic.com/careers/jobs/R8762/"
+],
+[
+"New Grad- Service Upgrade Specialist",
+"N/A",
+"",
+"https://www.symbotic.com/careers/jobs/R8733/"
+]
+]
+},
+{
+"name": "X Burns & McDonnell",
+"n": 26,
+"sec": 29,
+"ok": 25,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Process Engineer - Food & Beverage (Dallas)",
+"Dallas, TX, US",
+"2026-12-21",
+"https://burnsmcd.jobs/dallas-tx/senior-process-engineer-food-beverage-dallas/B072CB089CC94785A88E9E6CEC1F1775/job/"
+],
+[
+"Staff Mechanical Designer - Piplines (Denver)",
+"Denver, CO, US",
+"2026-12-15",
+"https://burnsmcd.jobs/denver-co/staff-mechanical-designer-piplines-denver/3B1A95B8D95D42E7ACD29C7E0A53B97D/job/"
+],
+[
+"Innovation Development Director - Upper Midwest Region (Minneapolis)",
+"Minneapolis/St Paul, MN, US",
+"2026-12-09",
+"https://burnsmcd.jobs/minneapolis-st-paul-mn/innovation-development-director-upper-midwest-region-minneapolis/CB5CF15C919B45CBA4288C1A2C730120/job/"
+]
+]
+},
+{
+"name": "X Samsung",
+"n": 98,
+"sec": 76,
+"ok": 88,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Photo Process Engineer",
+"1530 FM 973 Taylor, TX, USA",
+"Posted 9 Days Ago",
+"https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/Photo-Process-Engineer_R122064"
+],
+[
+"Sr. Product Manager (Dacor Luxury Appliances) - Plano, TX (onsite)",
+"6625 Excellence Way, Plano, TX, USA",
+"Posted 6 Days Ago",
+"https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Sr-Manager--Product-Marketing--Dacor-Luxury-Appliances-_R119758"
+],
+[
+"GCS Quality Engineer",
+"12100 Samsung Blvd, Austin, TX, USA",
+"Posted 5 Days Ago",
+"https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/GCS-Quality-Engineer_R123138"
+]
+]
+},
+{
+"name": "X SLB",
+"n": 1,
+"sec": 16,
+"ok": 2,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Professional Development",
+"N/A",
+"",
+"https://careers.slb.com/life-at-slb/professional-development"
+]
+]
+},
+{
+"name": "X Stellantis",
+"n": 5,
+"sec": 15,
+"ok": 2,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Robot Simulation Engineer",
+"N/A",
+"",
+"https://careers.stellantis.com/job/24009955/robot-simulation-engineer/"
+],
+[
+"Virtual Statistical Validation Engineer H/F",
+"N/A",
+"",
+"https://careers.stellantis.com/job/17903236/virtual-statistical-validation-engineer-h-f-casablanca-ma/"
+],
+[
+"Career Areas",
+"N/A",
+"",
+"https://careers.stellantis.com/career-areas-2/"
+]
+]
+},
+{
+"name": "X Kiewit new",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"HTTP 401 from https://kiewitcareers.kiewit.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X PACCAR new",
+"n": 0,
+"sec": 2,
+"ok": 0,
+"err": [
+"HTTP 401 from https://jobs.paccar.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Western Digital",
+"n": 10,
+"sec": 11,
+"ok": 2,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Reliability Integration Engineer, Systems Design Engineering Petaling Jaya, Malaysia",
+"N/A",
+"",
+"https://jobs.smartrecruiters.com/WesternDigital/744000166589929-reliability-integration-engineer-systems-design-engineering-?scriptId=IHLvMkybr"
+],
+[
+"Principal Process Engineer \u2014 Advanced Semiconductor Device DevelopmentUlm, Germany",
+"N/A",
+"",
+"https://jobs.smartrecruiters.com/WesternDigital/744000166125959-principal-process-engineer-advanced-semiconductor-device-development?scriptId=IHLvMkybr"
+],
+[
+"Technologist R&D Engineer \u2014 Optical Design & Computational PhotonicsUlm, Germany",
+"N/A",
+"",
+"https://jobs.smartrecruiters.com/WesternDigital/744000166125899-technologist-r-d-engineer-optical-design-computational-photonics?scriptId=IHLvMkybr"
+]
+]
+},
+{
 "name": "Emerson",
-"n": 70,
-"sec": 222,
+"n": 69,
+"sec": 220,
 "ok": 100,
 "err": [],
 "nerr": 0,
@@ -2364,6 +2737,340 @@
 "Erie, PA, United States",
 "2026-12-24",
 "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016134"
+]
+]
+},
+{
+"name": "X Qorvo new",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"HTTP 401 from https://careers.qorvo.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Black & Veatch new",
+"n": 0,
+"sec": 2,
+"ok": 0,
+"err": [
+"HTTP 401 from https://careers.bv.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Qorvo old",
+"n": 0,
+"sec": 17,
+"ok": 15,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Molex",
+"n": 13,
+"sec": 58,
+"ok": 10,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Quality Engineer",
+"N/A",
+"",
+"https://koch.avature.net/en_US/careers/JobDetail/Hudson-Wisconsin-United-States-Quality-Engineer/199568"
+],
+[
+"Validation Engineer",
+"N/A",
+"",
+"https://koch.avature.net/en_US/careers/JobDetail/Validation-Engineer/198451"
+],
+[
+"Supplier Quality Engineer",
+"N/A",
+"",
+"https://koch.avature.net/en_US/careers/JobDetail/Edenbridge-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Supplier-Quality-Engineer/196595"
+]
+]
+},
+{
+"name": "X PACCAR old",
+"n": 30,
+"sec": 36,
+"ok": 27,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"ADAS Development Engineer",
+"Denton, TX, US, 76205-7864",
+"Nov 30, 2026",
+"https://jobs.paccar.com/job/Denton-ADAS-Development-Engineer-TX-76205-7864/1461950333/"
+],
+[
+"Region Dealer Development Manager",
+"Kirkland, WA, US, 98033",
+"Dec 9, 2026",
+"https://jobs.paccar.com/job/Kirkland-Region-Dealer-Development-Manager-WA-98033/1456248433/"
+],
+[
+"Senior Advanced Manufacturing Project Engineer 1",
+"Kirkland, WA, US, 98033 +1 more\u2026",
+"Dec 9, 2026",
+"https://jobs.paccar.com/job/Kirkland-Senior-Advanced-Manufacturing-Project-Engineer-1-WA-98033/1464851333/"
+]
+]
+},
+{
+"name": "X Lear new",
+"n": 0,
+"sec": 2,
+"ok": 0,
+"err": [
+"HTTP 401 from https://jobs.lear.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Kiewit old",
+"n": 92,
+"sec": 44,
+"ok": 37,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Structural Design Engineer - Kiewit Nuclear Solutions",
+"Remote, US +4 more\u2026",
+"Dec 9, 2026",
+"https://kiewitcareers.kiewit.com/job/Remote-Senior-Structural-Design-Engineer-Kiewit-Nuclear-Solutions/1449628800/"
+],
+[
+"Nuclear Pipe Stress Engineer - Kiewit Nuclear Solutions",
+"Knoxville, TN, US +3 more\u2026",
+"Dec 9, 2026",
+"https://kiewitcareers.kiewit.com/job/Knoxville-Nuclear-Pipe-Stress-Engineer-Kiewit-Nuclear-Solutions-TN-37901/1449576300/"
+],
+[
+"I&C Design Engineer - Kiewit Nuclear Solutions - IL, KS, TN, TX",
+"Knoxville, TN, US +3 more\u2026",
+"Dec 9, 2026",
+"https://kiewitcareers.kiewit.com/job/Knoxville-I&C-Design-Engineer-Kiewit-Nuclear-Solutions-IL%2C-KS%2C-TN%2C-TX-TN-37901/1449644000/"
+]
+]
+},
+{
+"name": "X Teradyne new",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"HTTP 401 from https://jobs.teradyne.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X CNH old",
+"n": 0,
+"sec": 40,
+"ok": 15,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Whirlpool new",
+"n": 0,
+"sec": 1,
+"ok": 0,
+"err": [
+"HTTP 401 from https://jobs.whirlpool.com job search"
+],
+"nerr": 1,
+"sample": []
+},
+{
+"name": "X Black & Veatch old",
+"n": 95,
+"sec": 44,
+"ok": 33,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Senior Mechanical Engineer - Industrial Water",
+"Overland Park, KS, US +6 more\u2026",
+"Nov 30, 2026",
+"https://careers.bv.com/job/Overland-Park-Senior-Mechanical-Engineer-Industrial-Water-KS-66062/1433638233/"
+],
+[
+"Staff Mechanical Engineer - Industrial Water",
+"Overland Park, KS, US +6 more\u2026",
+"Nov 30, 2026",
+"https://careers.bv.com/job/Overland-Park-Staff-Mechanical-Engineer-Industrial-Water-KS-66062/1433635133/"
+],
+[
+"Lead Mechanical Superintendent - Simple/Combined Cycle",
+"Beech Island, SC, US +8 more\u2026",
+"Nov 30, 2026",
+"https://careers.bv.com/job/Beech-Island-Lead-Mechanical-Superintendent-SimpleCombined-Cycle-SC-29841/1461879433/"
+]
+]
+},
+{
+"name": "X First Solar",
+"n": 97,
+"sec": 99,
+"ok": 65,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Development Engineering Technician II",
+"Perrysburg, OH, United States",
+"2026-12-23",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026948"
+],
+[
+"Development Engineer II - Vapor Deposition USA",
+"Perrysburg, OH, United States",
+"2026-12-21",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026947"
+],
+[
+"Supervisor- Development Engineering USA",
+"Perrysburg, OH, United States",
+"2026-12-21",
+"https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026986"
+]
+]
+},
+{
+"name": "X CNH new",
+"n": 34,
+"sec": 33,
+"ok": 25,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Manufacturing Engineer",
+"Sioux Falls, SD, USA,",
+"2026-12-22",
+"https://join.cnh.com/job/Manufacturing-Engineer/6568-en_US"
+],
+[
+"Test Engineer III - Large Tractor & Sprayer",
+"Fargo, ND, USA,",
+"2026-12-22",
+"https://join.cnh.com/job/Test-Engineer-III-Large-Tractor-%26-Sprayer/6708-en_US"
+],
+[
+"Production Unit Supervisor",
+"Sturtevant, WI, USA, 53177",
+"2026-12-22",
+"https://join.cnh.com/job/Production-Unit-Supervisor/6778-en_US"
+]
+]
+},
+{
+"name": "X Whirlpool old",
+"n": 0,
+"sec": 23,
+"ok": 15,
+"err": [],
+"nerr": 0,
+"sample": []
+},
+{
+"name": "X Lear old",
+"n": 33,
+"sec": 41,
+"ok": 30,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Industrial Engineer TAC",
+"Tangier, MA, 90000",
+"",
+"https://jobs.lear.com/job/Tangier-Industrial-Engineer-TAC-90000/1469256633/"
+],
+[
+"Quality Engineer",
+"Auburn Hills, MI, US, 48326",
+"",
+"https://jobs.lear.com/job/Auburn-Hills-Quality-Engineer-MI-48326/1430557633/"
+],
+[
+"Corporate APQP Senior Quality Engineer",
+"Southfield, MI, US, 48033",
+"",
+"https://jobs.lear.com/job/Southfield-Corporate-APQP-Senior-Quality-Engineer-MI-48033/1450341033/"
+]
+]
+},
+{
+"name": "X onsemi",
+"n": 55,
+"sec": 140,
+"ok": 80,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Production Planning Engineer",
+"Hopewell Junction, NY, United States",
+"2026-12-22",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507310"
+],
+[
+"Principle Product Engineer, ISG Sustaining PE",
+"Nampa, ID, United States",
+"2026-12-21",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507325"
+],
+[
+"Staff Product Engineer - ISG Sustaining PE",
+"Nampa, ID, United States",
+"2026-12-21",
+"https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507326"
+]
+]
+},
+{
+"name": "X Teradyne old",
+"n": 135,
+"sec": 46,
+"ok": 39,
+"err": [],
+"nerr": 0,
+"sample": [
+[
+"Field Application Engineer (SEG, Austin)",
+"Austin, TX, US",
+"",
+"https://jobs.teradyne.com/Teradyne/job/Austin-Field-Application-Engineer-%28SEG%2C-Austin%29-TX-73301/1424199000/"
+],
+[
+"Test Cell Applications Engineer (North Reading, MA or Agoura Hills, CA)",
+"North Reading, MA, US",
+"",
+"https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Cell-Applications-Engineer-%28North-Reading%2C-MA-or-Agoura-Hills%2C-CA%29-MA/1435163900/"
+],
+[
+"Principal Simulation Engineer - Simulation (Universal Robots, Bangalore - India)",
+"Bangalore, IN",
+"",
+"https://jobs.teradyne.com/Universal-Robots/job/Bangalore-Principal-Simulation-Engineer-Simulation-%28Universal-Robots%2C-Bangalore-India%29/1444850100/"
 ]
 ]
 }

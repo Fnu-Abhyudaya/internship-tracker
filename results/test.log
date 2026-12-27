@@ -1,25 +1,49 @@
-Vernova 15
-Flex 20
-Trimble 3
-Johnson Controls 56
+121
+Micron 141
+Marvell 68
+KLA 162
+Intel 150
+Caterpillar 88
+Analog Devices 95
+Abbott 94
+Broadcom 127
+General Motors 79
+Medtronic 34
+Motorola Solutions 67
+Aptiv 16
+HP 40
+Hitachi 85
+Illumina 11
+GE Vernova 20
+Danaher 87
+GlobalFoundries 64
+Johnson Controls 61
+Magna 169
+BorgWarner 40
+ABB 78
+Alcon 21
 GE HealthCare 6
-Edwards Lifesciences 13
-Entegris 40
+Dexcom 14
+Trimble 9
+Rockwell Automation 24
+Stryker 54
+Edwards Lifesciences 26
+Jabil 134
+Flowserve 27
+Flex 46
 Lucid Motors 41
+Entegris 56
 Waymo 24
-Agilent 10
-CoreWeave 47
 Archer Aviation 17
+CoreWeave 47
 Astera Labs 38
-3M 90
-Sensata 12
 Samsara 28
 Tenstorrent 17
 Harbinger Motors 18
 Redwood Materials 16
 Apptronik 35
+Sensata 14
 Kodiak 5
-Flowserve 27
 Path Robotics 12
 Nimble Robotics 7
 Sila Nanotechnologies 18
@@ -27,67 +51,75 @@ Wing 8
 Lightmatter 19
 CelLink 9
 Peak Energy 8
+Xometry 39
 Arc Boat Company 14
 Antora Energy 16
-Xometry 39
-Etched 20
+Agilent 18
 Crusoe 25
-Baxter 11
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
+Etched 20
 Skydio 19
 1X Technologies 46
 Form Energy 72
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-Sunday Robotics 11
 Lambda 14
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-Carrier 59
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-Philips 28
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-[Honeywell] JSON error: Expecting value: line 1 column 1 (char 0)
-Honeywell 0
-[Texas Instruments] JSON error: Expecting value: line 1 column 1 (char 0)
-Texas Instruments 0
+Sunday Robotics 11
+3M 115
+Baxter 30
+Boston Scientific 35
+Corning 54
+Philips 38
+Carrier 78
 Zoox 33
 Mainspring Energy 38
 Dexterity 0
 Commonwealth Fusion Systems 58
-Milwaukee Tool 5
-Corning 54
-Boston Scientific 35
-[Eaton] HTTP 429
-Eaton 0
+[Qualcomm] HTTP 429
+Qualcomm 0
 Celestica 92
-Trane Technologies 63
 John Deere 38
-Qualcomm 51
 Lam Research 82
+Milwaukee Tool 23
+Trane Technologies 63
+Jacobs 13
+Siemens 4
+Eaton 54
 TE Connectivity 24
-Jacobs 39
-Siemens 11
 Skyworks 55
-Emerson 70
+X NXP 0
+X Bloom Energy 29
+Texas Instruments 149
+X Zimmer Biomet 0
+X Honda 0
+X Dematic 43
+Honeywell 32
+[X Joby] Error fetching https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-jobyaviation.icims.com:443 ssl:default [Name or service not known]
+X Joby 0
+[X Lennox] Error fetching https://globalcareers-lennox.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host globalcareers-lennox.icims.com:443 ssl:default [Name or service not known]
+X Lennox 0
+X Infineon 40
+X Valeo 16
+X Symbotic 16
+X Burns & McDonnell 26
+X Samsung 98
+X SLB 1
+X Stellantis 5
+X Kiewit new 0
+X PACCAR new 0
+X Western Digital 10
+Emerson 69
+X Qorvo new 0
+X Black & Veatch new 0
+X Qorvo old 0
+X Molex 13
+X PACCAR old 30
+X Lear new 0
+X Kiewit old 92
+X Teradyne new 0
+X CNH old 0
+X Whirlpool new 0
+X Black & Veatch old 95
+X First Solar 97
+X CNH new 34
+X Whirlpool old 0
+X Lear old 33
+X onsemi 55
+X Teradyne old 135
