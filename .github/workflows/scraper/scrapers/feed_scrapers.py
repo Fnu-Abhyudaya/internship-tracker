@@ -212,12 +212,19 @@ class EightfoldScraper(_FilteredScraper):
         host = f"{parsed.scheme}://{parsed.netloc}"
         jobs, seen = [], set()
         for _ in range(self.MAX_PAGES):
-            data = await self.fetch_json(
-                f'{host}/api/pcsx/search',
-                params={'domain': self.domain, 'query': '',
-                        'location': 'United States',
-                        'start': len(seen), 'sort_by': 'timestamp'},
-            )
+            params = {'domain': self.domain, 'query': '',
+                      'location': 'United States',
+                      'start': len(seen), 'sort_by': 'timestamp'}
+            data = None
+            for wait in (20, 40, 0):
+                data = await self.fetch_json(
+                    f'{host}/api/pcsx/search', params=params)
+                # 429 = "too many requests": wait a little and try again
+                if data or not wait or not self.errors or \
+                        'HTTP 429' not in self.errors[-1]:
+                    break
+                self.errors.pop()
+                await asyncio.sleep(wait)
             if not data:
                 break
             batch = (data.get('data') or {}).get('positions') or []

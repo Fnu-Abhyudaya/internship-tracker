@@ -28,7 +28,7 @@ async def main():
     c.PlaywrightScraper('X Symbotic','https://www.symbotic.com/careers/jobs/'),c.PlaywrightScraper('X SLB','https://careers.slb.com/job-listing'),c.PlaywrightScraper('X Stellantis','https://careers.stellantis.com/job-search-results/'),c.PlaywrightScraper('X Western Digital','https://careers.smartrecruiters.com/WesternDigital',job_link_pattern=r'/WesternDigital/\d+')]
     for n,h in [('Kiewit','kiewitcareers.kiewit.com'),('PACCAR','jobs.paccar.com'),('Qorvo','careers.qorvo.com'),('Black & Veatch','careers.bv.com'),('CNH','join.cnh.com'),('Lear','jobs.lear.com'),('Teradyne','jobs.teradyne.com'),('Whirlpool','jobs.whirlpool.com')]:
         X+=[c.SuccessFactorsScraper('X '+n+' old',f'https://{h}/search/'),c.SuccessFactorsApiScraper('X '+n+' new',f'https://{h}/')]
-    S+=X
+    X=[]
     print(len(S)); out,jobs=[],[]
     t=time.time(); sem=asyncio.Semaphore(8)
     await asyncio.gather(*(one(s,sem,out,jobs) for s in S))

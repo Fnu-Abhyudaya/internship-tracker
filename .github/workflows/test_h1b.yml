@@ -17,8 +17,10 @@ jobs:
       - working-directory: .github/workflows
         run: |
           python -m scraper.test_h1b > /tmp/test.log 2>&1 || true
+          sleep 60; mkdir -p output; python -m scraper.test_full > /tmp/full.log 2>&1 || true
       - run: |
-          mkdir -p results; cp /tmp/res.json /tmp/jobs.json results/ || true
+          mkdir -p results; cp /tmp/res.json /tmp/jobs.json /tmp/full.json results/ || true
           tail -c 3000 /tmp/test.log > results/test.log
+          tail -c 6000 /tmp/full.log > results/full.log
           git config user.name t; git config user.email t@users.noreply.github.com
           git add results; git commit -qm "[results]"; git push
