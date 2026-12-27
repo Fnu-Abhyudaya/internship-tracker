@@ -2,6 +2,7 @@
 
 import json
 import logging
+import re
 from typing import List
 from urllib.parse import urlparse, parse_qs
 
@@ -61,6 +62,7 @@ class WorkdayScraper(BaseScraper):
                                   site_path, keyword):
         """Search 10 pages of results, always starting at page 1."""
         results = []
+        total = 0
 
         # ALWAYS start at page 1 (offset = 0)
         for page_num in range(1, MAX_PAGES + 1):
@@ -93,6 +95,13 @@ class WorkdayScraper(BaseScraper):
                 posted_on = posting.get('postedOn', '')
                 external_path = posting.get('externalPath', '')
                 locs = posting.get('locationsText', '')
+                # Jobs in several places just say "3 Locations"; the main
+                # one is in the link: /job/Warren-Michigan/<title>_<id>
+                if re.match(r'\d+ Locations?$', locs or ''):
+                    parts = external_path.split('/')
+                    if len(parts) > 3 and parts[1] == 'job':
+                        place = re.sub(r'-+', ' ', parts[2])
+                        locs = f'{place} (+ others)'
 
                 if self.filter_internships and \
                         not matches_role_keywords(title):
@@ -122,7 +131,8 @@ class WorkdayScraper(BaseScraper):
             )
 
             # Stop if this page wasn't full (we've reached the end)
-            total = data.get('total', 0)
+            # (many sites give the total on page 1 only, then send 0)
+            total = max(total, data.get('total') or 0)
             if offset + len(postings) >= total:
                 break
             if len(postings) < PAGE_SIZE:

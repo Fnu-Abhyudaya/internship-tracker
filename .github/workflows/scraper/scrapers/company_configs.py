@@ -205,9 +205,9 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Emerson',
          'url': 'https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Honeywell',
-         'url': 'https://careers.honeywell.com/en/sites/Honeywell/jobs'},
+         'url': 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Texas Instruments',
-         'url': 'https://careers.ti.com/en/sites/CX/jobs'},
+         'url': 'https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs'},
     ]
     for cfg in oracle_configs:
         scrapers.append(OracleHCMScraper(
@@ -381,14 +381,15 @@ def get_all_scrapers() -> List[BaseScraper]:
          'pattern': r'/FolderDetail/', 'strict': True},
         # ----- Added Dec 2026 from the USCIS H-1B employer list -----
         {'company': 'Siemens',
-         'url': 'https://jobs.siemens.com/en_US/externaljobs/SearchJobs/mechanical%20engineer?folderRecordsPerPage=20&folderOffset=0',
+         'url': 'https://jobs.siemens.com/en_US/externaljobs/SearchJobs/mechanical%20engineer?folderSort=postedDate&folderSortDirection=DESC&folderRecordsPerPage=20&folderOffset=0',
          'pattern': r'/JobDetail/', 'strict': True},
         {'company': 'Jacobs',
-         'url': 'https://careers.jacobs.com/en_US/careers/SearchJobs/mechanical%20engineer?jobRecordsPerPage=20&jobOffset=0',
+         'url': 'https://careers.jacobs.com/en_US/careers/SearchJobs/mechanical%20engineer?jobRecordsPerPage=20&jobSort=postedDate&jobSortDirection=DESC&jobOffset=0',
          'pattern': r'/JobDetail/', 'strict': True},
         {'company': 'Milwaukee Tool',
          'url': 'https://www.milwaukeetool.jobs/JobSearch',
-         'pattern': r'/Job', 'strict': True},
+         'pattern': r'/Jobdetails\?', 'strict': True,
+         'next': 'a.job-listing__results-load-more'},
     ]
     for cfg in playwright_configs:
         scrapers.append(PlaywrightScraper(
