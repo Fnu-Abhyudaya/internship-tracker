@@ -8,6 +8,7 @@
   * SuccessFactorsApiScraper - newer SuccessFactors sites that load jobs
     after the page opens (Modine, Atlas Copco)
   * KnorrBremseScraper - careers.knorr-bremse.com (Bendix)
+  * LeverScraper    - Lever boards (jobs.lever.co)
   * HeadingListScraper - simple pages that list openings as plain
     headings with an "Apply" link instead of a link per job
 """
@@ -405,3 +406,29 @@ class KnorrBremseScraper(_FilteredScraper):
             return jobs
         finally:
             await context.close()
+
+
+class LeverScraper(_FilteredScraper):
+    """base_url is https://jobs.lever.co/<company>"""
+
+    async def collect(self):
+        slug = urlparse(self.base_url).path.strip('/').split('/')[0]
+        data = await self.fetch_json(
+            f'https://api.lever.co/v0/postings/{slug}',
+            params={'mode': 'json'})
+        jobs = []
+        for j in data or []:
+            loc = (j.get('categories') or {}).get('location') or ''
+            if j.get('country') == 'US' and not is_us_location(loc or 'x'):
+                loc = f'{loc}, United States'.strip(', ')
+            ts = j.get('createdAt')
+            jobs.append(JobPosting(
+                title=clean_text(j.get('text', '')),
+                company=self.company_name,
+                url=j.get('hostedUrl') or self.base_url,
+                date_posted=datetime.fromtimestamp(
+                    ts / 1000, timezone.utc
+                ).strftime('%Y-%m-%d') if ts else None,
+                location=loc or 'N/A',
+            ))
+        return jobs

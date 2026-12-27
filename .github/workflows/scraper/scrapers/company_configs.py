@@ -14,7 +14,7 @@ from .adp_scraper import ADPScraper
 from .feed_scrapers import (
     PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper,
     EightfoldScraper, DirectEmployersScraper, SuccessFactorsApiScraper,
-    KnorrBremseScraper
+    KnorrBremseScraper, LeverScraper
 )
 
 
@@ -51,6 +51,85 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://freseniusmedicalcare.wd3.myworkdayjobs.com/fme'},
         {'company': 'ProMach',
          'url': 'https://promachbuilt.wd108.myworkdayjobs.com/promach'},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Intel',
+         'url': 'https://intel.wd1.myworkdayjobs.com/External'},
+        {'company': 'General Motors',
+         'url': 'https://generalmotors.wd5.myworkdayjobs.com/Careers_GM'},
+        {'company': 'Micron',
+         'url': 'https://micron.wd1.myworkdayjobs.com/External'},
+        {'company': 'Caterpillar',
+         'url': 'https://cat.wd5.myworkdayjobs.com/CaterpillarCareers'},
+        {'company': 'Medtronic',
+         'url': 'https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers'},
+        {'company': 'Marvell',
+         'url': 'https://marvell.wd1.myworkdayjobs.com/MarvellCareers'},
+        {'company': 'KLA',
+         'url': 'https://kla.wd1.myworkdayjobs.com/Search'},
+        {'company': 'Abbott',
+         'url': 'https://abbott.wd5.myworkdayjobs.com/abbottcareers'},
+        {'company': 'Analog Devices',
+         'url': 'https://analogdevices.wd1.myworkdayjobs.com/External'},
+        {'company': 'Hitachi',
+         'url': 'https://hitachi.wd1.myworkdayjobs.com/hitachi'},
+        {'company': 'HP',
+         'url': 'https://hp.wd5.myworkdayjobs.com/ExternalCareerSite'},
+        {'company': 'Motorola Solutions',
+         'url': 'https://motorolasolutions.wd5.myworkdayjobs.com/Careers'},
+        {'company': 'Aptiv',
+         'url': 'https://aptiv.wd5.myworkdayjobs.com/APTIV_CAREERS'},
+        {'company': 'Broadcom',
+         'url': 'https://broadcom.wd1.myworkdayjobs.com/External_Career'},
+        {'company': 'Magna',
+         'url': 'https://magna.wd3.myworkdayjobs.com/Magna'},
+        {'company': 'Danaher',
+         'url': 'https://danaher.wd1.myworkdayjobs.com/DanaherJobs'},
+        {'company': 'ABB',
+         'url': 'https://abb.wd3.myworkdayjobs.com/External_Career_Page'},
+        {'company': 'GlobalFoundries',
+         'url': 'https://globalfoundries.wd1.myworkdayjobs.com/External'},
+        {'company': 'Illumina',
+         'url': 'https://illumina.wd1.myworkdayjobs.com/illumina-careers'},
+        {'company': 'GE Vernova',
+         'url': 'https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite'},
+        {'company': 'Johnson Controls',
+         'url': 'https://jci.wd5.myworkdayjobs.com/JCI'},
+        {'company': 'BorgWarner',
+         'url': 'https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers'},
+        {'company': 'Jabil',
+         'url': 'https://jabil.wd5.myworkdayjobs.com/Jabil_Careers'},
+        {'company': 'Alcon',
+         'url': 'https://alcon.wd5.myworkdayjobs.com/careers_alcon'},
+        {'company': 'Flex',
+         'url': 'https://flextronics.wd1.myworkdayjobs.com/Careers'},
+        {'company': 'Stryker',
+         'url': 'https://stryker.wd1.myworkdayjobs.com/StrykerCareers'},
+        {'company': 'GE HealthCare',
+         'url': 'https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite'},
+        {'company': 'Rockwell Automation',
+         'url': 'https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation'},
+        {'company': 'Dexcom',
+         'url': 'https://dexcom.wd1.myworkdayjobs.com/Dexcom'},
+        {'company': 'Trimble',
+         'url': 'https://trimble.wd1.myworkdayjobs.com/TrimbleCareers'},
+        {'company': 'Philips',
+         'url': 'https://philips.wd3.myworkdayjobs.com/jobs-and-careers'},
+        {'company': 'Edwards Lifesciences',
+         'url': 'https://edwards.wd5.myworkdayjobs.com/EdwardsCareers'},
+        {'company': 'Entegris',
+         'url': 'https://entegris.wd1.myworkdayjobs.com/EntegrisCareers'},
+        {'company': '3M',
+         'url': 'https://3m.wd1.myworkdayjobs.com/Search'},
+        {'company': 'Agilent',
+         'url': 'https://agilent.wd5.myworkdayjobs.com/Agilent_Careers'},
+        {'company': 'Flowserve',
+         'url': 'https://flowserve.wd1.myworkdayjobs.com/applied'},
+        {'company': 'Sensata',
+         'url': 'https://sensata.wd1.myworkdayjobs.com/Sensata-Careers'},
+        {'company': 'Baxter',
+         'url': 'https://baxter.wd1.myworkdayjobs.com/baxter'},
+        {'company': 'Carrier',
+         'url': 'https://carrier.wd5.myworkdayjobs.com/jobs'},
     ]
     for cfg in workday_configs:
         scrapers.append(WorkdayScraper(
@@ -74,6 +153,28 @@ def get_all_scrapers() -> List[BaseScraper]:
         # BlackSea Technologies' jobs are now posted by AEVEX
         {'company': 'BlackSea Technologies (AEVEX)',
          'token': 'aevexaerospace'},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Lucid Motors', 'token': 'lucidmotors'},
+        {'company': 'Waymo', 'token': 'waymo'},
+        {'company': 'CoreWeave', 'token': 'coreweave'},
+        {'company': 'Archer Aviation', 'token': 'archer56'},
+        {'company': 'Astera Labs', 'token': 'asteralabs'},
+        {'company': 'Samsara', 'token': 'samsara'},
+        {'company': 'Tenstorrent', 'token': 'tenstorrent'},
+        {'company': 'Harbinger Motors', 'token': 'harbingermotors'},
+        {'company': 'Redwood Materials', 'token': 'redwoodmaterials'},
+        {'company': 'Apptronik', 'token': 'apptronik'},
+        {'company': 'Kodiak', 'token': 'kodiak'},
+        {'company': 'Path Robotics', 'token': 'pathrobotics'},
+        {'company': 'Nimble Robotics', 'token': 'nimblerobotics'},
+        {'company': 'Sila Nanotechnologies', 'token': 'silananotechnologies'},
+        {'company': 'Wing', 'token': 'wing'},
+        {'company': 'Lightmatter', 'token': 'lightmatter'},
+        {'company': 'CelLink', 'token': 'cellink'},
+        {'company': 'Peak Energy', 'token': 'peakenergy'},
+        {'company': 'Xometry', 'token': 'xometry'},
+        {'company': 'Arc Boat Company', 'token': 'arcboatcompany'},
+        {'company': 'Antora Energy', 'token': 'antora'},
     ]
     for cfg in greenhouse_configs:
         scrapers.append(GreenhouseScraper(
@@ -100,6 +201,13 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://hcsb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Mycronic',
          'url': 'https://ehtv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Emerson',
+         'url': 'https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
+        {'company': 'Honeywell',
+         'url': 'https://careers.honeywell.com/en/sites/Honeywell/jobs'},
+        {'company': 'Texas Instruments',
+         'url': 'https://careers.ti.com/en/sites/CX/jobs'},
     ]
     for cfg in oracle_configs:
         scrapers.append(OracleHCMScraper(
@@ -122,6 +230,14 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Mariana Minerals', 'slug': 'marianaminerals'},
         {'company': 'Matic Robots', 'slug': 'Maticrobots'},
         {'company': 'Fellow Products', 'slug': 'fellowproducts'},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Crusoe', 'slug': 'crusoe'},
+        {'company': 'Etched', 'slug': 'etched'},
+        {'company': 'Skydio', 'slug': 'skydio'},
+        {'company': '1X Technologies', 'slug': '1x'},
+        {'company': 'Form Energy', 'slug': 'formenergy'},
+        {'company': 'Lambda', 'slug': 'lambda'},
+        {'company': 'Sunday Robotics', 'slug': 'sunday'},
     ]
     for cfg in ashby_configs:
         scrapers.append(AshbyScraper(
@@ -164,6 +280,13 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://careers-americas.hyundai.com/hatci/search/'},
         {'company': 'Lincoln Electric',
          'url': 'https://jobs.lincolnelectric.com/search/'},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Boston Scientific',
+         'url': 'https://jobs.bostonscientific.com/search/'},
+        {'company': 'Corning',
+         'url': 'https://corningjobs.corning.com/search/'},
+        {'company': 'Celestica',
+         'url': 'https://careers.celestica.com/search/'},
     ]
     for cfg in successfactors_configs:
         scrapers.append(SuccessFactorsScraper(
@@ -256,6 +379,16 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Omterra',
          'url': 'https://jobs.omterra.com/en_US/jobs/Jobs/?29454=1899100&29454_format=11381&29457=102156&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&folderOffset=0',
          'pattern': r'/FolderDetail/', 'strict': True},
+        # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+        {'company': 'Siemens',
+         'url': 'https://jobs.siemens.com/en_US/externaljobs/SearchJobs/mechanical%20engineer?folderRecordsPerPage=20&folderOffset=0',
+         'pattern': r'/JobDetail/', 'strict': True},
+        {'company': 'Jacobs',
+         'url': 'https://careers.jacobs.com/en_US/careers/SearchJobs/mechanical%20engineer?jobRecordsPerPage=20&jobOffset=0',
+         'pattern': r'/JobDetail/', 'strict': True},
+        {'company': 'Milwaukee Tool',
+         'url': 'https://www.milwaukeetool.jobs/JobSearch',
+         'pattern': r'/Job', 'strict': True},
     ]
     for cfg in playwright_configs:
         scrapers.append(PlaywrightScraper(
@@ -324,5 +457,34 @@ def get_all_scrapers() -> List[BaseScraper]:
         'https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a7883d06ad77017016ae5d5c083191d'))
     scrapers.append(HeadingListScraper(
         'PFC Brakes', 'https://pfcbrakes.com/careers/'))
+
+    # ----- Added Dec 2026 from the USCIS H-1B employer list -----
+    scrapers.append(LeverScraper(
+        'Zoox', 'https://jobs.lever.co/zoox'))
+    scrapers.append(LeverScraper(
+        'Mainspring Energy', 'https://jobs.lever.co/mainspringenergy'))
+    scrapers.append(LeverScraper(
+        'Dexterity', 'https://jobs.lever.co/dexterity'))
+    scrapers.append(LeverScraper(
+        'Commonwealth Fusion Systems', 'https://jobs.lever.co/cfsenergy'))
+    scrapers.append(EightfoldScraper(
+        'Qualcomm', 'https://careers.qualcomm.com/careers',
+        domain='qualcomm.com'))
+    scrapers.append(EightfoldScraper(
+        'Lam Research', 'https://careers.lamresearch.com/careers',
+        domain='lamresearch.com'))
+    scrapers.append(EightfoldScraper(
+        'John Deere', 'https://careers.deere.com/careers',
+        domain='johndeere.com'))
+    scrapers.append(EightfoldScraper(
+        'Eaton', 'https://eaton.eightfold.ai/careers',
+        domain='eaton.com'))
+    scrapers.append(PhenomScraper(
+        'Trane Technologies',
+        'https://careers.tranetechnologies.com/global/en/search-results'))
+    scrapers.append(SuccessFactorsApiScraper(
+        'TE Connectivity', 'https://careers.te.com/'))
+    scrapers.append(SuccessFactorsApiScraper(
+        'Skyworks', 'https://careers.skyworksinc.com/'))
 
     return scrapers

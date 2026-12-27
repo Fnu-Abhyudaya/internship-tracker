@@ -1,0 +1,26 @@
+name: TEMP test H1B sites
+on:
+  push:
+    branches: [test-h1b-sites]
+permissions:
+  contents: write
+jobs:
+  t:
+    if: "!contains(github.event.head_commit.message, '[results]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium
+      - working-directory: .github/workflows
+        run: |
+          (python scraper/probe.py > /tmp/probe.log 2>&1 || true) &
+          python -m scraper.test_h1b > /tmp/test.log 2>&1 || true
+          wait
+      - run: |
+          mkdir -p results; cp /tmp/res.json /tmp/jobs.json /tmp/probe.json results/ || true
+          tail -c 3000 /tmp/test.log > results/test.log; tail -c 3000 /tmp/probe.log > results/probe.log
+          git config user.name t; git config user.email t@users.noreply.github.com
+          git add results; git commit -qm "[results]"; git push
