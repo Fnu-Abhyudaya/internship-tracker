@@ -1,21 +1,4 @@
-121
-Micron 141
-Marvell 68
-KLA 162
-Intel 150
-Caterpillar 88
-Analog Devices 95
-Abbott 94
-Broadcom 127
-General Motors 79
-Medtronic 34
-Motorola Solutions 67
-Aptiv 16
-HP 40
-Hitachi 85
-Illumina 11
-GE Vernova 20
-Danaher 87
+r 87
 GlobalFoundries 64
 Johnson Controls 61
 Magna 169
@@ -29,20 +12,20 @@ Rockwell Automation 24
 Stryker 54
 Edwards Lifesciences 26
 Jabil 134
-Flowserve 27
-Flex 46
-Lucid Motors 41
 Entegris 56
+Flex 46
+Flowserve 27
+Lucid Motors 41
 Waymo 24
 Archer Aviation 17
 CoreWeave 47
 Astera Labs 38
 Samsara 28
+Sensata 14
 Tenstorrent 17
 Harbinger Motors 18
 Redwood Materials 16
 Apptronik 35
-Sensata 14
 Kodiak 5
 Path Robotics 12
 Nimble Robotics 7
@@ -51,75 +34,54 @@ Wing 8
 Lightmatter 19
 CelLink 9
 Peak Energy 8
-Xometry 39
 Arc Boat Company 14
+Xometry 39
 Antora Energy 16
 Agilent 18
 Crusoe 25
 Etched 20
 Skydio 19
+3M 115
 1X Technologies 46
 Form Energy 72
 Lambda 14
 Sunday Robotics 11
-3M 115
 Baxter 30
-Boston Scientific 35
 Corning 54
+Boston Scientific 35
 Philips 38
 Carrier 78
+[Celestica] Error fetching https://careers.celestica.com/search/?q=intern&sortColumn=referencedate&sortDirection=desc&startrow=0: 
 Zoox 33
 Mainspring Energy 38
 Dexterity 0
 Commonwealth Fusion Systems 58
 [Qualcomm] HTTP 429
-Qualcomm 0
-Celestica 92
-John Deere 38
-Lam Research 82
+[Celestica] Error fetching https://careers.celestica.com/search/?q=mechanical&sortColumn=referencedate&sortDirection=desc&startrow=0: 
 Milwaukee Tool 23
-Trane Technologies 63
 Jacobs 13
+Qualcomm 40
 Siemens 4
+[Celestica] Error fetching https://careers.celestica.com/search/?q=engineer&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+Trane Technologies 63
+Lam Research 82
+John Deere 38
 Eaton 54
 TE Connectivity 24
+[Celestica] Error fetching https://careers.celestica.com/search/?q=design&sortColumn=referencedate&sortDirection=desc&startrow=0: 
 Skyworks 55
-X NXP 0
-X Bloom Energy 29
 Texas Instruments 149
-X Zimmer Biomet 0
-X Honda 0
-X Dematic 43
 Honeywell 32
-[X Joby] Error fetching https://careers-jobyaviation.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host careers-jobyaviation.icims.com:443 ssl:default [Name or service not known]
-X Joby 0
-[X Lennox] Error fetching https://globalcareers-lennox.icims.com/jobs/search?ss=1&searchSortField=postedDate&searchSortDirection=desc&pr=1: Cannot connect to host globalcareers-lennox.icims.com:443 ssl:default [Name or service not known]
-X Lennox 0
-X Infineon 40
-X Valeo 16
-X Symbotic 16
-X Burns & McDonnell 26
-X Samsung 98
-X SLB 1
-X Stellantis 5
-X Kiewit new 0
-X PACCAR new 0
-X Western Digital 10
+[Celestica] Error fetching https://careers.celestica.com/search/?q=hardware&sortColumn=referencedate&sortDirection=desc&startrow=0: 
 Emerson 69
-X Qorvo new 0
-X Black & Veatch new 0
-X Qorvo old 0
-X Molex 13
-X PACCAR old 30
-X Lear new 0
-X Kiewit old 92
-X Teradyne new 0
-X CNH old 0
-X Whirlpool new 0
-X Black & Veatch old 95
-X First Solar 97
-X CNH new 34
-X Whirlpool old 0
-X Lear old 33
-X onsemi 55
-X Teradyne old 135
+[Celestica] Error fetching https://careers.celestica.com/search/?q=manufacturing&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=equipment&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=cell&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=quality&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=grad&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=2027&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=career&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=early&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=entry+level&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+[Celestica] Error fetching https://careers.celestica.com/search/?q=rotational&sortColumn=referencedate&sortDirection=desc&startrow=0: 
+Celestica 0
