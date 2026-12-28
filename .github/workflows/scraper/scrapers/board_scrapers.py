@@ -10,13 +10,16 @@
   * JobviteScraper    - jobs.jobvite.com
   * RecruiteeScraper  - <company>.recruitee.com
   * PinpointScraper   - <company>.pinpointhq.com
+  * ADPFeedScraper    - workforcenow.adp.com
+  * DayforceScraper   - jobs.dayforcehcm.com
+  * PaycomScraper     - paycomonline.net
 
 Each one reads the board's own job feed, so no browser is needed.
 """
 
 import json
 import re
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -280,4 +283,140 @@ class PinpointScraper(_BoardScraper):
                 j.get('title'), j.get('url'),
                 _place(loc.get('city'), loc.get('province'),
                        loc.get('country'))))
+        return jobs
+
+
+class ADPFeedScraper(_BoardScraper):
+    """ADP Workforce Now, read from its public job feed (no browser).
+    base_url is .../recruitment/recruitment.html?cid=<id>&ccId=<id>"""
+
+    MAX_JOBS = 400
+
+    async def collect(self):
+        query = parse_qs(urlparse(self.base_url).query)
+        cid, cc_id = query['cid'][0], query['ccId'][0]
+        site = 'https://workforcenow.adp.com/mascsr/default'
+        jobs, seen = [], set()
+        while len(seen) < self.MAX_JOBS:
+            data = await self.fetch_json(
+                f'{site}/careercenter/public/events/staffing/v1/'
+                'job-requisitions',
+                params={'cid': cid, 'ccId': cc_id, 'lang': 'en_US',
+                        'locale': 'en_US', '$top': 20, '$skip': len(seen)})
+            batch = [j for j in (data or {}).get('jobRequisitions') or []
+                     if j.get('itemID') not in seen]
+            if not batch:
+                break
+            for j in batch:
+                seen.add(j.get('itemID'))
+                addr = ((j.get('requisitionLocations') or [{}])[0]
+                        or {}).get('address') or {}
+                state = addr.get('countrySubdivisionLevel1') or {}
+                country = (addr.get('country') or {}).get('codeValue')
+                if _is_foreign(country):
+                    continue
+                jobs.append(self.job(
+                    j.get('requisitionTitle'),
+                    f'{site}/mdf/recruitment/recruitment.html?cid={cid}'
+                    f"&ccId={cc_id}&jobId={j.get('itemID')}&lang=en_US",
+                    _place(addr.get('cityName'), state.get('codeValue'),
+                           country), j.get('postDate')))
+            if len(seen) >= int((data.get('meta') or {}).get(
+                    'totalNumber') or 0):
+                break
+        return jobs
+
+
+class DayforceScraper(_BoardScraper):
+    """base_url is https://jobs.dayforcehcm.com/<company>/<board>"""
+
+    MAX_PAGES = 12
+
+    async def collect(self):
+        company, board = urlparse(
+            self.base_url).path.strip('/').split('/')[:2]
+        token = await self.fetch_json(f'{self.host}/api/auth/csrf')
+        if not token:
+            return []
+        jobs, seen = [], set()
+        for _ in range(self.MAX_PAGES):
+            async with self.session.post(
+                    f'{self.host}/api/geo/{company}/jobposting/search',
+                    headers={'X-CSRF-TOKEN': token.get('csrfToken', '')},
+                    json={'clientNamespace': company, 'jobBoardCode': board,
+                          'cultureCode': 'en-US', 'distanceUnit': 0,
+                          'paginationStart': len(seen)}) as resp:
+                if resp.status != 200:
+                    self.record_error(f'HTTP {resp.status} from job search')
+                    break
+                data = await resp.json(content_type=None)
+            self.record_success()
+            batch = [j for j in data.get('jobPostings') or []
+                     if j.get('jobPostingId') not in seen]
+            if not batch:
+                break
+            for j in batch:
+                seen.add(j.get('jobPostingId'))
+                locs = j.get('postingLocations') or []
+                us = [x for x in locs
+                      if not _is_foreign(x.get('isoCountryCode'))]
+                if locs and not us:
+                    continue
+                a = us[0] if us else {}
+                jobs.append(self.job(
+                    j.get('jobTitle'),
+                    f"{self.host}/en-US/{company}/{board}/jobs/"
+                    f"{j.get('jobPostingId')}",
+                    _place(a.get('cityName'), a.get('stateCode'),
+                           a.get('isoCountryCode')),
+                    j.get('postingStartTimestampUTC')))
+            if len(seen) >= int(data.get('maxCount') or 0):
+                break
+        return jobs
+
+
+class PaycomScraper(_BoardScraper):
+    """base_url is https://www.paycomonline.net/v4/ats/web.php/portal/<id>/
+    career-page"""
+
+    async def collect(self):
+        text = await self.fetch(self.base_url)
+        token = re.search(r'"sessionJWT"\s*:\s*"([^"]+)"', text or '')
+        host = re.search(
+            r'https:(?:\\?/){2}portal-applicant-tracking[\w.-]+', text or '')
+        if not token or not host:
+            if text:
+                self.record_error('Job list not found on the page '
+                                  '(site layout may have changed)')
+            return []
+        api = host.group(0).replace('\\', '')
+        portal = self.base_url.split('/portal/')[1].split('/')[0]
+        jobs, skip = [], 0
+        for _ in range(10):
+            async with self.session.post(
+                    f'{api}/api/ats/job-posting-previews/search',
+                    headers={'Authorization': token.group(1)},
+                    json={'skip': skip, 'take': 100, 'filtersForQuery': {
+                        'distanceFrom': 0, 'workEnvironments': [],
+                        'positionTypes': [], 'educationLevels': [],
+                        'categories': [], 'travelTypes': [],
+                        'shiftTypes': [], 'otherFilters': [],
+                        'keywordSearchText': '', 'location': '',
+                        'sortOption': ''}}) as resp:
+                if resp.status != 200:
+                    self.record_error(f'HTTP {resp.status} from job search')
+                    break
+                data = await resp.json(content_type=None)
+            self.record_success()
+            batch = data.get('jobPostingPreviews') or []
+            for j in batch:
+                jobs.append(self.job(
+                    j.get('jobTitle'),
+                    'https://www.paycomonline.net/v4/ats/web.php/portal/'
+                    f"{portal}/jobs/{j.get('jobId')}",
+                    clean_text(str(j.get('locations') or ''))))
+            skip += len(batch)
+            if not batch or skip >= int(
+                    data.get('jobPostingPreviewsCount') or 0):
+                break
         return jobs
