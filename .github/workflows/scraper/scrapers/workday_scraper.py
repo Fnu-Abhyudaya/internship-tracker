@@ -28,7 +28,8 @@ RETRY_WAITS = (5, 15, 30)
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
                  search_params=None, filter_internships=True,
-                 newest_first=False, read_all=False):
+                 newest_first=False, read_all=False,
+                 dash_states=False):
         super().__init__(company_name, base_url)
         # Without a search word Workday lists every job, newest first, so
         # one pass finds all new jobs with far fewer requests. Use it only
@@ -37,6 +38,8 @@ class WorkdayScraper(BaseScraper):
         # For sites that pin some jobs on top or mix the order: don't stop
         # at the first page without new jobs.
         self.read_all = read_all
+        # For sites that write places as "Milpitas-CA" or "FL-Tampa"
+        self.dash_states = dash_states
         self.search_params = search_params or {}
         self.filter_internships = filter_internships
 
@@ -126,6 +129,11 @@ class WorkdayScraper(BaseScraper):
                     if len(parts) > 3 and parts[1] == 'job':
                         place = re.sub(r'-+', ' ', parts[2])
                         locs = f'{place} (+ others)'
+
+                # "-IN" and "-DE" are left alone: on these sites they usually
+                # mean India and Germany, not Indiana and Delaware.
+                if self.dash_states and not re.search(r'-\s*(IN|DE)\s*$', locs or ''):
+                    locs = re.sub(r'-+', ' ', locs or '')
 
                 if self.filter_internships and \
                         not matches_role_keywords(title):
