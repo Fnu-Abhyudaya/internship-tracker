@@ -55,7 +55,7 @@ class Rate:
             w = s.t + s.gap - time.time()
             if w > 0: await asyncio.sleep(w)
             s.t = time.time()
-R = {k: Rate(v) for k, v in dict(gh=3, lever=2, ashby=2, sr=2, wd=3).items()}
+R = {k: Rate(v) for k, v in dict(gh=3, lever=2.5, ashby=2.5, sr=2, wd=5).items()}
 async def get(s, url, js=False, limit=900000, **kw):
     try:
         async with s.get(url, allow_redirects=True, max_redirects=8, **kw) as r:
@@ -82,7 +82,7 @@ def slugs(r):
         if y != w: v.append(y)
         for a in v:
             j = ''.join(a).lower()
-            if len(j) > 2 and j not in o: o.append(j)
+            if len(j) > 1 and j not in o: o.append(j)
             h = '-'.join(a).lower()
             if len(a) > 1 and h not in o: o.append(h)
     return o[:8]
@@ -143,7 +143,9 @@ async def site(s, r, sl):
             st2, t2, u2 = await get(s, x)
             if st2 == 200 and t2: pages.append(u2); add(t2, u2)
         ev2 = ev
-        res.update(domain=urlparse(u).netloc, guess=d, title=re.sub(r'\s+', ' ', html.unescape(ti.group(1)))[:120] if ti else '', ev=ev2, pages=pages[:8], ats=found, plain_has=[w for w in r['core'].split()[:3] if w.lower() in plain.lower()])
+        new = dict(domain=urlparse(u).netloc, guess=d, title=re.sub(r'\s+', ' ', html.unescape(ti.group(1)))[:120] if ti else '', ev=ev2, pages=pages[:8], ats=found, plain_has=[w for w in r['core'].split()[:3] if w.lower() in plain.lower()])
+        sc = 3*bool(found) + 2*ev2[0] + ev2[1] + bool([p for p in pages if '!' not in p])
+        if sc > res.get('sc', -1): res.update(new, sc=sc)
         if found or ev[0]: break
     return res
 async def boards(s, r, sl):
@@ -169,7 +171,7 @@ async def boards(s, r, sl):
         st, d, _ = await get(s, f'https://api.smartrecruiters.com/v1/companies/{x}/postings?limit=20&country=us', js=True)
         if st == 200 and d and d.get('totalFound'):
             J = d['content']; f.append(['smartrecruiters', x, d['totalFound'], (J[0].get('company') or {}).get('name'), locs((j.get('location') or {}).get('fullLocation') for j in J), [j.get('name') for j in J[:4]]])
-    if r['ap'] >= 5:
+    if r['ap'] >= (5 if r['naics'] in ('31','23','22','21','48','42','55') else 20):
         for x in js[:2]:
             for wd in ('wd1', 'wd5', 'wd3', 'wd12', 'wd501', 'wd503', 'wd108'):
                 await R['wd']()
@@ -186,8 +188,8 @@ async def one(r, sem, s, o):
         o.append(dict(core=r['core'], site=a, boards=b))
         if len(o) % 50 == 0: print(len(o), '/', len(rows), int(time.time()-T0), flush=True)
 async def main():
-    o = []; sem = asyncio.Semaphore(50)
-    async with aiohttp.ClientSession(headers=UA, timeout=aiohttp.ClientTimeout(total=20, sock_connect=8), connector=aiohttp.TCPConnector(limit=120, ssl=False, ttl_dns_cache=600), max_line_size=32768, max_field_size=65536) as s:
+    o = []; sem = asyncio.Semaphore(90)
+    async with aiohttp.ClientSession(headers=UA, timeout=aiohttp.ClientTimeout(total=20, sock_connect=8), connector=aiohttp.TCPConnector(limit=200, ssl=False, ttl_dns_cache=600), max_line_size=32768, max_field_size=65536) as s:
         await asyncio.gather(*(one(r, sem, s, o) for r in rows))
     json.dump(o, open(out, 'w'))
     print('done', len(o), int(time.time()-T0))

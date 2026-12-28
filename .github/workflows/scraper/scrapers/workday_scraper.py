@@ -16,6 +16,7 @@ from ..utils.keywords import (
 logger = logging.getLogger(__name__)
 
 MAX_PAGES = 10
+MAX_PAGES_NEWEST = 40
 PAGE_SIZE = 20  # Workday's default
 
 # All Workday sites share one limit, or Workday starts refusing requests
@@ -26,8 +27,13 @@ RETRY_WAITS = (5, 15, 30)
 
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
-                 search_params=None, filter_internships=True):
+                 search_params=None, filter_internships=True,
+                 newest_first=False):
         super().__init__(company_name, base_url)
+        # Without a search word Workday lists every job, newest first, so
+        # one pass finds all new jobs with far fewer requests. Use it only
+        # for sites checked to sort that way.
+        self.newest_first = newest_first
         self.search_params = search_params or {}
         self.filter_internships = filter_internships
 
@@ -76,7 +82,8 @@ class WorkdayScraper(BaseScraper):
         total = 0
 
         # ALWAYS start at page 1 (offset = 0)
-        for page_num in range(1, MAX_PAGES + 1):
+        max_pages = MAX_PAGES_NEWEST if self.newest_first else MAX_PAGES
+        for page_num in range(1, max_pages + 1):
             offset = (page_num - 1) * PAGE_SIZE
 
             # Workday returns by posting date DESC by default
@@ -101,11 +108,14 @@ class WorkdayScraper(BaseScraper):
                 break
 
             page_added = 0
+            page_recent = 0
             for posting in postings:
                 title = posting.get('title', '')
                 posted_on = posting.get('postedOn', '')
                 external_path = posting.get('externalPath', '')
                 locs = posting.get('locationsText', '')
+                recent = is_within_last_24_hours(posted_on)
+                page_recent += recent
                 # Jobs in several places just say "3 Locations"; the main
                 # one is in the link: /job/Warren-Michigan/<title>_<id>
                 if re.match(r'\d+ Locations?$', locs or ''):
@@ -117,7 +127,7 @@ class WorkdayScraper(BaseScraper):
                 if self.filter_internships and \
                         not matches_role_keywords(title):
                     continue
-                if not is_within_last_24_hours(posted_on):
+                if not recent:
                     continue
                 if not is_us_location(locs):
                     continue
@@ -148,6 +158,8 @@ class WorkdayScraper(BaseScraper):
                 break
             if len(postings) < PAGE_SIZE:
                 break
+            if self.newest_first and not page_recent:
+                break
 
         return results
 
@@ -167,7 +179,8 @@ class WorkdayScraper(BaseScraper):
                 f"{host}/wday/cxs/{tenant}/{site_path}/jobs"
             )
 
-            for keyword in SEARCH_KEYWORDS:
+            for keyword in (
+                    [''] if self.newest_first else SEARCH_KEYWORDS):
                 kw_results = await self._search_one_keyword(
                     api_url, host, site_path, keyword
                 )
