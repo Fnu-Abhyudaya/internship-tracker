@@ -1,7 +1,9 @@
 """Scraper for Workday-based career pages."""
 
+import asyncio
 import json
 import logging
+import re
 from typing import List
 from urllib.parse import urlparse, parse_qs
 
@@ -16,6 +18,11 @@ logger = logging.getLogger(__name__)
 MAX_PAGES = 10
 PAGE_SIZE = 20  # Workday's default
 
+# All Workday sites share one limit, or Workday starts refusing requests
+# (HTTP 429). Refused requests are tried again after these waits (seconds).
+_workday_slots = asyncio.Semaphore(4)
+RETRY_WAITS = (5, 15, 30)
+
 
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
@@ -25,28 +32,33 @@ class WorkdayScraper(BaseScraper):
         self.filter_internships = filter_internships
 
     async def _post_search(self, api_url, payload):
-        import aiohttp
         await self.create_session()
+        headers = dict(self.headers)
+        headers['Content-Type'] = 'application/json'
+        headers['Accept'] = 'application/json'
         try:
-            headers = dict(self.headers)
-            headers['Content-Type'] = 'application/json'
-            headers['Accept'] = 'application/json'
-            async with self.session.post(
-                api_url, json=payload, headers=headers,
-                allow_redirects=True
-            ) as response:
-                if response.status == 200:
-                    data = await response.json(content_type=None)
-                    self.record_success()
-                    return data
-                logger.warning(
-                    f"[{self.company_name}] "
-                    f"POST {api_url} returned {response.status}"
-                )
-                self.record_error(
-                    f"HTTP {response.status} from Workday search API "
-                    f"({api_url})"
-                )
+            for wait in (*RETRY_WAITS, None):
+                async with _workday_slots:
+                    async with self.session.post(
+                        api_url, json=payload, headers=headers,
+                        allow_redirects=True
+                    ) as response:
+                        status = response.status
+                        if status == 200:
+                            data = await response.json(content_type=None)
+                            self.record_success()
+                            return data
+                if status != 429 or wait is None:
+                    break
+                await asyncio.sleep(wait)
+            logger.warning(
+                f"[{self.company_name}] "
+                f"POST {api_url} returned {status}"
+            )
+            self.record_error(
+                f"HTTP {status} from Workday search API "
+                f"({api_url})"
+            )
         except Exception as e:
             logger.error(
                 f"[{self.company_name}] POST error: {e}"
@@ -61,6 +73,7 @@ class WorkdayScraper(BaseScraper):
                                   site_path, keyword):
         """Search 10 pages of results, always starting at page 1."""
         results = []
+        total = 0
 
         # ALWAYS start at page 1 (offset = 0)
         for page_num in range(1, MAX_PAGES + 1):
@@ -93,6 +106,13 @@ class WorkdayScraper(BaseScraper):
                 posted_on = posting.get('postedOn', '')
                 external_path = posting.get('externalPath', '')
                 locs = posting.get('locationsText', '')
+                # Jobs in several places just say "3 Locations"; the main
+                # one is in the link: /job/Warren-Michigan/<title>_<id>
+                if re.match(r'\d+ Locations?$', locs or ''):
+                    parts = external_path.split('/')
+                    if len(parts) > 3 and parts[1] == 'job':
+                        place = re.sub(r'-+', ' ', parts[2])
+                        locs = f'{place} (+ others)'
 
                 if self.filter_internships and \
                         not matches_role_keywords(title):
@@ -122,7 +142,8 @@ class WorkdayScraper(BaseScraper):
             )
 
             # Stop if this page wasn't full (we've reached the end)
-            total = data.get('total', 0)
+            # (many sites give the total on page 1 only, then send 0)
+            total = max(total, data.get('total') or 0)
             if offset + len(postings) >= total:
                 break
             if len(postings) < PAGE_SIZE:

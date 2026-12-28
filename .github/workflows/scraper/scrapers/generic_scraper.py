@@ -16,7 +16,7 @@ from ..utils.keywords import matches_role_keywords, is_us_location
 
 logger = logging.getLogger(__name__)
 
-MAX_JOBS_ASHBY = 200
+MAX_JOBS_ASHBY = 1000
 
 
 class GenericHTMLScraper(BaseScraper):
@@ -247,6 +247,13 @@ class AshbyScraper(BaseScraper):
                 job_id = job.get('id', '')
                 published = job.get('publishedDate', '')
                 location = job.get('location', '')
+                # Some boards list only the office ("San Jose"), so use
+                # the address country to recognise US jobs
+                country = ((job.get('address') or {}).get(
+                    'postalAddress') or {}).get('addressCountry') or ''
+                if country and not is_us_location(location) and \
+                        is_us_location(country):
+                    location = f'{location}, United States'
 
                 if self.filter_internships and \
                         not matches_role_keywords(title):

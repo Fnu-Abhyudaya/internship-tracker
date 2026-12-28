@@ -1,5 +1,7 @@
 """Keyword and location matching for filtering job postings."""
 
+import re
+
 # ===== ROLES TO INCLUDE =====
 ROLE_KEYWORDS = [
     'mechanical engineer', 'mechanical engineering', 
@@ -195,9 +197,23 @@ def matches_role_keywords(title: str) -> bool:
     return False
 
 
+# Addresses that end in another country. Without this, words such as
+# "de" in "Villa de Garcia, Mexico" pass for a state code (Delaware).
+FOREIGN_ENDING = re.compile(
+    r'(?<!new )\b(mexico|canada|germany|india|singapore|spain|israel|china|'
+    r'japan|malaysia|brazil|france|italy|poland|ireland|united kingdom|'
+    r'netherlands|belgium|switzerland|austria|czech republic|hungary|'
+    r'romania|thailand|vietnam|philippines|indonesia|taiwan|korea|'
+    r'australia|costa rica|colombia|argentina|chile|turkey|sweden)\W*$')
+
+
 def is_us_location(location: str) -> bool:
     if not location or location.lower() == 'n/a':
         return True
+
+    if FOREIGN_ENDING.search(location.lower()) and not re.search(
+            r'united states|\busa\b', location.lower()):
+        return False
 
     lower = ' ' + location.lower() + ' '
 
