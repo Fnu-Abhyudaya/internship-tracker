@@ -17,6 +17,8 @@ from .feed_scrapers import (
     KnorrBremseScraper, LeverScraper, SmartRecruitersScraper,
     StellantisScraper, KochScraper
 )
+from . import board_scrapers
+from .h1b_employers import ALL_TABLES as H1B_TABLES
 
 
 def get_all_scrapers() -> List[BaseScraper]:
@@ -536,5 +538,13 @@ def get_all_scrapers() -> List[BaseScraper]:
         'https://koch.avature.net/en_US/careers/SearchJobs/?732=6322'
         '&listFilterMode=1&jobRecordsPerPage=20'
         '&jobSort=postedDate&jobSortDirection=DESC'))
+
+    # ===== USCIS H-1B EMPLOYER FILE (see h1b_employers.py) =====
+    for class_name, table in H1B_TABLES.items():
+        scraper_class = globals().get(class_name) or getattr(
+            board_scrapers, class_name)
+        for company, url, *extra in table:
+            scrapers.append(scraper_class(
+                company, url, **(extra[0] if extra else {})))
 
     return scrapers
