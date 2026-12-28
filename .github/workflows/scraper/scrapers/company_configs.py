@@ -14,7 +14,8 @@ from .adp_scraper import ADPScraper
 from .feed_scrapers import (
     PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper,
     EightfoldScraper, DirectEmployersScraper, SuccessFactorsApiScraper,
-    KnorrBremseScraper, LeverScraper
+    KnorrBremseScraper, LeverScraper, SmartRecruitersScraper,
+    StellantisScraper, KochScraper
 )
 
 
@@ -130,6 +131,14 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://baxter.wd1.myworkdayjobs.com/baxter'},
         {'company': 'Carrier',
          'url': 'https://carrier.wd5.myworkdayjobs.com/jobs'},
+        {'company': 'Samsung',
+         'url': 'https://sec.wd3.myworkdayjobs.com/Samsung_Careers'},
+        {'company': 'Dematic',
+         'url': 'https://kiongroup.wd3.myworkdayjobs.com/KION_SCS'},
+        {'company': 'Valeo',
+         'url': 'https://valeo.wd3.myworkdayjobs.com/valeo_jobs'},
+        {'company': 'Bloom Energy',
+         'url': 'https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers'},
     ]
     for cfg in workday_configs:
         scrapers.append(WorkdayScraper(
@@ -208,6 +217,10 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
         {'company': 'Texas Instruments',
          'url': 'https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs'},
+        {'company': 'onsemi',
+         'url': 'https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs'},
+        {'company': 'First Solar',
+         'url': 'https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs'},
     ]
     for cfg in oracle_configs:
         scrapers.append(OracleHCMScraper(
@@ -287,11 +300,27 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://corningjobs.corning.com/search/'},
         {'company': 'Celestica',
          'url': 'https://careers.celestica.com/search/'},
+        {'company': 'Kiewit',
+         'url': 'https://kiewitcareers.kiewit.com/search/',
+         'us_code_only': True},
+        {'company': 'PACCAR',
+         'url': 'https://jobs.paccar.com/search/',
+         'us_code_only': True},
+        {'company': 'Black & Veatch',
+         'url': 'https://careers.bv.com/search/',
+         'us_code_only': True},
+        {'company': 'Lear',
+         'url': 'https://jobs.lear.com/search/',
+         'us_code_only': True},
+        {'company': 'Teradyne',
+         'url': 'https://jobs.teradyne.com/search/',
+         'us_code_only': True},
     ]
     for cfg in successfactors_configs:
         scrapers.append(SuccessFactorsScraper(
             company_name=cfg['company'],
             base_url=cfg['url'],
+            us_code_only=cfg.get('us_code_only', False),
         ))
 
     # ===== PLAYWRIGHT (for JS-rendered sites) =====
@@ -390,6 +419,9 @@ def get_all_scrapers() -> List[BaseScraper]:
          'url': 'https://www.milwaukeetool.jobs/JobSearch',
          'pattern': r'/Jobdetails\?', 'strict': True,
          'next': 'a.job-listing__results-load-more'},
+        {'company': 'Symbotic',
+         'url': 'https://www.symbotic.com/careers/jobs/',
+         'pattern': r'/careers/jobs/R\d+', 'strict': True},
     ]
     for cfg in playwright_configs:
         scrapers.append(PlaywrightScraper(
@@ -487,5 +519,22 @@ def get_all_scrapers() -> List[BaseScraper]:
         'TE Connectivity', 'https://careers.te.com/'))
     scrapers.append(SuccessFactorsApiScraper(
         'Skyworks', 'https://careers.skyworksinc.com/'))
+    scrapers.append(SuccessFactorsApiScraper(
+        'CNH Industrial', 'https://join.cnh.com/'))
+    scrapers.append(EightfoldScraper(
+        'Infineon', 'https://jobs.infineon.com/careers',
+        domain='infineon.com'))
+    scrapers.append(DirectEmployersScraper(
+        'Burns & McDonnell', 'https://burnsmcd.jobs/'))
+    scrapers.append(SmartRecruitersScraper(
+        'Western Digital',
+        'https://careers.smartrecruiters.com/WesternDigital'))
+    scrapers.append(StellantisScraper(
+        'Stellantis', 'https://careers.stellantis.com/job-search-results/'))
+    scrapers.append(KochScraper(
+        'Molex',
+        'https://koch.avature.net/en_US/careers/SearchJobs/?732=6322'
+        '&listFilterMode=1&jobRecordsPerPage=20'
+        '&jobSort=postedDate&jobSortDirection=DESC'))
 
     return scrapers
