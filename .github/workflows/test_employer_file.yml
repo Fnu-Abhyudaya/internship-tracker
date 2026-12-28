@@ -1,0 +1,54 @@
+name: TEMP test employer file
+on:
+  push:
+    branches: [test-employer-file]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          . probe/run.env
+          echo "shards=$(python3 -c "import json;print(json.dumps(list(range($SHARDS))))")" >> "$GITHUB_OUTPUT"
+  probe:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          . probe/run.env
+          if [ "$BROWSER" = "1" ]; then python -m playwright install --with-deps chromium; fi
+      - run: |
+          . probe/run.env
+          mkdir -p res
+          SHARD=${{ matrix.shard }} NSH=$SHARDS bash -c "$CMD" 2>&1 | tee res/log_${{ matrix.shard }}.txt | tail -200
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'res-${{ matrix.shard }}', path: res/}
+  gather:
+    needs: probe
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: res-*, merge-multiple: true, path: tmpres}
+      - run: |
+          . probe/run.env
+          mkdir -p results/$NAME; cp -r tmpres/. results/$NAME/; gzip -f results/$NAME/*
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add results; git commit -m "results $NAME [skip ci]"; git pull --rebase; git push
