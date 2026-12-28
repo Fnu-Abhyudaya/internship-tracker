@@ -16,8 +16,10 @@
 Each one reads the board's own job feed, so no browser is needed.
 """
 
+import asyncio
 import json
 import re
+import time
 from urllib.parse import parse_qs, urlparse
 
 from bs4 import BeautifulSoup
@@ -44,7 +46,45 @@ def _is_foreign(country):
     return bool(country) and country not in US_NAMES
 
 
+# Seconds between two requests to an address that many companies share.
+# Going faster gets refused with HTTP 429 (too many requests).
+SHARED_HOST_GAP = {
+    'recruiting.paylocity.com': 1.5,
+    'apply.workable.com': 1.5,
+}
+_next_slot = {}
+
+
+async def _wait_for_slot(url):
+    host = urlparse(url).netloc
+    gap = SHARED_HOST_GAP.get(host)
+    if gap:
+        now = time.monotonic()
+        slot = max(now, _next_slot.get(host, 0))
+        _next_slot[host] = slot + gap
+        await asyncio.sleep(slot - now)
+
+
 class _BoardScraper(_FilteredScraper):
+    RETRY_WAITS = (20, 60, None)
+
+    async def _patient(self, load, url, params):
+        """Load an address; when refused with HTTP 429, wait and retry."""
+        for wait in self.RETRY_WAITS:
+            await _wait_for_slot(url)
+            data = await load(url, params=params)
+            if data is not None or wait is None or not self.errors or \
+                    'HTTP 429' not in self.errors[-1]:
+                return data
+            self.errors.pop()
+            await asyncio.sleep(wait)
+
+    async def fetch(self, url, params=None):
+        return await self._patient(super().fetch, url, params)
+
+    async def fetch_json(self, url, params=None):
+        return await self._patient(super().fetch_json, url, params)
+
     @property
     def host(self):
         p = urlparse(self.base_url)
