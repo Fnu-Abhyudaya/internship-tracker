@@ -28,12 +28,15 @@ RETRY_WAITS = (5, 15, 30)
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
                  search_params=None, filter_internships=True,
-                 newest_first=False):
+                 newest_first=False, read_all=False):
         super().__init__(company_name, base_url)
         # Without a search word Workday lists every job, newest first, so
         # one pass finds all new jobs with far fewer requests. Use it only
         # for sites checked to sort that way.
-        self.newest_first = newest_first
+        self.newest_first = newest_first or read_all
+        # For sites that pin some jobs on top or mix the order: don't stop
+        # at the first page without new jobs.
+        self.read_all = read_all
         self.search_params = search_params or {}
         self.filter_internships = filter_internships
 
@@ -158,7 +161,8 @@ class WorkdayScraper(BaseScraper):
                 break
             if len(postings) < PAGE_SIZE:
                 break
-            if self.newest_first and not page_recent:
+            if self.newest_first and not self.read_all \
+                    and not page_recent:
                 break
 
         return results
