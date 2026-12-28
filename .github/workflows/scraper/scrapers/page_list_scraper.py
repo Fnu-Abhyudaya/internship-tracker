@@ -29,6 +29,12 @@ NOT_A_TITLE = re.compile(
     r"applying|hiring|looking|cookies?|about|contact|learn|read|view|"
     r"submit|download|reports? to|must|will)\b", re.IGNORECASE)
 
+# A section heading rather than one opening.
+SECTION_HEADING = re.compile(
+    r'^((corporate|college|construction|summer|jag|our) )?(internships?|co-?ops?)'
+    r'( ?[&/+] ?(internships?|co-?ops?))?( programs?| opportunities)?$|'
+    r'^\w+s \d+$|\w{4,}\.$|\b(spotlight|jobs)\b', re.IGNORECASE)
+
 
 class PageListScraper(BaseScraper):
     """Reads job titles straight off a page that has no page per job."""
@@ -72,7 +78,8 @@ class PageListScraper(BaseScraper):
                            clean_text(text or ''), flags=re.IGNORECASE)
             title = title.strip(' :+-–—•')
             if not 5 <= len(title) <= 90 or not ROLE_WORDS.search(title) \
-                    or NOT_A_TITLE.search(title):
+                    or NOT_A_TITLE.search(title) \
+                    or SECTION_HEADING.search(title):
                 continue
             if self.filter_internships and not matches_role_keywords(title):
                 continue

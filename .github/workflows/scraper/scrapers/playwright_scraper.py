@@ -105,6 +105,41 @@ GENERIC_LINK_TEXT = {
 }
 
 
+# More button texts, only treated as such on card pages (card_titles)
+CARD_BUTTON_TEXT = GENERIC_LINK_TEXT | {
+    'view role', 'see role', 'more details', 'view job description',
+    'job description', 'view description', 'view opening', 'view full job',
+    'read more about this job', 'click here to read more', 'learn more here',
+    'click here', 'find out more', 'explore role', 'full description',
+    'see job', 'open', 'apply today', 'apply online', 'view posting',
+    'apply for this job', 'apply for this position', 'view & apply',
+}
+
+
+def _card_title(link) -> str:
+    """Title of a job card: its heading, else the first line of text."""
+    head = link.find(['h2', 'h3', 'h4', 'h5', 'h6'])
+    for source in ([head] if head else []) + [link]:
+        for line in source.stripped_strings:
+            line = clean_text(line)
+            if len(line) > 4 and re.search('[a-z]{3}', line, re.IGNORECASE) \
+                    and line.lower().strip(' >→›»↗.') \
+                    not in CARD_BUTTON_TEXT:
+                return line
+    # The link is only a button: use the heading of the card around it
+    for depth, box in enumerate(link.parents):
+        if depth > 5:
+            break
+        heads = box.find_all(['h2', 'h3', 'h4', 'h5', 'h6'])
+        if heads:
+            # Two or more headings: we've left the card, unless the
+            # extra ones are just its smaller sub-headings
+            same = [h for h in heads if h.name == heads[0].name]
+            return clean_text(heads[0].get_text(' ')) \
+                if len(same) == 1 else ''
+    return ''
+
+
 def _title_from_slug(href: str) -> str:
     """Turn '/acme/51937-mechanical-engineering-intern' into a title."""
     last = href.split('?')[0].rstrip('/').split('/')[-1]
@@ -122,8 +157,12 @@ class PlaywrightScraper(BaseScraper):
                  pattern_only=False,
                  next_button=None,
                  filter_internships=True,
-                 wait_seconds=4):
+                 wait_seconds=4,
+                 card_titles=False):
         super().__init__(company_name, base_url)
+        # True = job links are whole cards or "view role" buttons, so the
+        # title has to be picked out of the card
+        self.card_titles = card_titles
         self.wait_selector = wait_selector
         self.job_link_pattern = job_link_pattern
         # True = ignore every link that doesn't match job_link_pattern
@@ -337,6 +376,8 @@ class PlaywrightScraper(BaseScraper):
                     title = clean_text(head.get_text())
             if title.lower().strip(' >→›»') in GENERIC_LINK_TEXT:
                 title = ''
+            if self.card_titles:
+                title = _card_title(link)
             parent = link.find_parent(
                 ['div', 'li', 'article', 'tr']
             )
