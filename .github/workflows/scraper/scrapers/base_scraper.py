@@ -1,13 +1,29 @@
 import logging
 import asyncio
+import re
+import time
 from abc import ABC, abstractmethod
 from dataclasses import dataclass, field
 from typing import List, Optional
 from datetime import datetime
+from urllib.parse import urlparse
 
 import aiohttp
 
 logger = logging.getLogger(__name__)
+
+# Job boards shared by hundreds of companies, with the seconds to leave
+# between two requests to them. Going faster gets refused: most answer
+# HTTP 429 (too many requests), ADP answers HTTP 500.
+SHARED_HOST_GAP = {
+    'boards-api.greenhouse.io': 0.7,
+    'recruiting.paylocity.com': 1.5,
+    'workforcenow.adp.com': 1.2,
+    'apply.workable.com': 1.5,
+}
+# A refused request to one of them is tried again after these waits (seconds)
+SHARED_HOST_RETRY_WAITS = (20, 60)
+_next_slot = {}
 
 
 @dataclass
@@ -86,8 +102,35 @@ class BaseScraper(ABC):
             await self.session.close()
             self.session = None
 
+    async def _paced(self, load, url, params):
+        """Load an address. On shared job boards, wait for a free slot
+        first, and try again when the board refuses the request."""
+        host = urlparse(url).netloc
+        gap = SHARED_HOST_GAP.get(host)
+        if not gap:
+            return await load(url, params)
+        for wait in (*SHARED_HOST_RETRY_WAITS, None):
+            now = time.monotonic()
+            slot = max(now, _next_slot.get(host, 0))
+            _next_slot[host] = slot + gap
+            await asyncio.sleep(slot - now)
+            data = await load(url, params)
+            if data is not None or wait is None or not self.errors or \
+                    not re.search(r'HTTP (429|500)', self.errors[-1]):
+                return data
+            self.errors.pop()
+            await asyncio.sleep(wait)
+
     async def fetch(self, url: str,
                     params: dict = None) -> Optional[str]:
+        return await self._paced(self._fetch_text, url, params)
+
+    async def fetch_json(self, url: str,
+                         params: dict = None) -> Optional[dict]:
+        return await self._paced(self._fetch_json, url, params)
+
+    async def _fetch_text(self, url: str,
+                          params: dict = None) -> Optional[str]:
         try:
             await self.create_session()
             await asyncio.sleep(self.rate_limit)
@@ -116,8 +159,8 @@ class BaseScraper(ABC):
             )
             return None
 
-    async def fetch_json(self, url: str,
-                         params: dict = None) -> Optional[dict]:
+    async def _fetch_json(self, url: str,
+                          params: dict = None) -> Optional[dict]:
         try:
             await self.create_session()
             await asyncio.sleep(self.rate_limit)

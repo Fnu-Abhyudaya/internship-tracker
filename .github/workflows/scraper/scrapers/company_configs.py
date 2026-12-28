@@ -1,5 +1,6 @@
 """Configuration for all company career page scrapers."""
 
+import random
 from typing import List
 from .base_scraper import BaseScraper
 from .workday_scraper import WorkdayScraper
@@ -540,11 +541,15 @@ def get_all_scrapers() -> List[BaseScraper]:
         '&jobSort=postedDate&jobSortDirection=DESC'))
 
     # ===== USCIS H-1B EMPLOYER FILE (see h1b_employers.py) =====
+    employers = []
     for class_name, table in H1B_TABLES.items():
         scraper_class = globals().get(class_name) or getattr(
             board_scrapers, class_name)
         for company, url, *extra in table:
-            scrapers.append(scraper_class(
+            employers.append(scraper_class(
                 company, url, **(extra[0] if extra else {})))
+    # Mix the job boards, so that no single one gets all its requests at once
+    random.Random(1).shuffle(employers)
+    scrapers.extend(employers)
 
     return scrapers
