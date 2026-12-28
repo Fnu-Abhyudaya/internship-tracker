@@ -41,7 +41,7 @@ RECIPIENT_EMAIL = os.environ.get(
     'RECIPIENT_EMAIL', 'abhyudaya.manipal@gmail.com'
 )
 OUTPUT_DIR = Path('output')
-MAX_CONCURRENT = 8
+MAX_CONCURRENT = 12
 SCRAPER_TIMEOUT_SECONDS = 600
 MAX_DETAILS_PER_SITE = 3
 

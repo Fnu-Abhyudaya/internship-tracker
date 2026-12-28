@@ -206,6 +206,36 @@ FOREIGN_ENDING = re.compile(
     r'romania|thailand|vietnam|philippines|indonesia|taiwan|korea|'
     r'australia|costa rica|colombia|argentina|chile|turkey|sweden)\W*$')
 
+# "Pune, MH, IN, 411014" or "Toronto, ON, CA": city, region, country code.
+# The last code is a country (India, Canada), not Indiana or California,
+# when the part before it is not a US state.
+CITY_REGION_COUNTRY = re.compile(
+    r'^[^,;|]+,\s*([^,;|]+),\s*'
+    r'(IN|DE|CA|CO|AR|IL|MA|MD|ME|MT|PA|AL|GA|LA|SC|SD|NE|MN|MO|MS|VA)'
+    r'(?=\s*(?:,\s*[\w -]*\d[\w -]*)?\s*(?:$|\+))')
+INDIAN_POSTCODE = re.compile(r',\s*IN,?\s*\d{6}\b')
+
+
+def _is_foreign_code(location: str) -> bool:
+    if INDIAN_POSTCODE.search(location):
+        return True
+    m = CITY_REGION_COUNTRY.search(location)
+    if not m:
+        return False
+    region = m.group(1).strip()
+    if len(region) in (2, 3) and region.isupper():
+        return region not in US_STATE_2LETTER and region not in ('US', 'USA')
+    return region.lower() in FOREIGN_REGIONS
+
+
+FOREIGN_REGIONS = {
+    'maharashtra', 'karnataka', 'tamil nadu', 'telangana', 'haryana',
+    'gujarat', 'uttar pradesh', 'west bengal', 'andhra pradesh', 'kerala',
+    'rajasthan', 'delhi', 'madhya pradesh', 'ontario', 'quebec',
+    'british columbia', 'alberta', 'manitoba', 'saskatchewan',
+    'nova scotia', 'new brunswick', 'bavaria', 'bayern', 'hessen',
+}
+
 
 def is_us_location(location: str) -> bool:
     if not location or location.lower() == 'n/a':
@@ -213,6 +243,8 @@ def is_us_location(location: str) -> bool:
 
     if FOREIGN_ENDING.search(location.lower()) and not re.search(
             r'united states|\busa\b', location.lower()):
+        return False
+    if _is_foreign_code(location):
         return False
 
     lower = ' ' + location.lower() + ' '

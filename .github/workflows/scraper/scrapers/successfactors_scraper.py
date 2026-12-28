@@ -29,12 +29,22 @@ class SuccessFactorsScraper(BaseScraper):
     """Scraper for SAP SuccessFactors career sites."""
 
     def __init__(self, company_name, base_url,
-                 filter_internships=True, us_code_only=False):
+                 filter_internships=True, us_code_only=False,
+                 newest_first=False, us_from_link=False):
         super().__init__(company_name, base_url)
         self.filter_internships = filter_internships
         # True = the site writes "City, ST, US". Without "US" the last
         # part is another country ("Pune, IN" is India, not Indiana).
         self.us_code_only = us_code_only
+        # Read the whole job list once, newest first, instead of running
+        # every search word (far fewer page loads).
+        self.newest_first = newest_first
+        # For sites that show no location: US job links end in the state
+        # and ZIP code (/job/Fort-Collins-Test-Technician-CO-80525/136/),
+        # so read it from there and skip links without one.
+        self.us_from_link = us_from_link
+        # Every job link met so far, whether or not it passed the filters
+        self._all_links = set()
 
     async def _fetch_search_page(self, search_url):
         """Fetch one HTML page of search results."""
@@ -98,6 +108,7 @@ class SuccessFactorsScraper(BaseScraper):
             if job_url in seen:
                 continue
             seen.add(job_url)
+            self._all_links.add(job_url)
 
             # Extract location & date from nearby siblings
             location = ''
@@ -123,6 +134,13 @@ class SuccessFactorsScraper(BaseScraper):
                         date_el.get('datetime') or
                         clean_text(date_el.get_text())
                     )
+
+            if self.us_from_link and not location:
+                m = re.search(r'-([A-Z]{2})-(\d{5})(?:-\d{4})?/\d+',
+                              job_url)
+                if not m:
+                    continue
+                location = f'{m[1]} {m[2]}, US'
 
             # Apply filters
             if self.filter_internships and \
@@ -178,11 +196,13 @@ class SuccessFactorsScraper(BaseScraper):
             parsed = urlparse(self.base_url)
             base = f"{parsed.scheme}://{parsed.hostname}"
 
-            for keyword in SEARCH_KEYWORDS:
+            for keyword in (
+                    [''] if self.newest_first else SEARCH_KEYWORDS):
                 for page_num in range(1, MAX_PAGES + 1):
                     search_url = self._build_search_url(
                         keyword, page_num
                     )
+                    links_before = len(self._all_links)
                     html = await self._fetch_search_page(
                         search_url
                     )
@@ -208,7 +228,10 @@ class SuccessFactorsScraper(BaseScraper):
                     )
 
                     # Stop if no new results on this page
-                    if new_count == 0:
+                    if self.newest_first:
+                        if len(self._all_links) == links_before:
+                            break
+                    elif new_count == 0:
                         break
 
         except Exception as e:
