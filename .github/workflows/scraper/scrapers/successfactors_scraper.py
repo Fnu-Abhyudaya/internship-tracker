@@ -30,7 +30,7 @@ class SuccessFactorsScraper(BaseScraper):
 
     def __init__(self, company_name, base_url,
                  filter_internships=True, us_code_only=False,
-                 newest_first=False):
+                 newest_first=False, us_from_link=False):
         super().__init__(company_name, base_url)
         self.filter_internships = filter_internships
         # True = the site writes "City, ST, US". Without "US" the last
@@ -39,6 +39,10 @@ class SuccessFactorsScraper(BaseScraper):
         # Read the whole job list once, newest first, instead of running
         # every search word (far fewer page loads).
         self.newest_first = newest_first
+        # For sites that show no location: US job links end in the state
+        # and ZIP code (/job/Fort-Collins-Test-Technician-CO-80525/136/),
+        # so read it from there and skip links without one.
+        self.us_from_link = us_from_link
         # Every job link met so far, whether or not it passed the filters
         self._all_links = set()
 
@@ -130,6 +134,13 @@ class SuccessFactorsScraper(BaseScraper):
                         date_el.get('datetime') or
                         clean_text(date_el.get_text())
                     )
+
+            if self.us_from_link and not location:
+                m = re.search(r'-([A-Z]{2})-(\d{5})(?:-\d{4})?/\d+',
+                              job_url)
+                if not m:
+                    continue
+                location = f'{m[1]} {m[2]}, US'
 
             # Apply filters
             if self.filter_internships and \

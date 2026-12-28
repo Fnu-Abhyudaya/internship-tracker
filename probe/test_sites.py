@@ -44,6 +44,7 @@ async def wd(s, sc, res):
     res['sorted'] = all(a <= b for a, b in zip(ages, ages[1:])); res['ages'] = ages[::10]
     res['n'] = res.get('total') or len(titles); res['us'] = sum(is_us_location(l) for l in locs); res['seen'] = len(titles)
     res['sample'] = [[t, l] for t, l in zip(titles, locs)][:4]; res['match'] = sum(matches_role_keywords(t) for t in titles)
+    res['locs'] = list(dict.fromkeys(locs))[:60]; res['nus'] = len({l for l in locs if is_us_location(l)})
     if path:
         async with s.get(api + path, headers={'Accept': 'application/json'}) as r: res['link'] = r.status; res['linkurl'] = f'{host}/{site}{path}'
 async def one(c, sem, s, o):
@@ -58,6 +59,7 @@ async def one(c, sem, s, o):
                 J = await asyncio.wait_for(sc.run(), 300)
                 res['n'] = len(J); res['us'] = sum(is_us_location(j.location) and (j.location or 'N/A') != 'N/A' for j in J); res['noloc'] = sum((j.location or 'N/A') == 'N/A' for j in J)
                 res['match'] = sum(matches_role_keywords(j.title) for j in J)
+                res['locs'] = list(dict.fromkeys(j.location for j in J))[:60]; res['uscode'] = sum(bool(re.search(r'\bUSA?\b', j.location or '')) for j in J); res['urlplace'] = sum(bool(re.search(r'-[A-Z]{2}-\d{5}(-\d{4})?/\d+', j.url)) for j in J); res['urls'] = [j.url for j in J[:3]]
                 res['sample'] = [[j.title, j.location, j.date_posted, j.url] for j in J[:4]]
                 if J:
                     if c['cls'] == 'PlaywrightScraper': res['link'] = 'browser'

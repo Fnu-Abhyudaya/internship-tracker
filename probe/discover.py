@@ -104,12 +104,13 @@ def place_ev(r, text):
     return [bool(c), bool(s)]
 async def site(s, r, sl):
     res = {}
+    pre = r.get('dom', [])
     cand = [x + '.com' for x in sl if '-' not in x][:3] + [x + '.com' for x in sl if '-' in x][:1]
     j = sl[0]; cand += [j + t for t in ('.ai', '.io', 'usa.com', 'inc.com', '.net')]
     if len(r['core'].split()) > 1: cand.append(r['core'].split()[0].lower() + '.com')
     loop = asyncio.get_running_loop(); tried = 0
-    for d in dict.fromkeys(cand):
-        if tried >= 3: break
+    for d in dict.fromkeys(pre + cand):
+        if tried >= 3 + len(pre): break
         try: await asyncio.wait_for(loop.getaddrinfo(d, 443), 6)
         except Exception: continue
         tried += 1
@@ -151,7 +152,7 @@ async def site(s, r, sl):
 async def boards(s, r, sl):
     f = []
     locs = lambda L: [x for x, _ in Counter(x for x in L if x).most_common(12)]
-    js = [x for x in sl if '-' not in x][:3]
+    js = ([x for x in sl if '-' not in x] + r.get('wd', []))[:6]
     for x in js:
         await R['gh']()
         st, d, _ = await get(s, f'https://boards-api.greenhouse.io/v1/boards/{x}/jobs', js=True)
@@ -172,8 +173,8 @@ async def boards(s, r, sl):
         if st == 200 and d and d.get('totalFound'):
             J = d['content']; f.append(['smartrecruiters', x, d['totalFound'], (J[0].get('company') or {}).get('name'), locs((j.get('location') or {}).get('fullLocation') for j in J), [j.get('name') for j in J[:4]]])
     if r['ap'] >= (5 if r['naics'] in ('31','23','22','21','48','42','55') else 20):
-        for x in js[:2]:
-            for wd in ('wd1', 'wd5', 'wd3', 'wd12', 'wd501', 'wd503', 'wd108'):
+        for x in r.get('wd') or js[:2]:
+            for wd in ('wd1','wd5','wd3','wd12','wd10','wd2','wd4','wd103','wd108','wd105','wd501','wd502','wd503','wd504','wd505') if r.get('wd') else ('wd1', 'wd5', 'wd3', 'wd12', 'wd501', 'wd503', 'wd108'):
                 await R['wd']()
                 st, d, u = await get(s, f'https://{x}.{wd}.myworkdayjobs.com/robots.txt')
                 if st == 200 and d and 'itemap' in d:

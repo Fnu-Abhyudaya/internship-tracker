@@ -11,7 +11,6 @@
   * RecruiteeScraper  - <company>.recruitee.com
   * PinpointScraper   - <company>.pinpointhq.com
   * ADPFeedScraper    - workforcenow.adp.com
-  * DayforceScraper   - jobs.dayforcehcm.com
   * PaycomScraper     - paycomonline.net
 
 Each one reads the board's own job feed, so no browser is needed.
@@ -323,54 +322,6 @@ class ADPFeedScraper(_BoardScraper):
                            country), j.get('postDate')))
             if len(seen) >= int((data.get('meta') or {}).get(
                     'totalNumber') or 0):
-                break
-        return jobs
-
-
-class DayforceScraper(_BoardScraper):
-    """base_url is https://jobs.dayforcehcm.com/<company>/<board>"""
-
-    MAX_PAGES = 12
-
-    async def collect(self):
-        company, board = urlparse(
-            self.base_url).path.strip('/').split('/')[:2]
-        token = await self.fetch_json(f'{self.host}/api/auth/csrf')
-        if not token:
-            return []
-        jobs, seen = [], set()
-        for _ in range(self.MAX_PAGES):
-            async with self.session.post(
-                    f'{self.host}/api/geo/{company}/jobposting/search',
-                    headers={'X-CSRF-TOKEN': token.get('csrfToken', '')},
-                    json={'clientNamespace': company, 'jobBoardCode': board,
-                          'cultureCode': 'en-US', 'distanceUnit': 0,
-                          'paginationStart': len(seen)}) as resp:
-                if resp.status != 200:
-                    self.record_error(f'HTTP {resp.status} from job search')
-                    break
-                data = await resp.json(content_type=None)
-            self.record_success()
-            batch = [j for j in data.get('jobPostings') or []
-                     if j.get('jobPostingId') not in seen]
-            if not batch:
-                break
-            for j in batch:
-                seen.add(j.get('jobPostingId'))
-                locs = j.get('postingLocations') or []
-                us = [x for x in locs
-                      if not _is_foreign(x.get('isoCountryCode'))]
-                if locs and not us:
-                    continue
-                a = us[0] if us else {}
-                jobs.append(self.job(
-                    j.get('jobTitle'),
-                    f"{self.host}/en-US/{company}/{board}/jobs/"
-                    f"{j.get('jobPostingId')}",
-                    _place(a.get('cityName'), a.get('stateCode'),
-                           a.get('isoCountryCode')),
-                    j.get('postingStartTimestampUTC')))
-            if len(seen) >= int(data.get('maxCount') or 0):
                 break
         return jobs
 
