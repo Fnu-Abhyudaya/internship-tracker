@@ -18,6 +18,7 @@ from .feed_scrapers import (
     KnorrBremseScraper, LeverScraper, SmartRecruitersScraper,
     StellantisScraper, KochScraper
 )
+from .page_list_scraper import PageListScraper
 from . import board_scrapers
 from .h1b_employers import ALL_TABLES as H1B_TABLES
 
