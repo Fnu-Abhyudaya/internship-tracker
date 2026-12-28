@@ -33,7 +33,8 @@ NOT_A_TITLE = re.compile(
 SECTION_HEADING = re.compile(
     r'^((corporate|college|construction|summer|jag|our) )?(internships?|co-?ops?)'
     r'( ?[&/+] ?(internships?|co-?ops?))?( programs?| opportunities)?$|'
-    r'^\w+s \d+$|\w{4,}\.$|\b(spotlight|jobs)\b', re.IGNORECASE)
+    r'^\w+s \d+$|\w{4,}\.$|\b(spotlight|jobs|responsibilities|'
+    r'qualifications|job description)\b', re.IGNORECASE)
 
 
 class PageListScraper(BaseScraper):

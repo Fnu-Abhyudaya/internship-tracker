@@ -1,5 +1,6 @@
 """Employers added Dec 2026 from the USCIS H-1B employer file.
 Only engineering-type companies are kept, as asked on Dec 28, 2026.
+Companies with their own custom-built career page were added the same day.
 
 One table per job-board type. Each entry is
     (company, web address) or (company, web address, {extra settings}).
@@ -10,7 +11,6 @@ delete its line.
 WORKDAY = [
     ('Accelleron', 'https://accelleron.wd3.myworkdayjobs.com/Accelleron', {'newest_first': True}),
     ('Accuray', 'https://accuray.wd5.myworkdayjobs.com/External', {'newest_first': True}),
-    ('Acera Surgical', 'https://healthcare.wd1.myworkdayjobs.com/Search', {'newest_first': True}),
     ('Acushnet', 'https://acushnetgolf.wd12.myworkdayjobs.com/ACU', {'newest_first': True}),
     ('Adient', 'https://adient.wd3.myworkdayjobs.com/External', {'read_all': True}),
     ('Adtran Networks', 'https://adtran.wd3.myworkdayjobs.com/ADTRAN', {'newest_first': True}),
@@ -243,6 +243,7 @@ WORKDAY = [
     ('Smith and Nephew', 'https://smithnephew.wd5.myworkdayjobs.com/External', {'newest_first': True, 'dash_states': True}),
     ('Smithfield Foods', 'https://smithfieldfoods.wd1.myworkdayjobs.com/Careers', {'newest_first': True}),
     ('Solv Energy', 'https://solvenergy.wd1.myworkdayjobs.com/SOLV_External_Career', {'newest_first': True, 'dash_states': True}),
+    ('Solventum (Acera Surgical)', 'https://healthcare.wd1.myworkdayjobs.com/Search', {'newest_first': True}),
     ('Sonoco Products', 'https://sonoco.wd1.myworkdayjobs.com/CorporateCareers', {'newest_first': True}),
     ('Sonos', 'https://sonos.wd1.myworkdayjobs.com/Sonos', {'newest_first': True, 'dash_states': True}),
     ('Specialized Bicycle Components', 'https://specialized.wd5.myworkdayjobs.com/Specialized_External_Career_Site', {'newest_first': True, 'dash_states': True}),
@@ -814,6 +815,7 @@ SUCCESSFACTORS = [
     ('Stihl', 'https://jobs.stihl.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Stratasys', 'https://careers.stratasys.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Super Micro Computer', 'https://jobs.supermicro.com/search/', {'newest_first': True}),
+    ('Tampa Electric', 'https://jobs.tecoenergy.com/search/', {'newest_first': True}),
     ('Tecan Cdmo Solutions MH', 'https://careers.tecan.com/search/', {'newest_first': True}),
     ('Teleflex Medical', 'https://careers.teleflex.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Tenaris Bay City', 'https://recruitment.tenaris.com/search/', {'newest_first': True, 'us_code_only': True}),
@@ -898,7 +900,6 @@ ORACLE = [
 
 PHENOM = [
     ('Catalent Pharma Solutions', 'https://careers.catalent.com/us/en/search-results'),
-    ('Chemtreat', 'https://jobs.veralto.com/global/en/search-results'),
     ('Corewell Health', 'https://careers.corewellhealth.org/us/en/search-results'),
     ('Danaher (Cepheid, Beckman Coulter)', 'https://jobs.danaher.com/global/en/search-results'),
     ('Disney Worldwide', 'https://join.disneycareers.com/global/en/search-results'),
@@ -923,11 +924,13 @@ PHENOM = [
     ('Thermo Fisher Scientific', 'https://jobs.thermofisher.com/global/en/search-results'),
     ('U S Venture', 'https://careers.usventure.com/us/en/search-results'),
     ('Varian Medical Systems', 'https://careers.siemens-healthineers.com/global/en/search-results'),
+    ('Veralto (ChemTreat)', 'https://jobs.veralto.com/global/en/search-results'),
 ]
 
 EIGHTFOLD = [
     ('Alexion Pharmaceuticals', 'https://astrazeneca.eightfold.ai/careers', {'domain': 'astrazeneca.com'}),
     ('Arcadis', 'https://arcadis.eightfold.ai/careers', {'domain': 'arcadis.com'}),
+    ('DPR Construction', 'https://careers.dpr.com/careers', {'domain': 'dpr.com'}),
     ('Lockheed Martin', 'https://lockheedmartin.eightfold.ai/careers', {'domain': 'lockheedmartin.com'}),
     ('Microsoft', 'https://microsoft.eightfold.ai/careers', {'domain': 'microsoft.com'}),
     ('Plexus', 'https://plexus.eightfold.ai/careers', {'domain': 'plexus.com'}),
@@ -1548,10 +1551,10 @@ RECRUITEE = [
 ]
 
 DIRECT_EMPLOYERS = [
-    ('Band IT Idex', 'https://idexcorporation.jobs/'),
     ('Brown Forman', 'https://brown-forman.jobs/'),
     ('Fluor Enterprises', 'https://fluor-veterans.jobs/'),
     ('Ghafari Associates', 'https://ghafari.jobs/'),
+    ('IDEX', 'https://idexcorporation.jobs/'),
     ('Transdev Alternative', 'https://transdevna.jobs/'),
 ]
 
@@ -1587,7 +1590,6 @@ BROWSER = [
     ('C5R', 'https://c5r.com/careers', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Calumet', 'https://jobs.dayforcehcm.com/calumet/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+', 'pattern_only': True}),
     ('Canfield Scientific', 'https://canfieldscientific.com/careers/', {'job_link_pattern': '/careers/jobs/[^/?#]+', 'pattern_only': True}),
-    ('CD Diagnostics', 'https://careers.zimmerbiomet.com/us/en/all-jobs', {'job_link_pattern': '/us/en/job/[^/?#]+', 'pattern_only': True}),
     ('CFR Engines', 'https://www.cfrengines.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Chance Aluminum', 'https://apply.clearcompany.com/aametals?noheader=True', {'job_link_pattern': '(^|/)aametals/?\\?(.*&)?jobId=', 'pattern_only': True, 'card_titles': True, 'wait_seconds': 9}),
     ('Civica', 'https://civicarx.org/careers/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
@@ -1607,14 +1609,13 @@ BROWSER = [
     ('Dexter Axle', 'https://www.dextergroup.com/careers/', {'job_link_pattern': '/careers/?\\?(.*&)?jobId=', 'pattern_only': True}),
     ('DG Matrix', 'https://www.dgmatrix.com/careers', {'job_link_pattern': '(^|/)careers/[^/?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Diode Dynamics', 'https://odoo.diodedynamics.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
-    ('Dish Wireless', 'https://echostar.directapply.one/jobs/', {'job_link_pattern': '(^|/)jobs/[^?#]+', 'pattern_only': True, 'card_titles': True}),
-    ('DPR Construction A General Partnership', 'https://careers.dpr.com/careers?start=0&sort_by=timestamp', {'job_link_pattern': '(^|/)careers/job/[^/?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Drivenets', 'https://drivenets.com/careers/', {'job_link_pattern': '/career/[^/?#]+', 'pattern_only': True}),
     ('Dronebase', 'https://zeitview.hire.trakstar.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Dura Line', 'https://careers.duraline.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Dynamp', 'https://dynamp.com/career/', {'job_link_pattern': '/career/[^/?#]+', 'pattern_only': True}),
     ('E L Robinson Engineering', 'https://www.elrobinsonengineering.com/careers', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
     ('Eagle Eye Networks', 'https://careers.brivo.com/opportunities', {'job_link_pattern': '/en/postings/[^/?#]+', 'pattern_only': True}),
+    ('EchoStar (DISH Wireless)', 'https://echostar.directapply.one/jobs/', {'job_link_pattern': '(^|/)jobs/[^?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Ecotron', 'https://ecotron.ai/career/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
     ('Eeplus', 'https://www.eeplus.com/careers', {'job_link_pattern': '/[^/?#]*(engineer|technician|machinist|operator|manager|analyst|designer|specialist|supervisor|coordinator|assembler|welder|director|scientist|architect|intern|estimator|electrician|mechanic|inspector|drafter|installer|superintendent)[^/?#]*/?$', 'pattern_only': True}),
     ('Electronics Research', 'https://eriinc.com/about-electronics-research-inc/careers-with-electronics-research-inc/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
@@ -1636,6 +1637,7 @@ BROWSER = [
     ('Hallen Construction', 'https://hallen.com/careers/', {'job_link_pattern': '/job-opening/[^/?#]+', 'pattern_only': True}),
     ('Hardesty and Hanover', 'https://www.hardestyhanover.com/current-openings/', {'job_link_pattern': '/job/[^/?#]+', 'pattern_only': True}),
     ('HBM Engineering', 'https://hbmeng.com/careers/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
+    ('Heico Companies', 'https://careers.heicocompanies.com/us/en/search-results?keywords=engineer&from=0&s=1&sortBy=Most%20recent', {'job_link_pattern': '/us/en/job/[^/?#]+', 'pattern_only': True}),
     ('Heller Industries', 'https://hellerindustries.com/heller-careers/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
     ('Hoh', 'https://www.hohgroup.com/career', {'job_link_pattern': '/[^/?#]*(engineer|technician|machinist|operator|manager|analyst|designer|specialist|supervisor|coordinator|assembler|welder|director|scientist|architect|intern|estimator|electrician|mechanic|inspector|drafter|installer|superintendent)[^/?#]*/?$', 'pattern_only': True}),
     ('Hok', 'https://jobs.dayforcehcm.com/hok/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+(\\?|$)', 'pattern_only': True}),
@@ -1682,7 +1684,6 @@ BROWSER = [
     ('Mcstarlite', 'https://jobs.dayforcehcm.com/standex/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+', 'pattern_only': True}),
     ('Metron Farnier', 'https://metron-careers.exponentats.com/widget?', {'job_link_pattern': '(^|/)widget/job/\\d+/[^/?#]+', 'pattern_only': True, 'card_titles': True, 'wait_seconds': 9}),
     ('Microvention', 'https://www.terumoneuro.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
-    ('Mips', 'https://careers.gf.com/careers?query=engineer&start=0&sort_by=timestamp', {'job_link_pattern': '/careers/job/[^/?#]+', 'pattern_only': True}),
     ('Mistras', 'https://jobs.dayforcehcm.com/mistras/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+(\\?|$)', 'pattern_only': True}),
     ('MMR Consulting', 'https://mmrconsulting.com/careers/', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
     ('Motor Controls', 'https://careers.motorcontrols.com/', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
@@ -1722,10 +1723,10 @@ BROWSER = [
     ('Shive Hattery', 'https://www.shive-hattery.com/careers/', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('SHL Medical', 'https://www.shl-medical.com/careers/jobs', {'job_link_pattern': '/careers/jobs/[^/?#]+', 'pattern_only': True}),
     ('Skyler Design Build', 'https://skyler.construction/job-listings/', {'job_link_pattern': '/careers/vacancy/[^/?#]+', 'pattern_only': True}),
+    ('Snap (Specs)', 'https://careers.snap.com/jobs?utm_medium=referral&utm_campaign=specs_website&utm_content=footer_item_link&lang=en-US', {'job_link_pattern': '/job/?\\?(.*&)?id=', 'pattern_only': True}),
     ('Sophia Genetics', 'https://careers.sophiagenetics.com/jobs/search', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Spaan Tech', 'https://www.spaantech.com/careers', {'job_link_pattern': '(^|/)positions/[^/?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Spacepalm', 'https://www.spacepalm.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
-    ('Specs', 'https://careers.snap.com/jobs?utm_medium=referral&utm_campaign=specs_website&utm_content=footer_item_link&lang=en-US', {'job_link_pattern': '/job/?\\?(.*&)?id=', 'pattern_only': True}),
     ('Spi Pharma', 'https://www.spipharma.com/en/about-us/careers/', {'job_link_pattern': '/en/about-us/careers/[^/?#]+', 'pattern_only': True}),
     ('Spot AI', 'https://jobs.spot.ai/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Sprintray', 'https://careers.sprintray.com/jobs', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
@@ -1734,7 +1735,6 @@ BROWSER = [
     ('Standard Motor Products', 'https://jobs.dayforcehcm.com/smp/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+', 'pattern_only': True}),
     ('Stanley Martin Homes', 'https://jobs.dayforcehcm.com/stanleymartin/CANDIDATEPORTAL', {'job_link_pattern': '/CANDIDATEPORTAL/jobs/\\d+', 'pattern_only': True}),
     ('Stelic', 'https://www.stelic.com/careers/', {'job_link_pattern': '(^|/)jobs/Careers/\\d+/[^/?#]+', 'pattern_only': True, 'card_titles': True}),
-    ('Stenograph', 'https://careers.heicocompanies.com/us/en/search-results?keywords=engineer&from=0&s=1&sortBy=Most%20recent', {'job_link_pattern': '/us/en/job/[^/?#]+', 'pattern_only': True}),
     ('Steripack', 'https://www.ensera.com/company/careers/', {'job_link_pattern': '/company/careers/[^/?#]+', 'pattern_only': True}),
     ('Structural Concepts', 'https://structuralconcepts.com/careers', {'job_link_pattern': '/careers/[^/?#]+', 'pattern_only': True}),
     ('Summit Materials', 'https://careers.quikrete.com/', {'job_link_pattern': '/v3/careercenter/v2/details\\.aspx/?\\?(.*&)?jid=', 'pattern_only': True}),
@@ -1742,7 +1742,6 @@ BROWSER = [
     ('Switch', 'https://www.switch.com/careers/current-openings/', {'job_link_pattern': '/careers/current-openings/?\\?(.*&)?reqid=', 'pattern_only': True}),
     ('Syngenta Crop Protection', 'https://jobs.syngenta.com/?country=US&job=744000168812999', {'job_link_pattern': '/job/[^/?#]+', 'pattern_only': True}),
     ('Tachyum', 'https://www.tachyum.com/jobs/', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
-    ('Tampa Electric', 'https://jobs.tecoenergy.com/tampa_electric_company/go/View-All-Jobs-TE/9502600/', {'job_link_pattern': '(^|/)tampa_electric_company/job/[^?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Teal Energi', 'https://tealenergi.com/jobs/', {'job_link_pattern': '/jobs/[^/?#]+', 'pattern_only': True}),
     ('Technosquare', 'https://technosquareusa.com/joinus/', {'job_link_pattern': '(^|/)job/[^/?#]+', 'pattern_only': True, 'card_titles': True, 'wait_seconds': 9}),
     ('Tejjy', 'https://tejjy.zohorecruit.com/jobs/Careers', {'job_link_pattern': '/jobs/Careers/\\d+/[^/?#]+', 'pattern_only': True}),
@@ -1778,8 +1777,9 @@ BROWSER = [
     ('WJLP', 'https://www.wcmagnetics.com/careers/', {'job_link_pattern': '/job-position/[^/?#]+', 'pattern_only': True}),
     ('WS Audiology', 'https://careers.wsa.com/jobs', {'job_link_pattern': '(^|/)jobs/[^/?#]+', 'pattern_only': True, 'card_titles': True}),
     ('Xencor', 'https://jobs.dayforcehcm.com/xencor/EXTERNALCANDIDATEPORTAL', {'job_link_pattern': '/EXTERNALCANDIDATEPORTAL/jobs/\\d+', 'pattern_only': True}),
-    ('Yanfeng International Automotive Technology US I', 'https://www.yanfeng.com/en/careers', {'job_link_pattern': '/en/jobs/?\\?(.*&)?job_category_target_id=', 'pattern_only': True}),
+    ('Yanfeng', 'https://www.yanfeng.com/en/careers', {'job_link_pattern': '/en/jobs/?\\?(.*&)?job_category_target_id=', 'pattern_only': True}),
     ('Zetec', 'https://jobs.dayforcehcm.com/zetec/Zetec', {'job_link_pattern': '/Zetec/jobs/\\d+', 'pattern_only': True}),
+    ('Zimmer Biomet (CD Diagnostics)', 'https://careers.zimmerbiomet.com/us/en/all-jobs', {'job_link_pattern': '/us/en/job/[^/?#]+', 'pattern_only': True}),
     ('Zodiac Pool Systems', 'https://jobs.fluidra.com/search/?searchResultView=LIST', {'job_link_pattern': '(^|/)job/[^?#]+', 'pattern_only': True, 'card_titles': True}),
 ]
 
