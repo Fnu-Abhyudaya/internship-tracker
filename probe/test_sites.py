@@ -2,11 +2,11 @@
 import asyncio, aiohttp, json, re, sys, time, os
 sys.path.insert(0, '.github/workflows')
 from scraper.scrapers import (workday_scraper, greenhouse_scraper, oracle_scraper, generic_scraper,
-    icims_scraper, taleo_scraper, playwright_scraper, successfactors_scraper, adp_scraper, feed_scrapers, board_scrapers)
+    icims_scraper, taleo_scraper, playwright_scraper, successfactors_scraper, adp_scraper, feed_scrapers, board_scrapers, page_list_scraper)
 from scraper.utils.keywords import matches_role_keywords, is_us_location, US_STATES
 from scraper.utils.helpers import is_within_last_24_hours as real24
 C = {}
-for m in (workday_scraper, greenhouse_scraper, oracle_scraper, generic_scraper, icims_scraper, taleo_scraper, playwright_scraper, successfactors_scraper, adp_scraper, feed_scrapers, board_scrapers):
+for m in (workday_scraper, greenhouse_scraper, oracle_scraper, generic_scraper, icims_scraper, taleo_scraper, playwright_scraper, successfactors_scraper, adp_scraper, feed_scrapers, board_scrapers, page_list_scraper):
     for k, v in vars(m).items():
         if isinstance(v, type) and k.endswith('Scraper') and v.__module__ == m.__name__: C[k] = v
 for m in (greenhouse_scraper, generic_scraper):
