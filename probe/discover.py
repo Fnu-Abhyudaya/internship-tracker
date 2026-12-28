@@ -111,7 +111,7 @@ async def site(s, r, sl):
     loop = asyncio.get_running_loop(); tried = 0
     for d in dict.fromkeys(pre + cand):
         if tried >= 3 + len(pre): break
-        try: await asyncio.wait_for(loop.getaddrinfo(d, 443), 6)
+        try: await asyncio.wait_for(loop.getaddrinfo(d.split('/')[0], 443), 6)
         except Exception: continue
         tried += 1
         st, t, u = await get(s, 'https://' + d)
