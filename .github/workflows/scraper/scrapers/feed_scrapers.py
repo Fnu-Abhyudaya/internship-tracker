@@ -9,6 +9,9 @@
     after the page opens (Modine, Atlas Copco)
   * KnorrBremseScraper - careers.knorr-bremse.com (Bendix)
   * LeverScraper    - Lever boards (jobs.lever.co)
+  * SmartRecruitersScraper - SmartRecruiters boards (Western Digital)
+  * StellantisScraper - careers.stellantis.com
+  * KochScraper     - koch.avature.net, for one Koch company (Molex)
   * HeadingListScraper - simple pages that list openings as plain
     headings with an "Apply" link instead of a link per job
 """
@@ -438,4 +441,103 @@ class LeverScraper(_FilteredScraper):
                 ).strftime('%Y-%m-%d') if ts else None,
                 location=loc or 'N/A',
             ))
+        return jobs
+
+
+class SmartRecruitersScraper(_FilteredScraper):
+    """base_url is https://careers.smartrecruiters.com/<company>"""
+
+    async def collect(self):
+        slug = urlparse(self.base_url).path.strip('/').split('/')[0]
+        jobs = []
+        for page_num in range(MAX_PAGES):
+            data = await self.fetch_json(
+                f'https://api.smartrecruiters.com/v1/companies/{slug}/postings',
+                params={'country': 'us', 'limit': PAGE_SIZE,
+                        'offset': page_num * PAGE_SIZE})
+            batch = (data or {}).get('content') or []
+            for j in batch:
+                loc = j.get('location') or {}
+                jobs.append(JobPosting(
+                    title=clean_text(j.get('name', '')),
+                    company=self.company_name,
+                    url=f"https://jobs.smartrecruiters.com/{slug}/{j.get('id')}",
+                    date_posted=(j.get('releasedDate') or '')[:10] or None,
+                    location=loc.get('fullLocation') or 'United States',
+                ))
+            if not batch or len(jobs) >= int(data.get('totalFound') or 0):
+                break
+        return jobs
+
+
+class StellantisScraper(_FilteredScraper):
+    """Uses the US job feed behind careers.stellantis.com."""
+
+    FEED = 'https://jobsapi-google.m-cloud.io/api/job/search'
+    COMPANY = 'companies/16115603-6c1b-4c45-b544-238a4e6c51b3'
+
+    async def collect(self):
+        jobs = []
+        for page_num in range(MAX_PAGES):
+            text = await self.fetch(self.FEED, params={
+                'callback': 'cb', 'pageSize': PAGE_SIZE,
+                'offset': page_num * PAGE_SIZE,
+                'companyName': self.COMPANY,
+                'orderBy': 'posting_publish_time desc',
+                'queryLanguageCode': 'en-US',
+                'customAttributeFilter': 'primary_country="US"'})
+            if not text:
+                break
+            # The reply is wrapped as cb({...})
+            data = json.loads(text[text.index('{'):text.rindex('}') + 1])
+            batch = [r.get('job') or {}
+                     for r in data.get('searchResults') or []]
+            for j in batch:
+                title = clean_text(j.get('title', ''))
+                slug = re.sub(r'[^a-z0-9]+', '-', title.lower()).strip('-')
+                place = ', '.join(x for x in (
+                    j.get('primary_city'), j.get('primary_state')) if x)
+                jobs.append(JobPosting(
+                    title=title, company=self.company_name,
+                    url=f"https://careers.stellantis.com/job/{j.get('id')}/{slug}/",
+                    date_posted=(j.get('open_date') or '')[:10] or None,
+                    location=f'{place}, US' if place else 'United States',
+                ))
+            if not batch or len(jobs) >= int(data.get('totalHits') or 0):
+                break
+        return jobs
+
+
+class KochScraper(_FilteredScraper):
+    """base_url already filters the site to one Koch company."""
+
+    PAGE = 20
+
+    async def collect(self):
+        jobs, seen = [], set()
+        for page_num in range(MAX_PAGES):
+            page_html = await self.fetch(
+                f'{self.base_url}&jobOffset={page_num * self.PAGE}')
+            if not page_html:
+                break
+            new = 0
+            for card in BeautifulSoup(page_html, 'lxml').select(
+                    'article.article--result'):
+                link = card.select_one('h3 a[href*="/JobDetail/"]')
+                if not link or link['href'] in seen:
+                    continue
+                seen.add(link['href'])
+                new += 1
+                brand = card.select_one('.article__header__text__subtitle')
+                if not brand or self.company_name.lower() not in \
+                        brand.get_text().lower():
+                    continue
+                loc = card.select_one('.article__content__field__value')
+                jobs.append(JobPosting(
+                    title=clean_text(link.get_text()),
+                    company=self.company_name, url=link['href'],
+                    location=clean_text(loc.get_text()) if loc else 'N/A',
+                ))
+            if not new:
+                break
         return jobs
