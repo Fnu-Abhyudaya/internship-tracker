@@ -30,7 +30,9 @@ from bs4 import BeautifulSoup
 from .base_scraper import BaseScraper, JobPosting
 from .playwright_scraper import get_browser
 from ..utils.helpers import clean_text, normalize_url
-from ..utils.keywords import matches_role_keywords, is_us_location
+from ..utils.keywords import (
+    matches_role_keywords, is_us_location, US_STATES
+)
 
 logger = logging.getLogger(__name__)
 
@@ -533,10 +535,17 @@ class KochScraper(_FilteredScraper):
                         brand.get_text().lower():
                     continue
                 loc = card.select_one('.article__content__field__value')
+                place = clean_text(loc.get_text()) if loc else ''
+                # Written "City, State", so anything without a US state
+                # name is abroad
+                if place and not any(
+                        part.split(',')[-1].strip().lower() in US_STATES
+                        for part in place.split('|')):
+                    continue
                 jobs.append(JobPosting(
                     title=clean_text(link.get_text()),
                     company=self.company_name, url=link['href'],
-                    location=clean_text(loc.get_text()) if loc else 'N/A',
+                    location=place or 'N/A',
                 ))
             if not new:
                 break

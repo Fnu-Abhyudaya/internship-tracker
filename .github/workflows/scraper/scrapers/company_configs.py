@@ -301,20 +301,26 @@ def get_all_scrapers() -> List[BaseScraper]:
         {'company': 'Celestica',
          'url': 'https://careers.celestica.com/search/'},
         {'company': 'Kiewit',
-         'url': 'https://kiewitcareers.kiewit.com/search/'},
+         'url': 'https://kiewitcareers.kiewit.com/search/',
+         'us_code_only': True},
         {'company': 'PACCAR',
-         'url': 'https://jobs.paccar.com/search/'},
+         'url': 'https://jobs.paccar.com/search/',
+         'us_code_only': True},
         {'company': 'Black & Veatch',
-         'url': 'https://careers.bv.com/search/'},
+         'url': 'https://careers.bv.com/search/',
+         'us_code_only': True},
         {'company': 'Lear',
-         'url': 'https://jobs.lear.com/search/'},
+         'url': 'https://jobs.lear.com/search/',
+         'us_code_only': True},
         {'company': 'Teradyne',
-         'url': 'https://jobs.teradyne.com/search/'},
+         'url': 'https://jobs.teradyne.com/search/',
+         'us_code_only': True},
     ]
     for cfg in successfactors_configs:
         scrapers.append(SuccessFactorsScraper(
             company_name=cfg['company'],
             base_url=cfg['url'],
+            us_code_only=cfg.get('us_code_only', False),
         ))
 
     # ===== PLAYWRIGHT (for JS-rendered sites) =====

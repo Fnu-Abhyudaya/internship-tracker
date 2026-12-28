@@ -13,7 +13,7 @@ async def one(s,sem,out,jobs):
         t=time.time()
         try: r=await asyncio.wait_for(s.run(),900)
         except asyncio.TimeoutError: r=[]; s.errors.append('TIMEOUT900')
-        out.append(dict(name=s.company_name,n=len(r),sec=round(time.time()-t),ok=s.pages_ok,err=list(dict.fromkeys(s.errors))[:3],nerr=len(s.errors),sample=[(j.title,j.location,j.date_posted,j.url) for j in r[:6]]))
+        out.append(dict(name=s.company_name,n=len(r),sec=round(time.time()-t),ok=s.pages_ok,err=list(dict.fromkeys(s.errors))[:3],nerr=len(s.errors),sample=[(j.title,j.location,j.date_posted,j.url) for j in r]))
         jobs+= [dict(title=j.title,company=j.company,url=j.url,location=j.location,date=j.date_posted) for j in r]
         print(s.company_name,len(r),flush=True)
 async def main():

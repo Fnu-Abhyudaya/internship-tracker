@@ -29,9 +29,12 @@ class SuccessFactorsScraper(BaseScraper):
     """Scraper for SAP SuccessFactors career sites."""
 
     def __init__(self, company_name, base_url,
-                 filter_internships=True):
+                 filter_internships=True, us_code_only=False):
         super().__init__(company_name, base_url)
         self.filter_internships = filter_internships
+        # True = the site writes "City, ST, US". Without "US" the last
+        # part is another country ("Pune, IN" is India, not Indiana).
+        self.us_code_only = us_code_only
 
     async def _fetch_search_page(self, search_url):
         """Fetch one HTML page of search results."""
@@ -126,6 +129,9 @@ class SuccessFactorsScraper(BaseScraper):
                     not matches_role_keywords(title):
                 continue
             if location and not is_us_location(location):
+                continue
+            if location and self.us_code_only and \
+                    not re.search(r'\bUSA?\b', location):
                 continue
 
             results.append(JobPosting(
