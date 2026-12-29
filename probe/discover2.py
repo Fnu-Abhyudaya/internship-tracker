@@ -189,7 +189,14 @@ async def one(r, sem, s, o):
         except Exception as e: a = {'err': type(e).__name__}
         o.append(dict(core=r['core'], **a))
         if len(o) % 50 == 0: print(len(o), '/', len(rows), int(time.time()-T0), flush=True)
+import signal
+HB = [time.time()]
+def alarm(*a):
+    if time.time() - HB[0] > 15: HB[0] = time.time(); raise TimeoutError('stuck')
+async def beat():
+    while True: HB[0] = time.time(); await asyncio.sleep(1)
 async def main():
+    signal.signal(signal.SIGALRM, alarm); signal.setitimer(signal.ITIMER_REAL, 5, 5); bt = asyncio.create_task(beat())
     o = []; sem = asyncio.Semaphore(80)
     async with aiohttp.ClientSession(headers=UA, timeout=aiohttp.ClientTimeout(total=20, sock_connect=8), connector=aiohttp.TCPConnector(limit=200, ssl=False, ttl_dns_cache=600), max_line_size=32768, max_field_size=65536) as s:
         await asyncio.gather(*(one(r, sem, s, o) for r in rows))

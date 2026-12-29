@@ -4,6 +4,7 @@ on:
     branches: [test-employer-file]
 permissions:
   contents: write
+  actions: read
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -32,7 +33,9 @@ jobs:
       - run: |
           . probe/run.env
           if [ "$BROWSER" = "1" ]; then python -m playwright install --with-deps chromium; fi
-      - run: |
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
           . probe/run.env
           mkdir -p res
           SHARD=${{ matrix.shard }} NSH=$SHARDS bash -c "$CMD" 2>&1 | tee res/log_${{ matrix.shard }}.txt | tail -200
