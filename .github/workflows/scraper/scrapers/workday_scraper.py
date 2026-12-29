@@ -24,13 +24,24 @@ PAGE_SIZE = 20  # Workday's default
 _workday_slots = asyncio.Semaphore(4)
 RETRY_WAITS = (5, 15, 30)
 
+US_COUNTRY_NAMES = {'united states', 'united states of america', 'usa', 'us'}
+
 
 class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
                  search_params=None, filter_internships=True,
                  newest_first=False, read_all=False,
-                 dash_states=False):
+                 dash_states=False, us_facet=False,
+                 all_us=False):
         super().__init__(company_name, base_url)
+        # For sites that name places without a state ("Salt Lake City",
+        # "JPL Campus"): use the site's own "United States" country filter
+        # and keep everything it returns.
+        self.us_facet = us_facet
+        self._facets = {}
+        # For employers whose every workplace is in the United States, but
+        # whose site names only a building or city
+        self.all_us = all_us
         # Without a search word Workday lists every job, newest first, so
         # one pass finds all new jobs with far fewer requests. Use it only
         # for sites checked to sort that way.
@@ -81,6 +92,22 @@ class WorkdayScraper(BaseScraper):
             )
         return None
 
+    async def _find_us_facet(self, api_url):
+        """The site's filter for jobs in the United States, or None."""
+        data = await self._post_search(api_url, {
+            'appliedFacets': {}, 'limit': PAGE_SIZE,
+            'offset': 0, 'searchText': ''})
+        todo = [(f.get('facetParameter'), f)
+                for f in (data or {}).get('facets') or []]
+        while todo:
+            param, node = todo.pop(0)
+            name = (node.get('descriptor') or '').strip().lower()
+            if node.get('id') and name in US_COUNTRY_NAMES:
+                return {param: [node['id']]}
+            for child in node.get('values') or []:
+                todo.append((child.get('facetParameter') or param, child))
+        return None
+
     async def _search_one_keyword(self, api_url, host,
                                   site_path, keyword):
         """Search 10 pages of results, always starting at page 1."""
@@ -95,7 +122,7 @@ class WorkdayScraper(BaseScraper):
             # Workday returns by posting date DESC by default
             # when no sort is specified
             payload = {
-                'appliedFacets': {},
+                'appliedFacets': self._facets,
                 'limit': PAGE_SIZE,
                 'offset': offset,
                 'searchText': keyword,
@@ -141,7 +168,9 @@ class WorkdayScraper(BaseScraper):
                 if not recent:
                     continue
                 if not is_us_location(locs):
-                    continue
+                    if not (self.us_facet or self.all_us):
+                        continue
+                    locs = f'{locs}, United States'
 
                 job_url = (
                     f"{host}/{site_path}{external_path}"
@@ -190,6 +219,13 @@ class WorkdayScraper(BaseScraper):
             api_url = (
                 f"{host}/wday/cxs/{tenant}/{site_path}/jobs"
             )
+
+            if self.us_facet:
+                self._facets = await self._find_us_facet(api_url)
+                if not self._facets:
+                    self.record_error(
+                        "The site's United States filter was not found")
+                    return []
 
             for keyword in (
                     [''] if self.newest_first else SEARCH_KEYWORDS):
