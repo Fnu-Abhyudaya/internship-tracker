@@ -52,7 +52,7 @@ async def one(c, sem, s, o):
         res = dict(c); t = time.time(); sc = None
         try:
             kw = dict(c['args']); sc = C[c['cls']](c['company'], **kw)
-            if c['cls'] == 'WorkdayScraper':
+            if c['cls'] == 'WorkdayScraper' and not c['key'].endswith('|real'):
                 await asyncio.wait_for(wd(s, sc, res), 300); await sc.close_session()
             else:
                 sc.filter_internships = False
