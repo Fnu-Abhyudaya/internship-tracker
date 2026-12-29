@@ -31,13 +31,17 @@ class WorkdayScraper(BaseScraper):
     def __init__(self, company_name, base_url,
                  search_params=None, filter_internships=True,
                  newest_first=False, read_all=False,
-                 dash_states=False, us_facet=False):
+                 dash_states=False, us_facet=False,
+                 all_us=False):
         super().__init__(company_name, base_url)
         # For sites that name places without a state ("Salt Lake City",
         # "JPL Campus"): use the site's own "United States" country filter
         # and keep everything it returns.
         self.us_facet = us_facet
         self._facets = {}
+        # For employers whose every workplace is in the United States, but
+        # whose site names only a building or city
+        self.all_us = all_us
         # Without a search word Workday lists every job, newest first, so
         # one pass finds all new jobs with far fewer requests. Use it only
         # for sites checked to sort that way.
@@ -164,7 +168,7 @@ class WorkdayScraper(BaseScraper):
                 if not recent:
                     continue
                 if not is_us_location(locs):
-                    if not self.us_facet:
+                    if not (self.us_facet or self.all_us):
                         continue
                     locs = f'{locs}, United States'
 
