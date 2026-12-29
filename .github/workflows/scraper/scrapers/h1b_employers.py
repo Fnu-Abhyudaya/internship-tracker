@@ -991,7 +991,6 @@ SUCCESSFACTORS = [
     ('Eastman Kodak', 'https://careers.kodak.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Edgewell Personal Care', 'https://careers.edgewell.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Edp Renewables', 'https://jobs.edp.com/search/', {'newest_first': True, 'us_code_only': True}),
-    ('Endress Hauser Flow', 'https://jobs.endress-ehs.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Enerflex Energy Systems', 'https://jobs.enerflex.com/search/', {'newest_first': True, 'us_from_link': True}),
     ('Enersys Delaware', 'https://jobs.enersys.com/search/', {'newest_first': True, 'us_code_only': True}),
     ('Entergy', 'https://jobs.entergy.com/search/', {'newest_first': True}),
