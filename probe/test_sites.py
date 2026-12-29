@@ -47,12 +47,33 @@ async def wd(s, sc, res):
     res['locs'] = list(dict.fromkeys(locs))[:60]; res['nus'] = len({l for l in locs if is_us_location(l)})
     if path:
         async with s.get(api + path, headers={'Accept': 'application/json'}) as r: res['link'] = r.status; res['linkurl'] = f'{host}/{site}{path}'
+async def wdus(s, sc, res):
+    from urllib.parse import urlparse
+    p = urlparse(sc.base_url); site = [x for x in p.path.split('/') if x and x != 'en-US'][0]
+    api = f'{p.scheme}://{p.hostname}/wday/cxs/{p.hostname.split(".")[0]}/{site}/jobs'
+    f = await sc._find_us_facet(api); res['facet'] = f; res['n'] = 0; res['us'] = 0
+    if not f: return
+    J = []
+    for off in (0, 20, 40):
+        d = await sc._post_search(api, {'appliedFacets': f, 'limit': 20, 'offset': off, 'searchText': ''})
+        if not d: break
+        if off == 0: res['n'] = d.get('total') or 0
+        J += d.get('jobPostings') or []
+        if len(d.get('jobPostings') or []) < 20: break
+    ages = [age(j.get('postedOn')) for j in J]; res['sorted'] = all(a <= b for a, b in zip(ages, ages[1:])); res['ages'] = ages[::10]
+    def loc(j):
+        l = j.get('locationsText') or ''
+        return ' '.join((j.get('externalPath') or '').split('/')[2:3]).replace('-', ' ') if re.match(r'\d+ Loc', l) else l
+    L = [loc(j) for j in J]; res['seen'] = len(L); res['us'] = sum(is_us_location(l) for l in L); res['locs'] = [l for l in dict.fromkeys(L) if not is_us_location(l)][:15]
+    res['sample'] = [[j.get('title'), l] for j, l in zip(J, L)][:4]
 async def one(c, sem, s, o):
     async with sem:
         res = dict(c); t = time.time(); sc = None
         try:
             kw = dict(c['args']); sc = C[c['cls']](c['company'], **kw)
-            if c['cls'] == 'WorkdayScraper' and not c['key'].endswith('|real'):
+            if c['key'].endswith('|usf'):
+                await asyncio.wait_for(wdus(s, sc, res), 300); await sc.close_session()
+            elif c['cls'] == 'WorkdayScraper' and not c['key'].endswith('|real'):
                 await asyncio.wait_for(wd(s, sc, res), 300); await sc.close_session()
             else:
                 sc.filter_internships = False
