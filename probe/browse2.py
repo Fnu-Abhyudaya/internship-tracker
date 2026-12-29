@@ -77,16 +77,25 @@ async def one(c, sem, ctx_f, o):
         o.append(res)
         if len(o) % 40 == 0: print(len(o), '/', len(rows), int(time.time() - T0), flush=True)
 async def main():
-    o = []; sem = asyncio.Semaphore(CONC)
+    global rows
+    o = []; todo = rows; tries = Counter()
     async with async_playwright() as p:
-        b = await p.chromium.launch(args=['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])
-        async def f():
-            c = await b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', viewport={'width': 1600, 'height': 1200}, ignore_https_errors=False)
-            await c.route(re.compile(r'\.(png|jpe?g|gif|webp|mp4|woff2?|ttf|svg)(\?|$)', re.I), lambda r: r.abort())
-            return c
-        for i in range(0, len(rows), 60):
-            await asyncio.gather(*(one(c, sem, f, o) for c in rows[i:i + 60]))
-            json.dump(o, open(out, 'w'))
-        await b.close()
+        while todo:
+            batch, todo = todo[:24], todo[24:]
+            b = await p.chromium.launch(args=['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'])
+            async def f():
+                c = await b.new_context(user_agent='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36', viewport={'width': 1600, 'height': 1200}, ignore_https_errors=False)
+                await c.route(re.compile(r'\.(png|jpe?g|gif|webp|mp4|woff2?|ttf|svg)(\?|$)', re.I), lambda r: r.abort())
+                return c
+            sem = asyncio.Semaphore(CONC); new = []
+            await asyncio.gather(*(one(c, sem, f, new) for c in batch))
+            try: await asyncio.wait_for(b.close(), 20)
+            except Exception: pass
+            byc = {c['core']: c for c in batch}
+            for r in new:
+                crash = r.get('err') == 'TargetClosedError' or any('TargetClosed' in (q.get('err') or '') for q in r['pages'])
+                if crash and tries[r['core']] < 3: tries[r['core']] += 1; todo.append(byc[r['core']])
+                else: o.append(r)
+            json.dump(o, open(out, 'w')); print(len(o), len(todo), int(time.time() - T0), flush=True)
     print('done', len(o), int(time.time() - T0))
 asyncio.run(main())
