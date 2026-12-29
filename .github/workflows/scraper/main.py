@@ -22,6 +22,7 @@ from .scrapers.company_configs import get_all_scrapers
 from .scrapers.playwright_scraper import shutdown_browser
 from .email_sender import send_email, send_no_results_email
 from .utils.keywords import matches_role_keywords, is_us_location
+from .utils.role_filter import classify, MAIN, BORDERLINE
 from .utils.seen_tracker import (
     load_history, filter_new_postings,
     add_to_history, save_history
@@ -184,6 +185,27 @@ def final_filter(postings):
     return filtered
 
 
+def split_by_role(postings):
+    """Split into mechanical engineering postings and borderline ones.
+
+    Returns (main, borderline). borderline is a list of
+    (posting, reason) pairs. Everything else is left out, including
+    roles above senior level."""
+    main_list, borderline = [], []
+    for p in postings:
+        sheet, reason = classify(p.title, p.company)
+        if sheet == MAIN:
+            main_list.append(p)
+        elif sheet == BORDERLINE:
+            borderline.append((p, reason))
+    left_out = len(postings) - len(main_list) - len(borderline)
+    logger.info(
+        f"Role filter: {len(main_list)} mechanical, "
+        f"{len(borderline)} borderline, {left_out} left out"
+    )
+    return main_list, borderline
+
+
 def deduplicate_within_run(postings):
     """Remove duplicates within this single run (by URL)."""
     seen_urls = set()
@@ -241,46 +263,33 @@ def sort_newest_first(postings):
     return sorted(postings, key=key)
 
 
-def create_excel(postings, scan_issues=None):
-    """Build and save the styled Excel report."""
-    scan_issues = scan_issues or []
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    today = datetime.now().strftime('%Y-%m-%d')
-    filepath = OUTPUT_DIR / f'internship_postings_{today}.xlsx'
-
-    postings = sort_newest_first(postings)
-
-    wb = openpyxl.Workbook()
-    ws = wb.active
-    ws.title = 'Internship Postings'
-
-    header_font = Font(bold=True, size=12, color='FFFFFF')
+def add_postings_sheet(ws, postings, border, reasons=None):
+    """Fill a sheet with job rows. reasons (one per posting) adds a
+    "Why it is here" column."""
     header_fill = PatternFill(
         start_color='2563EB', end_color='2563EB',
         fill_type='solid'
     )
-    header_align = Alignment(
-        horizontal='center', vertical='center'
-    )
-    thin = Border(
-        left=Side(style='thin'), right=Side(style='thin'),
-        top=Side(style='thin'), bottom=Side(style='thin'),
-    )
-
     headers = ['S.No', 'Role', 'Company', 'Link',
                'Date Posted', 'Location']
     widths = [8, 55, 25, 60, 18, 30]
+    if reasons is not None:
+        headers.append('Why it is here')
+        widths.append(70)
 
     for col, (h, w) in enumerate(zip(headers, widths), 1):
         cell = ws.cell(row=1, column=col, value=h)
-        cell.font = header_font
+        cell.font = Font(bold=True, size=12, color='FFFFFF')
         cell.fill = header_fill
-        cell.alignment = header_align
-        cell.border = thin
+        cell.alignment = Alignment(
+            horizontal='center', vertical='center'
+        )
+        cell.border = border
         ws.column_dimensions[get_column_letter(col)].width = w
 
     ws.freeze_panes = 'A2'
-    ws.auto_filter.ref = f'A1:F{max(len(postings) + 1, 2)}'
+    last_col = get_column_letter(len(headers))
+    ws.auto_filter.ref = f'A1:{last_col}{max(len(postings) + 1, 2)}'
 
     alt_fill = PatternFill(
         start_color='EFF6FF', end_color='EFF6FF',
@@ -300,15 +309,50 @@ def create_excel(postings, scan_issues=None):
             posting.date_posted or 'N/A',
             posting.location or 'N/A',
         ]
+        if reasons is not None:
+            row_data.append(reasons[row_num - 2])
         for col, value in enumerate(row_data, 1):
             cell = ws.cell(row=row_num, column=col, value=value)
             cell.alignment = data_align
-            cell.border = thin
+            cell.border = border
             if row_num % 2 == 0:
                 cell.fill = alt_fill
             if col == 4 and value and value != 'N/A':
                 cell.font = link_font
                 cell.hyperlink = value
+
+
+def create_excel(postings, scan_issues=None, borderline=None):
+    """Build and save the styled Excel report.
+    borderline is a list of (posting, reason) pairs."""
+    scan_issues = scan_issues or []
+    borderline = borderline or []
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    today = datetime.now().strftime('%Y-%m-%d')
+    filepath = OUTPUT_DIR / f'internship_postings_{today}.xlsx'
+
+    postings = sort_newest_first(postings)
+    # Group by reason; companies stay A-Z inside each group
+    reason_of = {id(p): reason for p, reason in borderline}
+    borderline_postings = sorted(
+        sort_newest_first([p for p, _ in borderline]),
+        key=lambda p: (reason_of[id(p)].startswith('General'),
+                       reason_of[id(p)])
+    )
+
+    thin = Border(
+        left=Side(style='thin'), right=Side(style='thin'),
+        top=Side(style='thin'), bottom=Side(style='thin'),
+    )
+
+    wb = openpyxl.Workbook()
+    ws = wb.active
+    ws.title = 'Internship Postings'
+    add_postings_sheet(ws, postings, thin)
+    add_postings_sheet(
+        wb.create_sheet('Borderline'), borderline_postings, thin,
+        reasons=[reason_of[id(p)] for p in borderline_postings]
+    )
 
     add_scan_issues_sheet(wb, scan_issues, thin)
 
@@ -317,7 +361,10 @@ def create_excel(postings, scan_issues=None):
     ws2['A1'] = 'Internship Tracker Summary'
     ws2['A1'].font = Font(bold=True, size=14)
     ws2['A3'] = f'Date: {today}'
-    ws2['A4'] = f'New Postings Today: {len(postings)}'
+    ws2['A4'] = (
+        f'New Mechanical Engineering Postings Today: {len(postings)} '
+        f'(plus {len(borderline)} on the "Borderline" sheet)'
+    )
     companies = set(p.company for p in postings)
     ws2['A5'] = f'Companies: {len(companies)}'
     ws2['A6'] = f'Generated: {datetime.now().isoformat()}'
@@ -449,11 +496,20 @@ def main():
     filtered = final_filter(all_postings)
     unique = deduplicate_within_run(filtered)
 
-    # ===== Compare URLs against permanent history =====
-    new_jobs = filter_new_postings(unique, history)
+    # ===== Keep mechanical roles up to senior level =====
+    mechanical, borderline = split_by_role(unique)
+    reported = mechanical + [p for p, _ in borderline]
 
-    # ===== Update history with ALL of today's URLs =====
-    history = add_to_history(unique, history)
+    # ===== Compare URLs against permanent history =====
+    new_urls = {p.url for p in filter_new_postings(reported, history)}
+    new_jobs = [p for p in mechanical if p.url in new_urls]
+    new_borderline = [(p, why) for p, why in borderline
+                      if p.url in new_urls]
+
+    # ===== Update history with the URLs in the report =====
+    # Jobs the role filter left out are NOT marked as seen, so they
+    # still show up as new if the filter is loosened later.
+    history = add_to_history(reported, history)
     save_history(history)
 
     logger.info(
@@ -462,7 +518,7 @@ def main():
     )
 
     # ===== Email handling =====
-    if not new_jobs:
+    if not new_jobs and not new_borderline:
         logger.info("No NEW URLs since last run.")
         filepath = None
         try:
@@ -480,7 +536,7 @@ def main():
         return
 
     try:
-        filepath = create_excel(new_jobs, scan_issues)
+        filepath = create_excel(new_jobs, scan_issues, new_borderline)
     except Exception as e:
         logger.error(f"Failed to create Excel: {e}")
         return
@@ -493,9 +549,11 @@ def main():
             total_jobs=len(new_jobs),
             total_companies=len(companies),
             failed_sites=len(scan_issues),
+            borderline_jobs=len(new_borderline),
         )
         logger.info(
-            f"Report sent with {len(new_jobs)} NEW URLs!"
+            f"Report sent with {len(new_jobs)} NEW URLs "
+            f"and {len(new_borderline)} borderline!"
         )
     except Exception as e:
         logger.error(f"Email failed: {e}")

@@ -39,7 +39,7 @@ def _attach_excel(msg, filepath):
 
 
 def send_email(filepath, recipient, total_jobs, total_companies,
-               failed_sites=0):
+               failed_sites=0, borderline_jobs=0):
     smtp_server = os.environ.get('SMTP_SERVER', 'smtp.gmail.com')
     smtp_port = int(os.environ.get('SMTP_PORT', '587'))
     smtp_username = os.environ.get('SMTP_USERNAME', '')
@@ -54,7 +54,7 @@ def send_email(filepath, recipient, total_jobs, total_companies,
     msg['To'] = recipient
     msg['Subject'] = (
         f'Daily Internship Report - {today} '
-        f'({total_jobs} new postings)'
+        f'({total_jobs} new postings, {borderline_jobs} borderline)'
     )
 
     body = f"""
@@ -66,8 +66,11 @@ def send_email(filepath, recipient, total_jobs, total_companies,
         <hr>
         <h3>Summary</h3>
         <ul>
-            <li><strong>{total_jobs}</strong> new internship postings</li>
+            <li><strong>{total_jobs}</strong> new mechanical engineering
+                postings</li>
             <li>From <strong>{total_companies}</strong> companies</li>
+            <li><strong>{borderline_jobs}</strong> less certain ones on the
+                "Borderline" sheet, each with a reason</li>
             {_scan_issue_html(failed_sites)}
         </ul>
         <p>See the attached Excel file for all details with
@@ -109,7 +112,7 @@ def send_no_results_email(recipient, filepath=None, failed_sites=0):
     body = f"""
     <html><body style="font-family: Arial, sans-serif;">
         <h2>Daily Internship Tracker - {today}</h2>
-        <p>No new internship postings were found in the
+        <p>No new mechanical engineering postings were found in the
            last 24 hours.</p>
         <ul>{_scan_issue_html(failed_sites)}</ul>
         <p>The attached Excel file lists any websites that could
