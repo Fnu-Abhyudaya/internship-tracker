@@ -141,7 +141,7 @@ CHIP_COMPANIES = _company([
     r'blackberry', r'skylo', r'airspan',
     r'mimosa', r'ionq', r'zhone',
     r'digi$', r'vecima', r'inlighten',
-    r'mueon',
+    r'mueon', r'avnet',
 ])
 
 # Companies that do mostly pharma, food, chemicals, materials or batteries
@@ -177,7 +177,7 @@ PROCESS_COMPANIES = _company([
     r'ascendia', r'zydus', r'viatris',
     r'mylan', r'haleon', r'unilever',
     r'procter', r'mondelez', r'diageo',
-    r'constellation brands', r'sargento', r'johnsonville',
+    r'nestle', r'constellation brands', r'sargento', r'johnsonville',
     r'mckee', r'mccormick', r'ocean spray',
     r'kings haw', r'barry calle', r'darling',
     r'green plains', r'novozymes', r'evonik',
