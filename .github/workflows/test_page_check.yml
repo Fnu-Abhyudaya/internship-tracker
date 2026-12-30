@@ -1,0 +1,24 @@
+name: TEMP test page check
+on:
+  push:
+    branches: [test-page-check]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium
+      - run: mkdir -p /tmp/art && gh run download ${RUN:-52774457130} -D /tmp/art && find /tmp/art
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - run: cd .github/workflows && python -m scraper.test_page_check
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add test_out && git commit -m "test results [skip ci]" && git push
