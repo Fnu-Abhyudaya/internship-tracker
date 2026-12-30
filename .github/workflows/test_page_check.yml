@@ -9,6 +9,14 @@ jobs:
   t:
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {run: 52774457130, shard: 0/1, out: today}
+          - {run: 52545885933, shard: 0/2, out: prev0}
+          - {run: 52545885933, shard: 1/2, out: prev1}
+    env: {RUN: "${{ matrix.run }}", SHARD: "${{ matrix.shard }}", OUT: "${{ matrix.out }}"}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,4 +29,4 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add test_out && git commit -m "test results [skip ci]" && git push
+          git add test_out && git commit -m "test results [skip ci]" && for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 5; done
