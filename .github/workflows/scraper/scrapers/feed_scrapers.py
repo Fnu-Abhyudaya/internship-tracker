@@ -12,6 +12,10 @@
   * SmartRecruitersScraper - SmartRecruiters boards (Western Digital)
   * StellantisScraper - careers.stellantis.com
   * KochScraper     - koch.avature.net, for one Koch company (Molex)
+  * LenovoScraper   - jobs.lenovo.com
+  * GoogleScraper   - Google's own careers site
+  * MetaScraper     - metacareers.com
+  * SLBScraper      - careers.slb.com
   * HeadingListScraper - simple pages that list openings as plain
     headings with an "Apply" link instead of a link per job
 """
@@ -23,7 +27,7 @@ import logging
 import re
 from datetime import datetime, timezone
 from typing import List
-from urllib.parse import quote, urlparse
+from urllib.parse import quote, urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
@@ -550,3 +554,238 @@ class KochScraper(_FilteredScraper):
             if not new:
                 break
         return jobs
+
+
+class LenovoScraper(_FilteredScraper):
+    """base_url is https://jobs.lenovo.com/en_US/careers/SearchJobs/<word>/"""
+
+    PAGE = 10
+    MAX_PAGES = 25      # newest first
+
+    async def collect(self):
+        jobs, seen = [], set()
+        for page_num in range(self.MAX_PAGES):
+            page_html = await self.fetch(self.base_url, params={
+                'listFilterMode': 1, 'jobRecordsPerPage': self.PAGE,
+                'jobSort': 'postedDate', 'jobSortDirection': 'DESC',
+                'jobOffset': page_num * self.PAGE})
+            if not page_html:
+                break
+            new = 0
+            for card in BeautifulSoup(page_html, 'lxml').select(
+                    'article.article--result'):
+                link = card.select_one('h3 a[href*="/JobDetail/"]')
+                if not link or link['href'] in seen:
+                    continue
+                seen.add(link['href'])
+                new += 1
+                lines = [clean_text(x.get_text()) for x in card.select(
+                    '.article__header__text__subtitle span')]
+                posted = next((x[7:] for x in lines
+                               if x.startswith('Posted ')), '')
+                try:
+                    posted = datetime.strptime(
+                        posted.strip(), '%d-%b-%Y').strftime('%Y-%m-%d')
+                except ValueError:
+                    posted = None
+                jobs.append(JobPosting(
+                    title=clean_text(link.get_text()),
+                    company=self.company_name, url=link['href'],
+                    date_posted=posted,
+                    location=lines[0] if lines else 'N/A',
+                ))
+            if not new:
+                break
+        if self.pages_ok and not seen:
+            self.record_error('Page loaded but no job listings were found '
+                              'on it (site layout may have changed)')
+        return jobs
+
+
+class GoogleScraper(_FilteredScraper):
+    """Google's careers site, one search per word, newest first."""
+
+    SEARCHES = ('mechanical engineer', 'manufacturing engineer',
+                'hardware engineer', 'data center engineer')
+    MAX_PAGES = 5       # 20 jobs per page
+
+    async def collect(self):
+        jobs, seen = [], set()
+        for words in self.SEARCHES:
+            for page_num in range(1, self.MAX_PAGES + 1):
+                page_html = await self.fetch(self.base_url, params={
+                    'location': 'United States', 'q': words,
+                    'sort_by': 'date', 'page': page_num})
+                if not page_html:
+                    break
+                found = 0
+                for link in BeautifulSoup(page_html, 'lxml').select(
+                        'a[href*="jobs/results/"]'):
+                    match = re.search(r'jobs/results/(\d+[^?#/]*)',
+                                      link['href'])
+                    card = link.find_parent('li')
+                    head = card.find('h3') if card else None
+                    if not match or not head:
+                        continue
+                    found += 1
+                    if match.group(1) in seen:
+                        continue
+                    seen.add(match.group(1))
+                    # The search only returns jobs open in the US
+                    texts = [clean_text(t) for t in card.stripped_strings]
+                    place = next((t for t in texts if re.search(
+                        r', [A-Z]{2}, USA$', t)), 'United States')
+                    jobs.append(JobPosting(
+                        title=clean_text(head.get_text()),
+                        company=self.company_name,
+                        url=f"{self.base_url.rstrip('/')}/{match.group(1)}",
+                        location=place,
+                    ))
+                if not found:
+                    break
+        if self.pages_ok and not seen:
+            self.record_error('Page loaded but no job listings were found '
+                              'on it (site layout may have changed)')
+        return jobs
+
+
+class MetaScraper(_FilteredScraper):
+    """metacareers.com only shows its jobs in a real browser."""
+
+    SEARCHES = ('mechanical engineer', 'manufacturing engineer',
+                'hardware engineer', 'data center engineer')
+    MAX_PAGES = 8       # 10 jobs per page
+
+    async def collect(self):
+        browser = await get_browser()
+        context = await browser.new_context(
+            user_agent=self.headers['User-Agent'], locale='en-US',
+            viewport={'width': 1600, 'height': 1000})
+        jobs, seen = [], set()
+        try:
+            page = await context.new_page()
+            for words in self.SEARCHES:
+                for page_num in range(1, self.MAX_PAGES + 1):
+                    url = (f'{self.base_url}?q={quote(words)}'
+                           f'&sort_by_new=true&page={page_num}')
+                    resp = await page.goto(
+                        url, wait_until='domcontentloaded', timeout=45000)
+                    if resp is not None and resp.status >= 400:
+                        self.record_error(
+                            f'HTTP {resp.status} when loading {url}')
+                        return jobs
+                    self.record_success()
+                    try:
+                        await page.wait_for_selector(
+                            'a[href*="/job_details/"]', timeout=15000)
+                    except Exception:
+                        break
+                    if not self._read(await page.content(), jobs, seen):
+                        break
+            if not seen:
+                self.record_error('Page loaded but its job list never '
+                                  'appeared (site layout may have changed)')
+            return jobs
+        finally:
+            await context.close()
+
+    def _read(self, page_html, jobs, seen):
+        """Add the page's jobs; returns how many were new."""
+        new = 0
+        for link in BeautifulSoup(page_html, 'lxml').select(
+                'a[href*="/job_details/"]'):
+            job_id = link['href'].split('?')[0].rstrip('/').split('/')[-1]
+            head = link.find('h3')
+            if not head or job_id in seen:
+                continue
+            seen.add(job_id)
+            new += 1
+            # Text goes: title, first place, dot, next place, dot, ...
+            texts = [clean_text(t) for t in link.stripped_strings]
+            places = texts[1:2] + [
+                t for before, t in zip(texts[1:], texts[2:])
+                if before == '\u22c5' and not t.startswith('+')]
+            place = next((x for x in places if is_us_location(x)),
+                         places[0] if places else 'N/A')
+            jobs.append(JobPosting(
+                title=clean_text(head.get_text()),
+                company=self.company_name,
+                url=urljoin(self.base_url, f'/profile/job_details/{job_id}'),
+                location=place,
+            ))
+        return new
+
+
+class SLBScraper(_FilteredScraper):
+    """careers.slb.com. A browser opens the page, then its own job search
+    is asked once for every US job."""
+
+    FEED = '/rest/search/v2'
+
+    async def collect(self):
+        browser = await get_browser()
+        context = await browser.new_context(
+            user_agent=self.headers['User-Agent'])
+        try:
+            page = await context.new_page()
+            feed = {}
+
+            def on_request(req):
+                if not feed and self.FEED in req.url \
+                        and req.method == 'POST' and req.post_data:
+                    feed.update(
+                        url=req.url, query=json.loads(req.post_data),
+                        headers={k: v for k, v in req.headers.items()
+                                 if k.lower() in ('authorization',
+                                                  'content-type')})
+
+            page.on('request', on_request)
+            await page.goto(self.base_url, wait_until='domcontentloaded',
+                            timeout=45000)
+            for _ in range(30):
+                if feed:
+                    break
+                await page.wait_for_timeout(1000)
+            if not feed:
+                self.record_error('Page loaded but its job list never '
+                                  'appeared (site layout may have changed)')
+                return []
+            jobs = []
+            while True:
+                resp = await context.request.post(
+                    feed['url'], headers=feed['headers'], data=json.dumps({
+                        'cq': feed['query'].get('cq', ''),
+                        'aq': '@country=="United States"',
+                        'searchHub': feed['query'].get('searchHub'),
+                        'pipeline': feed['query'].get('pipeline'),
+                        'sortCriteria': 'relevancy', 'q': '',
+                        'fieldsToInclude': ['title', 'country', 'city',
+                                            'jobposteddate'],
+                        'firstResult': len(jobs), 'numberOfResults': 100}))
+                if resp.status != 200:
+                    self.record_error(f'HTTP {resp.status} from job feed: '
+                                      f'{(await resp.text())[:150]}')
+                    break
+                self.record_success()
+                data = await resp.json()
+                batch = data.get('results') or []
+                for j in batch:
+                    raw = j.get('raw') or {}
+                    city = raw.get('city') or ''
+                    if isinstance(city, list):
+                        city = ', '.join(city)
+                    jobs.append(JobPosting(
+                        title=clean_text(j.get('title', '')),
+                        company=self.company_name,
+                        url=quote(j.get('clickUri') or self.base_url,
+                                  safe=":/?&=%#"),
+                        date_posted=str(raw.get('jobposteddate') or '')[:10]
+                        or None,
+                        location=f'{city}, United States' if city
+                        else 'United States',
+                    ))
+                if not batch or len(jobs) >= int(data.get('totalCount') or 0):
+                    break
+            return jobs
+        finally:
+            await context.close()

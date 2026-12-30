@@ -16,7 +16,8 @@ from .feed_scrapers import (
     PhenomScraper, UKGReadyScraper, PaycorScraper, HeadingListScraper,
     EightfoldScraper, DirectEmployersScraper, SuccessFactorsApiScraper,
     KnorrBremseScraper, LeverScraper, SmartRecruitersScraper,
-    StellantisScraper, KochScraper
+    StellantisScraper, KochScraper, LenovoScraper, GoogleScraper,
+    MetaScraper, SLBScraper
 )
 from .page_list_scraper import PageListScraper
 from . import board_scrapers
@@ -540,6 +541,36 @@ def get_all_scrapers() -> List[BaseScraper]:
         'https://koch.avature.net/en_US/careers/SearchJobs/?732=6322'
         '&listFilterMode=1&jobRecordsPerPage=20'
         '&jobSort=postedDate&jobSortDirection=DESC'))
+
+    # ----- Added Dec 30, 2026: big names missing from the H-1B list -----
+    scrapers.append(GreenhouseScraper(
+        'Anthropic', 'https://job-boards.greenhouse.io/anthropic',
+        board_token='anthropic'))
+    scrapers.append(WorkdayScraper(
+        'Slate Auto', 'https://recar.wd108.myworkdayjobs.com/SLATEcareers',
+        newest_first=True, all_us=True))
+    scrapers.append(WorkdayScraper(
+        'Equinix', 'https://equinix.wd1.myworkdayjobs.com/External',
+        newest_first=True, us_facet=True))
+    scrapers.append(WorkdayScraper(
+        'NXP', 'https://nxp.myworkdayjobs.com/careers',
+        newest_first=True, us_facet=True))
+    scrapers.append(PhenomScraper(
+        'Eli Lilly', 'https://careers.lilly.com/us/en/search-results'))
+    scrapers.append(PhenomScraper(
+        'Honda', 'https://careers.honda.com/us/en/search-results'))
+    scrapers.append(EightfoldScraper(
+        'Whirlpool', 'https://jobs.whirlpool.com/careers',
+        domain='whirlpool.com'))
+    scrapers.append(LenovoScraper(
+        'Lenovo', 'https://jobs.lenovo.com/en_US/careers/SearchJobs/engineer/'))
+    scrapers.append(GoogleScraper(
+        'Google',
+        'https://www.google.com/about/careers/applications/jobs/results/'))
+    scrapers.append(MetaScraper(
+        'Meta', 'https://www.metacareers.com/jobsearch/'))
+    scrapers.append(SLBScraper(
+        'SLB', 'https://careers.slb.com/job-listing'))
 
     # ===== USCIS H-1B EMPLOYER FILE (see h1b_employers.py) =====
     employers = []
