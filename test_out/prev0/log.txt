@@ -1,0 +1,22 @@
+425 687 388 14.7 min
+2026-12-30 17:39:23,680 - INFO - Read 100 of 1112 job pages
+2026-12-30 17:40:37,115 - INFO - Read 200 of 1112 job pages
+2026-12-30 17:41:46,991 - INFO - Read 300 of 1112 job pages
+2026-12-30 17:43:00,645 - INFO - Read 400 of 1112 job pages
+2026-12-30 17:44:12,546 - INFO - Read 500 of 1112 job pages
+2026-12-30 17:45:25,854 - INFO - Read 600 of 1112 job pages
+2026-12-30 17:46:42,128 - INFO - Read 700 of 1112 job pages
+2026-12-30 17:48:01,127 - INFO - Read 800 of 1112 job pages
+2026-12-30 17:49:38,299 - WARNING - Page check failed for https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07b55f6ae017b791cefbc1cec&id=8a7887a1a064211201a0917216a36599&source=&lang=en: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d07b55f6ae017b791cefbc1cec&id=8a7887a1a064211201a0917216a36599&source=&lang=en", waiting until "domcontentloaded"
+
+2026-12-30 17:49:41,892 - INFO - Read 900 of 1112 job pages
+2026-12-30 17:51:42,137 - INFO - Read 1000 of 1112 job pages
+2026-12-30 17:53:41,065 - INFO - Page check: 1112 jobs in 15 min: 648 kept, 388 removed, 76 not checked
+2026-12-30 17:53:41,065 - INFO -   44 x Not checked: the company lists all its jobs on one page
+2026-12-30 17:53:41,065 - INFO -   12 x Not checked: the site blocks automatic visits
+2026-12-30 17:53:41,065 - INFO -   10 x Not checked: no job description found on the page
+2026-12-30 17:53:41,065 - INFO -   9 x Not checked: the page says the job is gone
+2026-12-30 17:53:41,065 - INFO -   1 x Not checked: the page could not be opened
+2026-12-30 17:53:41,384 - INFO - Saved: output/internship_postings_2026-12-30.xlsx
