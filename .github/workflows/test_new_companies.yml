@@ -1,0 +1,24 @@
+name: TEMP test new companies
+on:
+  push:
+    branches: [test-new-companies]
+permissions:
+  contents: write
+jobs:
+  t:
+    if: "!contains(github.event.head_commit.message, '[results]')"
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium
+      - working-directory: .github/workflows
+        run: |
+          mkdir -p ../../results
+          python -m scraper.test_new > ../../results/test.log 2>&1 || true
+      - run: |
+          tail -c 60000 results/test.log > /tmp/t && mv /tmp/t results/test.log
+          git config user.name t; git config user.email t@users.noreply.github.com
+          git add results; git commit -qm "[results]"; git push
