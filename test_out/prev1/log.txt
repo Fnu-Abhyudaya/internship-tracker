@@ -1,0 +1,17 @@
+424 686 381 19.2 min
+2026-12-30 17:42:33,709 - INFO - Read 100 of 1110 job pages
+2026-12-30 17:44:04,175 - INFO - Read 200 of 1110 job pages
+2026-12-30 17:45:46,092 - INFO - Read 300 of 1110 job pages
+2026-12-30 17:47:17,477 - INFO - Read 400 of 1110 job pages
+2026-12-30 17:48:57,570 - INFO - Read 500 of 1110 job pages
+2026-12-30 17:50:37,546 - INFO - Read 600 of 1110 job pages
+2026-12-30 17:52:20,513 - INFO - Read 700 of 1110 job pages
+2026-12-30 17:54:07,223 - INFO - Read 800 of 1110 job pages
+2026-12-30 17:56:23,754 - INFO - Read 900 of 1110 job pages
+2026-12-30 17:59:21,402 - INFO - Read 1000 of 1110 job pages
+2026-12-30 18:01:17,168 - INFO - Page check: 1110 jobs in 19 min: 649 kept, 381 removed, 80 not checked
+2026-12-30 18:01:17,168 - INFO -   53 x Not checked: the company lists all its jobs on one page
+2026-12-30 18:01:17,168 - INFO -   11 x Not checked: the page says the job is gone
+2026-12-30 18:01:17,169 - INFO -   10 x Not checked: the site blocks automatic visits
+2026-12-30 18:01:17,169 - INFO -   6 x Not checked: no job description found on the page
+2026-12-30 18:01:17,588 - INFO - Saved: output/internship_postings_2026-12-30.xlsx
