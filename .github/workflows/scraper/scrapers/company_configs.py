@@ -558,7 +558,8 @@ def get_all_scrapers() -> List[BaseScraper]:
     scrapers.append(PhenomScraper(
         'Eli Lilly', 'https://careers.lilly.com/us/en/search-results'))
     scrapers.append(PhenomScraper(
-        'Honda', 'https://careers.honda.com/us/en/search-results'))
+        'Honda', 'https://careers.honda.com/us/en/search-results',
+        country_name='United States'))
     scrapers.append(EightfoldScraper(
         'Whirlpool', 'https://jobs.whirlpool.com/careers',
         domain='whirlpool.com'))

@@ -76,6 +76,12 @@ class _FilteredScraper(BaseScraper):
 class PhenomScraper(_FilteredScraper):
     """base_url is the site's search page, .../<country>/<lang>/search-results"""
 
+    def __init__(self, company_name, base_url,
+                 country_name='United States of America', **kw):
+        super().__init__(company_name, base_url, **kw)
+        # How the site itself writes the country in its filter
+        self.country_name = country_name
+
     async def collect(self):
         parsed = urlparse(self.base_url)
         host = f"{parsed.scheme}://{parsed.netloc}"
@@ -91,7 +97,7 @@ class PhenomScraper(_FilteredScraper):
                 'all_fields': ['country'], 'keywords': '',
                 'sortBy': 'Most recent',
                 'from': page_num * PAGE_SIZE, 'size': PAGE_SIZE,
-                'selected_fields': {'country': ['United States of America']},
+                'selected_fields': {'country': [self.country_name]},
             }
             await asyncio.sleep(self.rate_limit)
             async with self.session.post(
@@ -727,7 +733,7 @@ class SLBScraper(_FilteredScraper):
         # Sent as seconds since 1970
         try:
             return datetime.fromtimestamp(
-                int(value), timezone.utc).strftime('%Y-%m-%d')
+                int(float(value)), timezone.utc).strftime('%Y-%m-%d')
         except (TypeError, ValueError, OSError, OverflowError):
             return None
 
