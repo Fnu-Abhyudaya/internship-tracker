@@ -1,0 +1,22 @@
+594 955 552 5.0 min
+2026-12-30 17:39:02,056 - INFO - Read 100 of 1549 job pages
+2026-12-30 17:39:24,099 - INFO - Read 200 of 1549 job pages
+2026-12-30 17:39:51,344 - INFO - Read 300 of 1549 job pages
+2026-12-30 17:40:26,853 - INFO - Read 400 of 1549 job pages
+2026-12-30 17:40:58,023 - INFO - Read 500 of 1549 job pages
+2026-12-30 17:41:15,308 - INFO - Read 600 of 1549 job pages
+2026-12-30 17:41:26,431 - INFO - Read 700 of 1549 job pages
+2026-12-30 17:41:37,280 - INFO - Read 800 of 1549 job pages
+2026-12-30 17:41:49,824 - INFO - Read 900 of 1549 job pages
+2026-12-30 17:42:03,160 - INFO - Read 1000 of 1549 job pages
+2026-12-30 17:42:18,902 - INFO - Read 1100 of 1549 job pages
+2026-12-30 17:42:34,339 - INFO - Read 1200 of 1549 job pages
+2026-12-30 17:42:49,274 - INFO - Read 1300 of 1549 job pages
+2026-12-30 17:43:00,630 - INFO - Read 1400 of 1549 job pages
+2026-12-30 17:43:32,008 - INFO - Read 1500 of 1549 job pages
+2026-12-30 17:43:40,527 - INFO - Page check: 1549 jobs in 5 min: 973 kept, 552 removed, 24 not checked
+2026-12-30 17:43:40,528 - INFO -   7 x Not checked: no job description found on the page
+2026-12-30 17:43:40,528 - INFO -   6 x Not checked: the company lists all its jobs on one page
+2026-12-30 17:43:40,528 - INFO -   6 x Not checked: the page says the job is gone
+2026-12-30 17:43:40,528 - INFO -   5 x Not checked: the site blocks automatic visits
+2026-12-30 17:43:41,006 - INFO - Saved: output/internship_postings_2026-12-30.xlsx
