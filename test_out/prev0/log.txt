@@ -1,0 +1,90 @@
+425 687 321 13.6 min
+2026-12-30 17:20:37,587 - INFO - Read 100 of 1112 job pages
+2026-12-30 17:21:40,983 - INFO - Read 200 of 1112 job pages
+2026-12-30 17:21:40,986 - INFO - Read 300 of 1112 job pages
+2026-12-30 17:21:43,384 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://careers.milliken.com/job/Spartanburg-Applications-Development-Engineer%2C-PC&I-SC-29303/1441520700/", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://careers.milliken.com/job/Spartanburg-Applications-Development-Engineer%2C-PC&I-SC-29303/1441520700/", waiting until "domcontentloaded"
+
+2026-12-30 17:21:43,385 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://mhicareers.com/job/Orlando-Engineer-I%2C-Combustion-Tuning-FL-32809/1441170633/", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://mhicareers.com/job/Orlando-Engineer-I%2C-Combustion-Tuning-FL-32809/1441170633/", waiting until "domcontentloaded"
+
+2026-12-30 17:21:43,386 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:21:43,387 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R72716", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://www.milwaukeetool.jobs/Jobdetails?reqNumber=R72716", waiting until "domcontentloaded"
+
+2026-12-30 17:21:43,389 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:21:43,390 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:21:43,392 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:21:46,712 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:21:57,193 - INFO - Read 400 of 1112 job pages
+2026-12-30 17:23:11,045 - INFO - Read 500 of 1112 job pages
+2026-12-30 17:23:14,755 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://jobs.colgate.com/job/Validation-Engineer/177719-en_US", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://jobs.colgate.com/job/Validation-Engineer/177719-en_US", waiting until "domcontentloaded"
+
+2026-12-30 17:23:14,757 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://careers.nypa.gov/job/Syracuse-Associate-Project-Engineer-%28Provisional%29-NE/1316684500/", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://careers.nypa.gov/job/Syracuse-Associate-Project-Engineer-%28Provisional%29-NE/1316684500/", waiting until "domcontentloaded"
+
+2026-12-30 17:23:14,757 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:23:14,757 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed\nCall log:\n  - navigating to "https://careers.sofidel.com/job/Inola-Automatic-Warehouse-Process-Engineer-OK-74036/1376236157/", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+Call log:
+  - navigating to "https://careers.sofidel.com/job/Inola-Automatic-Warehouse-Process-Engineer-OK-74036/1376236157/", waiting until "domcontentloaded"
+
+2026-12-30 17:23:14,758 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:23:14,758 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:23:14,758 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:23:14,758 - ERROR - Future exception was never retrieved
+future: <Future finished exception=Error('net::ERR_ABORTED; maybe frame was detached?\nCall log:\n  - navigating to "https://xyntekinc.zohorecruit.com/jobs/Careers/542262000023225020/PCS-Hardware-Engineer?source=CareerSite", waiting until "domcontentloaded"\n')>
+playwright._impl._errors.Error: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - navigating to "https://xyntekinc.zohorecruit.com/jobs/Careers/542262000023225020/PCS-Hardware-Engineer?source=CareerSite", waiting until "domcontentloaded"
+
+2026-12-30 17:24:28,142 - INFO - Read 600 of 1112 job pages
+2026-12-30 17:25:11,670 - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2026-12-30 17:25:51,902 - INFO - Read 700 of 1112 job pages
+2026-12-30 17:27:16,282 - INFO - Read 800 of 1112 job pages
+2026-12-30 17:29:15,790 - INFO - Read 900 of 1112 job pages
+2026-12-30 17:31:33,232 - INFO - Read 1000 of 1112 job pages
+2026-12-30 17:33:45,527 - INFO - Page check: 1112 jobs in 14 min: 488 kept, 321 removed, 303 not checked
+2026-12-30 17:33:45,527 - INFO -   243 x Not checked: the page was too slow
+2026-12-30 17:33:45,527 - INFO -   44 x Not checked: the company lists all its jobs on one page
+2026-12-30 17:33:45,527 - INFO -   9 x Not checked: the site blocks automatic visits
+2026-12-30 17:33:45,527 - INFO -   4 x Not checked: the page says the job is gone
+2026-12-30 17:33:45,527 - INFO -   3 x Not checked: no job description found on the page
+2026-12-30 17:33:45,907 - INFO - Saved: output/internship_postings_2026-12-30.xlsx
