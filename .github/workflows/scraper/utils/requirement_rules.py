@@ -56,12 +56,37 @@ _HEADING = (r'\b(qualifications?|requirements?|required|responsibilit\w+|'
             r'summary|overview|description|competenc\w+|abilities)\b')
 
 
+# A heading over a list of wishes is made of nothing but these words
+# ("Preferred Skills and Experience"); "PE license preferred" is not one
+_WISH_WORDS = re.compile(
+    r"^(prefer\w*|desir(ed|able)|nice|to|have|haves|nice-to-haves?|bonus|"
+    r"points?|plus|pluses|ideal\w*|good|a|is|the|and|or|of|if|you|also|"
+    r"additional|other|highly|strongly|but|not|required|would|be|great|"
+    r"these|are|even|better|set|you'll|what|"
+    r"education\w*|experiences?|skills?|skillsets?|qualifications?|"
+    r"requirements?|knowledge|abilit(y|ies)|capabilit(y|ies)|"
+    r"competenc(y|ies)|background|attributes|traits|characteristics|"
+    r"criteria|credentials?|certifications?|licens\w+|technical|"
+    r"professional|work|job|candidates?|profile|assets?)$", re.I)
+
+
+def _is_wish_heading(line):
+    words = re.findall(r"[A-Za-z][A-Za-z'-]*", line)
+    if not words or len(words) > 10 or \
+            not re.search(_PREFERRED + r'|\bplus(es)?\b', line, re.I):
+        return False
+    return all(_WISH_WORDS.match(w) for w in words) or (
+        line.endswith(':') and len(words) <= 7)
+
+
 def _is_heading(line):
     return (len(line) <= 70 and not re.search(r'\d', line)
             and not _YEARS_RE.search(line)
             and len(line.split()) <= 9
             and not re.search(r'[.;,]$', line)
             and (line.endswith(':') or line[:1].isupper())
+            and (_is_wish_heading(line) or not re.search(
+                _PREFERRED, line, re.I))
             and bool(re.search(_HEADING + '|' + _PREFERRED, line, re.I)))
 
 
@@ -73,8 +98,8 @@ def _sentences(text):
         if not line:
             continue
         if _is_heading(line):
-            wish = bool(re.search(_PREFERRED, line, re.I)) and \
-                not re.search(r'\b(required|minimum|basic)\b', line, re.I)
+            wish = _is_wish_heading(line) and not re.search(
+                r'(?<!not )\b(required|minimum|basic)\b', line, re.I)
             out.append((line, wish))
             continue
         for part in re.split(r'(?<=[.;!?])\s+(?=[A-Z0-9(\u2022*-])', line):
@@ -94,10 +119,10 @@ def _quote(sentence, start=0, end=0):
 
 # ------------------------------------------ citizenship and clearance
 
-_CITIZEN = (r'(\bUS ?-?(citizen(ship|s)?|persons?|nationals?)\b|'
+_CITIZEN = (r'((?<!non-)(?<!non )(?<!not )\bUS ?-?(citizen(ship|s)?|persons?|nationals?)\b|'
             r'\b(citizens?|nationals?) of the US\b|'
             r'\bAmerican citizen(ship|s)?\b|'
-            r'\bUS \(?(citizen|person)|'
+            r'\bUS \((citizen|person)|'
             r'\b(proof of|sole|only) (US )?citizenship\b|'
             r'\bcitizenship (is )?required\b)')
 _CLEARANCE = (r"(\b(security|secret|government|DoD|DOE|DHS|federal|"
@@ -133,9 +158,9 @@ _NEED = (
     r"contingent|eligib\w+|ability to|able to|obtain|maintain|possess\w*|"
     r"active|current|proof of|qualify|has to|have to|will be)\b"
 )
-_MAYBE = (r"\b(may|might|could|some (positions?|roles?|jobs?)|"
+_MAYBE = (r"\b(if|when|may|might|could|some (positions?|roles?|jobs?)|"
           r"certain (positions?|roles?|jobs?)|depending|if (required|needed|"
-          r"applicable)|where (required|applicable)|as (needed|required))\b")
+          r"applicable)|where (required|applicable|the (position|role|job))|as (needed|required))\b")
 
 
 def _check_status(sentences):
@@ -155,6 +180,10 @@ def _check_status(sentences):
                     or re.search(r"\b(not|n't)( \w+){0,3} (required|require|"
                                  r"need|have to)\b", s, re.I):
                 continue
+        # A question or answer on the application form
+        if '?' in s[-3:] or re.match(r'(yes|no|I am|I\'m|I have)\b', s):
+            note = note or f'Application form asks: "{_quote(s)}"'
+            continue
         what = ('US person or citizenship required' if citizen
                 else 'Security clearance required')
         if citizen and not clearance and \
@@ -172,12 +201,17 @@ def _check_status(sentences):
         if len(s) <= 45 and re.match(
                 r"(none|no|not required|n/?a|not applicable)\b", nxt):
             continue
-        if wish or re.search(_PREFERRED, s, re.I) and \
-                not re.search(r'\b(required|must)\b', s, re.I):
+        if (wish or re.search(_PREFERRED, s, re.I)) and \
+                not re.search(r'\b(is required|must)\b', s, re.I):
             note = note or f'Preferred, not required: "{quote}"'
+        elif re.match(r'(if|when|where)\b', s, re.I) and not re.search(
+                r'\bmust\b', s, re.I):
+            note = note or f'May need US status or clearance: "{quote}"'
         elif re.search(_MAYBE, s, re.I) and not re.search(
-                r"\b(must be|required to be|is required|requires)\b",
-                s, re.I):
+                r"\b(must be|required to be|is required|requires|"
+                r"ability to|must)\b", s, re.I) or re.search(
+                r"\bnon-? ?US persons?\b", s, re.I) and not re.search(
+                r"\bmust\b", s, re.I):
             note = note or f'May need US status or clearance: "{quote}"'
         elif re.search(_NEED, s, re.I) or (
                 len(s) <= 60 and (citizen or re.search(
@@ -212,12 +246,9 @@ _ABOUT_COMPANY = (
     r"\b(we|our|we've|company|founded|history|family[- ]owned|in business|"
     r"serving|leader|heritage|tradition|trusted|has been|have been|"
     r"since \d{4}|combined|collective)\b")
-_NOT_WORK = (r"\b(of age|years? old|age or older|vest\w*|anniversar\w*|"
+_NOT_WORK = (r"\b(ago|of age|years? old|age or older|vest\w*|anniversar\w*|"
              r"of service|tenure|seniority|pto|vacation|contract|warranty|"
              r"degree program|401|tuition|lease|term of|driving record)\b")
-_DEGREE = (r"\b(bachelor\w*|master\w*|b\.?s\.?c?|m\.?s\.?c?|ph\.?d\.?|"
-           r"doctora\w+|degree|diploma|ged|associate'?s?|hs|undergraduate|"
-           r"graduate|bsme|msme|b\.?eng|m\.?eng)\b")
 
 
 def _to_number(word):
@@ -238,6 +269,11 @@ def _years_in(s, about_experience):
                 continue
         if low > MAX_YEARS:
             continue
+        # Only for people without the degree the job normally asks for
+        if re.search(r"\b(in lieu of|in the absence of|if|without)\b"
+                     r"[^.;]{0,80}$", before, re.I) and \
+                re.search(r'\b(degree|diploma)\b', before[-90:], re.I):
+            continue
         near = before[-90:] + ' ' + after[:130]
         starts_line = re.match(
             r'^\W*(a |an )?(minimum|min|at least|must have|requires?|over|'
@@ -247,8 +283,14 @@ def _years_in(s, about_experience):
             r"professional|manag\w+|engineering|industry|direct|hands|"
             r"progressive|manufactur\w+|mechanical|minimum|required|\W*$)\b"
             r"|\W*$", after.strip(), re.I)
+        # "7+ years supporting ..." speaks for itself; "for 9+ years" doesn't
+        plain = (re.search(r'\+|\bplus\b|more', m.group(0))
+                 or re.search(r'(minimum|min|at least)( of)?\W*$',
+                              before, re.I)) and not re.search(
+            r'\b(for|past|last|over|than|nearly|almost|with over)\W*$',
+            before, re.I)
         if not (re.search(r"\bexp(erience|erienced|\b)", near, re.I)
-                or starts_line or about_experience):
+                or starts_line or plain or about_experience):
             continue
         if re.search(_NOT_WORK, after[:35] + ' ' + before[-15:], re.I):
             continue
@@ -262,6 +304,65 @@ def _years_in(s, about_experience):
     return found
 
 
+def _is_choice(sentences, i):
+    """One of several answers to pick from ("0-2 years", "3-5 years",
+    "10+ years"), as on application forms."""
+    def bare(j):
+        return 0 <= j < len(sentences) and re.fullmatch(
+            r'\W*(less than |more than |over )?' + _YEARS_RE.pattern
+            + r'(\W*(of )?experience)?\W*', sentences[j][0], re.I)
+    return bare(i) and (bare(i - 1) or bare(i + 1))
+
+
+# Levels of schooling, to spot "Bachelor's + 5 years, Master's + 3 years"
+_LEVELS = [
+    r"\bbachelor|\bb\.?s\.?c?\b|\bb\.?a\b|\bbsme|\bbsee|\bb\.?eng\b|"
+    r"\bundergraduate|\bfour[- ]year|\b4[- ]year",
+    r"\bmaster|\bm\.?s\.?c?\b|\bmsme|\bmsee|\bm\.?eng\b|\badvanced degree",
+    r"\bph\.?d|\bdoctora",
+    r"\bhigh school|\bhs\b|\bged\b|\bdiploma",
+    r"\bassociate'?s?\b",
+    r"\b(no|without( a)?|lieu of( a)?) degree|\bnon-?degree",
+]
+
+
+# One posting for several grades: "2+ years for level II, 5+ for senior"
+_GRADE = re.compile(
+    r"\blevels?\b|\b(engineer|designer|technician|specialist|scientist) "
+    r"(I{1,3}|IV|[1-4])\b", re.I)
+
+
+def _levels(text):
+    return {i for i, p in enumerate(_LEVELS) if re.search(p, text, re.I)}
+
+
+def _offers_choice(s, firm):
+    """True when the numbers of years in the sentence are alternatives."""
+    firm = sorted(firm, key=lambda f: f[1])
+    for a, b in zip(firm, firm[1:]):
+        between = s[a[2]:b[1]]
+        if re.search(r'\b(or|in lieu)\b.{0,30}$', between, re.I):
+            return True
+        if re.search(r'\bor\b', between, re.I) and _levels(between):
+            return True
+        if _GRADE.search(between) and _GRADE.search(s[b[2]:] + s[:a[1]]):
+            return True
+    if len(firm) > 1 and len(_levels(s)) > 1 and \
+            _levels(s[firm[0][2]:]):
+        return True
+    return False
+
+
+def _degree_alone_is_enough(s, first):
+    """ "Associate's degree or five years of drafting experience" """
+    before = s[:first[1]]
+    return bool(_levels(before) or re.search(r'\bdegree\b', before, re.I)
+                ) and bool(re.search(
+        r"\b(or|in lieu of)\b\W*((a )?(minimum|min|at least|an?)\W*(of )?|"
+        r"((a )?high school|hs|ged|associate|no degree|diploma)"
+        r"[^.;]{0,50})?\W*$", before, re.I))
+
+
 def _merge_alternatives(sentences):
     """Join lines that belong to one either/or requirement."""
     out = []
@@ -271,8 +372,10 @@ def _merge_alternatives(sentences):
             joined = (re.match(r'(and/)?or\b', s, re.I)
                       or re.search(r'\b(and/)?or[:\s-]*$', prev, re.I))
             both = (_YEARS_RE.search(s) and _YEARS_RE.search(prev)
-                    and re.search(_DEGREE, s, re.I)
-                    and re.search(_DEGREE, prev, re.I))
+                    and _levels(s) and _levels(prev)
+                    and _levels(s) != _levels(prev)
+                    or _YEARS_RE.search(s) and _YEARS_RE.search(prev)
+                    and _GRADE.search(s[:60]) and _GRADE.search(prev[:60]))
             if (joined or both) and len(prev) < 700:
                 out[-1] = (prev + (' ' if joined else ' or ') + s,
                            prev_wish and wish)
@@ -296,6 +399,8 @@ def _is_wish(s, start, end):
 def _check_years(sentences):
     note = ''
     about_experience = False
+    sentences = [x for i, x in enumerate(sentences)
+                 if not _is_choice(sentences, i)]
     for s, wish in _merge_alternatives(sentences):
         if _is_heading(s):
             about_experience = bool(re.search(
@@ -314,12 +419,9 @@ def _check_years(sentences):
             continue
         # Several numbers in one statement are alternatives when it says
         # "or"; otherwise each one is needed
-        either = re.search(r'\b(or|in lieu|equivalent|substitut\w*)\b',
-                           re.sub(r'\bor (more|greater|above|equivalent|'
-                                  r'related|similar)\b', '', s, flags=re.I),
-                           re.I) or len(re.findall(_DEGREE, s, re.I)) > 1
-        years = (min if either else max)(firm)
-        if years[0] >= MIN_YEARS:
+        years = (min if _offers_choice(s, firm) else max)(firm)
+        if years[0] >= MIN_YEARS and not _degree_alone_is_enough(
+                s, min(firm, key=lambda f: f[1])):
             return Verdict(
                 remove=f'{years[0]:g}+ years of experience required',
                 quote=_quote(s, years[1], years[2]))

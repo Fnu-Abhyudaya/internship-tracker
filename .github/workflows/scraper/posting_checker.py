@@ -111,7 +111,8 @@ def html_to_text(markup):
                         if isinstance(item.get(k), str)))
                 stack.extend(v for v in item.values()
                              if isinstance(v, (list, dict)))
-    for tag in soup(['script', 'style', 'noscript', 'svg', 'template']):
+    for tag in soup(['script', 'style', 'noscript', 'svg', 'template',
+                     'select']):
         tag.decompose()
     for tag in soup.find_all('br'):
         tag.replace_with('\n')
@@ -224,9 +225,7 @@ class PostingChecker:
             if left <= 5:
                 return PageCheck(note='Not checked: ran out of time')
             try:
-                result = await asyncio.wait_for(
-                    self._read(posting, site, host),
-                    timeout=min(JOB_TIMEOUT_SECONDS, left))
+                result = await self._read(posting, site, host)
             except asyncio.TimeoutError:
                 result = PageCheck(note='Not checked: the page was too slow')
             except Exception as e:
@@ -245,7 +244,13 @@ class PostingChecker:
         problem = ''
         if not text:
             async with self.pages:
-                text, problem = await self._read_in_browser(posting, host)
+                # The clock starts once it is this page's turn
+                left = self.deadline - time.monotonic()
+                if left <= 5:
+                    return PageCheck(note='Not checked: ran out of time')
+                text, problem = await asyncio.wait_for(
+                    self._read_in_browser(posting, host),
+                    timeout=min(JOB_TIMEOUT_SECONDS, left))
         if problem:
             return PageCheck(note=f'Not checked: {problem}', text=text)
         text = _cut_other_jobs(text)
