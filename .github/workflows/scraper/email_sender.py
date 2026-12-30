@@ -39,7 +39,8 @@ def _attach_excel(msg, filepath):
 
 
 def send_email(filepath, recipient, total_jobs, total_companies,
-               failed_sites=0, borderline_jobs=0):
+               failed_sites=0, borderline_jobs=0,
+               removed_jobs=0, unchecked_jobs=0):
     smtp_server = os.environ.get('SMTP_SERVER', 'smtp.gmail.com')
     smtp_port = int(os.environ.get('SMTP_PORT', '587'))
     smtp_username = os.environ.get('SMTP_USERNAME', '')
@@ -71,6 +72,11 @@ def send_email(filepath, recipient, total_jobs, total_companies,
             <li>From <strong>{total_companies}</strong> companies</li>
             <li><strong>{borderline_jobs}</strong> less certain ones on the
                 "Borderline" sheet, each with a reason</li>
+            <li><strong>{removed_jobs}</strong> removed because the job page
+                asks for a US person, citizenship, a clearance or 5+ years
+                of experience (see the "Removed" sheet)</li>
+            <li><strong>{unchecked_jobs}</strong> kept although their page
+                could not be read (see the "Page check" column)</li>
             {_scan_issue_html(failed_sites)}
         </ul>
         <p>See the attached Excel file for all details with

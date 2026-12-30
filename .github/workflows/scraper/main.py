@@ -15,11 +15,13 @@ import openpyxl
 from openpyxl.styles import (
     Font, PatternFill, Alignment, Border, Side
 )
+from openpyxl.cell.cell import ILLEGAL_CHARACTERS_RE
 from openpyxl.utils import get_column_letter
 
 from .scrapers.base_scraper import JobPosting
 from .scrapers.company_configs import get_all_scrapers
 from .scrapers.playwright_scraper import shutdown_browser
+from .posting_checker import check_postings
 from .email_sender import send_email, send_no_results_email
 from .utils.keywords import matches_role_keywords, is_us_location
 from .utils.role_filter import classify, MAIN, BORDERLINE
@@ -263,9 +265,11 @@ def sort_newest_first(postings):
     return sorted(postings, key=key)
 
 
-def add_postings_sheet(ws, postings, border, reasons=None):
+def add_postings_sheet(ws, postings, border, reasons=None, extra=None):
     """Fill a sheet with job rows. reasons (one per posting) adds a
-    "Why it is here" column."""
+    "Why it is here" column. extra adds more columns: a list of
+    (header, width, one value per posting)."""
+    extra = extra or []
     header_fill = PatternFill(
         start_color='2563EB', end_color='2563EB',
         fill_type='solid'
@@ -276,6 +280,9 @@ def add_postings_sheet(ws, postings, border, reasons=None):
     if reasons is not None:
         headers.append('Why it is here')
         widths.append(70)
+    for header, width, _ in extra:
+        headers.append(header)
+        widths.append(width)
 
     for col, (h, w) in enumerate(zip(headers, widths), 1):
         cell = ws.cell(row=1, column=col, value=h)
@@ -311,6 +318,7 @@ def add_postings_sheet(ws, postings, border, reasons=None):
         ]
         if reasons is not None:
             row_data.append(reasons[row_num - 2])
+        row_data += [values[row_num - 2] for _, _, values in extra]
         for col, value in enumerate(row_data, 1):
             cell = ws.cell(row=row_num, column=col, value=value)
             cell.alignment = data_align
@@ -322,9 +330,39 @@ def add_postings_sheet(ws, postings, border, reasons=None):
                 cell.hyperlink = value
 
 
-def create_excel(postings, scan_issues=None, borderline=None):
+def split_by_page(new_jobs, new_borderline, checks):
+    """Take out the jobs whose own page rules them out (US person,
+    citizenship, clearance, or 5+ years of experience required).
+
+    Returns (jobs, borderline, removed)."""
+    def out(p):
+        return bool(checks[p.url].remove)
+    jobs = [p for p in new_jobs if not out(p)]
+    borderline = [(p, why) for p, why in new_borderline if not out(p)]
+    removed = [p for p in new_jobs + [p for p, _ in new_borderline]
+               if out(p)]
+    return jobs, borderline, removed
+
+
+def _page_note(check):
+    """Text for the "Page check" column."""
+    if check is None:
+        return 'Not checked'
+    return clean_cell(check.note) or 'OK'
+
+
+def clean_cell(text):
+    """Drop control characters, which Excel files can't hold."""
+    return ILLEGAL_CHARACTERS_RE.sub('', text or '')
+
+
+def create_excel(postings, scan_issues=None, borderline=None,
+                 removed=None, checks=None):
     """Build and save the styled Excel report.
-    borderline is a list of (posting, reason) pairs."""
+    borderline is a list of (posting, reason) pairs, removed the postings
+    ruled out by their own page, checks a {url: PageCheck} dict."""
+    checks = checks or {}
+    removed = sort_newest_first(removed or [])
     scan_issues = scan_issues or []
     borderline = borderline or []
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -348,11 +386,25 @@ def create_excel(postings, scan_issues=None, borderline=None):
     wb = openpyxl.Workbook()
     ws = wb.active
     ws.title = 'Internship Postings'
-    add_postings_sheet(ws, postings, thin)
+    def page_column(rows):
+        return [('Page check', 60,
+                 [_page_note(checks.get(p.url)) for p in rows])]
+
+    add_postings_sheet(ws, postings, thin, extra=page_column(postings))
     add_postings_sheet(
         wb.create_sheet('Borderline'), borderline_postings, thin,
-        reasons=[reason_of[id(p)] for p in borderline_postings]
+        reasons=[reason_of[id(p)] for p in borderline_postings],
+        extra=page_column(borderline_postings)
     )
+    add_postings_sheet(
+        wb.create_sheet('Removed'), removed, thin, extra=[
+            ('Why it was removed', 40,
+             [checks[p.url].remove for p in removed]),
+            ('What the page says', 90,
+             # A leading "=" would be read as a formula
+             [clean_cell(checks[p.url].quote).lstrip('=+')
+              for p in removed]),
+        ])
 
     add_scan_issues_sheet(wb, scan_issues, thin)
 
@@ -375,6 +427,14 @@ def create_excel(postings, scan_issues=None, borderline=None):
     )
     if scan_issues:
         ws2['A8'].font = Font(bold=True, color='B91C1C')
+    not_checked = sum(
+        1 for p in postings + borderline_postings
+        if p.url not in checks or not checks[p.url].checked)
+    ws2['A9'] = (
+        f'Removed after reading the job page: {len(removed)} '
+        f'(see "Removed" sheet). Pages that could not be read: '
+        f'{not_checked} (see the "Page check" column)'
+    )
     ws2['A10'] = 'By Company:'
     ws2['A10'].font = Font(bold=True)
     ws2['A11'] = 'Company'
@@ -506,6 +566,11 @@ def main():
     new_borderline = [(p, why) for p, why in borderline
                       if p.url in new_urls]
 
+    # ===== Open every new job link and read the posting =====
+    checks = check_postings(new_jobs + [p for p, _ in new_borderline])
+    new_jobs, new_borderline, removed = split_by_page(
+        new_jobs, new_borderline, checks)
+
     # ===== Update history with the URLs in the report =====
     # Jobs the role filter left out are NOT marked as seen, so they
     # still show up as new if the filter is loosened later.
@@ -518,7 +583,7 @@ def main():
     )
 
     # ===== Email handling =====
-    if not new_jobs and not new_borderline:
+    if not new_jobs and not new_borderline and not removed:
         logger.info("No NEW URLs since last run.")
         filepath = None
         try:
@@ -536,7 +601,8 @@ def main():
         return
 
     try:
-        filepath = create_excel(new_jobs, scan_issues, new_borderline)
+        filepath = create_excel(new_jobs, scan_issues, new_borderline,
+                                removed, checks)
     except Exception as e:
         logger.error(f"Failed to create Excel: {e}")
         return
@@ -550,6 +616,10 @@ def main():
             total_companies=len(companies),
             failed_sites=len(scan_issues),
             borderline_jobs=len(new_borderline),
+            removed_jobs=len(removed),
+            unchecked_jobs=sum(
+                1 for p in new_jobs + [p for p, _ in new_borderline]
+                if not checks[p.url].checked),
         )
         logger.info(
             f"Report sent with {len(new_jobs)} NEW URLs "
