@@ -1,314 +1,52 @@
-BOARD xai 404 0 []
-BOARD spacexai 404 0 []
-BOARD spacex 200 3642 [('Acoustic Engineer', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/8986038002?gh_jid=8986038002'), ('Application Software Engineer ', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/8611191002?gh_jid=8611191002'), ('Automation & Controls Engineer, Data Center Facilities', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/8962536002?gh_jid=8962536002'), ('Automation & Controls Specialist, Data Center Facilities', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/8981335002?gh_jid=8981335002'), ('Barista', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/8969867002?gh_jid=8969867002'), ('Buyer, Construction (SpaceXSI)', 'Memphis, TN', 'https://boards.greenhouse.io/spacex/jobs/9000933002?gh_jid=9000933002')]
-BOARD spacexsi 404 0 []
-
-##### Anthropic filter=False jobs=0 pages_ok=1 1s errors=[]
-  dates [] dupes 0
-
-##### Slate Auto filter=False jobs=83 pages_ok=6 1s errors=[]
-  dates [('Posted 30+ D', 82), ('Posted Yeste', 1)] dupes 0
-  - Program Manager, Cost Reduction | Troy, Michigan | Posted Yesterday |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Program-Manager--Cost-Reduction_JR101199
-  - Accessories Senior Buyer | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Accessories-Senior-Buyer_JR101722-1
-  - Senior Buyer, BIW | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Senior-Buyer_JR101706
-  - Staff Designer | Remote, United States | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Designer--Principal-UX_2247
-  - Vinyl Wrap Installer (Ontario, CA) | Ontario, CA | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Ontario-CA/Vinyl-Wrap-Installer_JR101734
-  - Vinyl Wrap Installer | Plainfield, IN | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Plainfield-IN/Vinyl-Wrap-Installer_JR101725
-  - Influencer Marketing Coordinator | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Influencer-Marketing-Coordinator_JR101400
-  - Senior Social Media Insights Analyst | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Senior-Analyst_JR101416
-  - Industrial Engineer, Continuous Improvement | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Industrial-Engineer--Continuous-Improvement_JR101712
-  - Skilled Trades Maintenance Technician | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Skilled-Trades-Maintenance-Technician_JR100689
-  - Senior Manufacturing Quality Engineer, Coating & Bonding | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Senior-Manufacturing-Quality-Engineer--Coating---Bonding_JR101399-1
-  - Slate Auto Team Member | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Team-Member-or-Quality-Technician_JR100687
-
-##### Equinix filter=False jobs=2 pages_ok=3 2s errors=[]
-  dates [('Posted Today', 2)] dupes 0
-  - Senior Account Executive, DHS | Ashburn, United States | Posted Today |  https://equinix.wd1.myworkdayjobs.com/External/job/Ashburn/Senior-Account-Executive--DHS_JR-165501
-  - Senior Software Engineer -  Network | Dallas Infomart Office DAI (+ others), United States | Posted Today |  https://equinix.wd1.myworkdayjobs.com/External/job/Dallas-Infomart-Office-DAI/Senior-Staff-Software-Engineer---Network-Automation-Architect_JR-164794
-
-##### NXP filter=False jobs=1 pages_ok=3 2s errors=[]
-  dates [('Posted Yeste', 1)] dupes 0
-  - Films CVD Equipment Engineer | Austin (Ed Bluestein, Office), United States | Posted Yesterday |  https://nxp.myworkdayjobs.com/careers/job/Austin-Ed-Bluestein-Office/Films-CVD-Equipment-Engineer_R-10068820
-
-##### Eli Lilly filter=False jobs=505 pages_ok=6 7s errors=[]
-  dates [('2026-12-09', 25), ('2026-12-17', 23), ('2026-11-10', 23), ('2026-11-03', 23), ('2026-12-08', 22)] dupes 0
-  - Associate, Global Health Initiatives - Product Donations and Free Goods Distributions | Indianapolis, Indiana, United States of America | 2026-12-30 |  https://careers.lilly.com/us/en/job/R-117411
-  - Environmental Monitoring Technician - Day Shift | Durham, North Carolina, United States of America | 2026-12-29 |  https://careers.lilly.com/us/en/job/R-117596
-  - Principal Process Engineer - Purification | Lebanon, Indiana, United States of America | 2026-12-28 |  https://careers.lilly.com/us/en/job/R-109171
-  - Director, Clinical Science (remote) | Indianapolis, Indiana, United States of America | 2026-12-28 |  https://careers.lilly.com/us/en/job/R-115330
-  - Associate Director, Unified Experience Measurement: Web Data Foundation & Web Analytics Platforms | Indianapolis, Indiana, United States of America | 2026-12-28 |  https://careers.lilly.com/us/en/job/R-117208
-  - Technician - Maintenance (Night Shift) | Concord, North Carolina, United States of America | 2026-12-28 |  https://careers.lilly.com/us/en/job/R-116645
-  - Senior Director, Performance Marketing, LillyDirect | San Francisco, California, United States of America | 2026-12-26 |  https://careers.lilly.com/us/en/job/R-117389
-  - Sr. Principal - Industrial Hygienist | Henrico, Virginia, United States of America | 2026-12-24 |  https://careers.lilly.com/us/en/job/R-99819
-  - Advisor - Medicinal Chemistry | South San Francisco, California, United States of America | 2026-12-24 |  https://careers.lilly.com/us/en/job/R-117408
-  - Associate Director/Director, External Collaborations-1 | Indianapolis, Indiana, United States of America | 2026-12-23 |  https://careers.lilly.com/us/en/job/R-117598
-  - Associate Director TSMS - Advanced Therapies Manufacturing | Lebanon, Indiana, United States of America | 2026-12-22 |  https://careers.lilly.com/us/en/job/R-117581
-  - Associate Director, Clinical Development Trial Lead (CDTL) | Indianapolis, Indiana, United States of America | 2026-12-22 |  https://careers.lilly.com/us/en/job/R-112986
-
-##### Honda filter=False jobs=0 pages_ok=1 1s errors=[]
-  dates [] dupes 0
-
-##### Whirlpool filter=False jobs=157 pages_ok=17 21s errors=[]
-  dates [('2026-12-24', 8), ('2026-12-23', 8), ('2026-12-17', 8), ('2026-12-14', 7), ('2026-08-19', 7)] dupes 0
-  - Senior Motors Engineer -St. Joseph Tech Center in Michigan or Mount Pleasant, Wisconsin | St Joseph, MI, US | 2026-12-30 |  https://jobs.whirlpool.com/careers/job/34402788612
-  - InSinkErator -Electrical Senior Engineer - Mount Pleasant, WI | Madison, WI, US | 2026-12-30 |  https://jobs.whirlpool.com/careers/job/34404368677
-  - Senior Manager, Procurement | St Joseph, MI, US | 2026-12-30 |  https://jobs.whirlpool.com/careers/job/34405045527
-  - Video Producer | Benton Harbor, MI, US | 2026-12-25 |  https://jobs.whirlpool.com/careers/job/34403828477
-  - Senior Buyer (Senior Analyst, Procurement) | Benton Harbor, MI, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34401906805
-  - Manager, Operations/Production | Clyde, OH, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34404543051
-  - Engineering Manager, Assembly | Findlay, OH, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34404588439
-  - Senior Analyst, Procurement | Benton Harbor, MI, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34404512676
-  - Environmental Health and Safety (Senior Analyst EH&S) - Ottawa | OH,US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34403362157
-  - Specialist, Supply & Logistics | Benton Harbor, MI, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34404336611
-  - Quality Generalist- Ottawa | OH,US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34404280835
-  - Mechanical Engineer-Clyde | Clyde, OH, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34403308233
-
-##### Lenovo filter=False jobs=62 pages_ok=25 53s errors=[]
-  dates [('2026-12-03', 10), ('2026-11-30', 6), ('2026-12-14', 5), ('2026-12-07', 5), ('2026-12-01', 5)] dupes 0
-  - AI Solution Architect - Global Future Leaders Program (2027) | United States of America, North Carolina, Morrisville | 2026-12-30 |  https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616
-  - Hardware Development Intern - Summer 2027 | United States of America, North Carolina, Morrisville | 2026-12-24 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Development-Intern-Summer-2027/84998
-  - Server Hardware Development Intern | United States of America, North Carolina, Morrisville | 2026-12-24 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern/84992
-  - Hardware Development Engineer | United States of America, North Carolina, Morrisville | 2026-12-24 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Development-Engineer/84626
-  - Advisory Engineer, AI Security | United States of America, North Carolina, Morrisville | 2026-12-23 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Advisory-Engineer-AI-Security/85202
-  - Commercial Validation Lead – Tech Incubation | United States of America, California, San Jose | 2026-12-23 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Commercial-Validation-Lead-Tech-Incubation/85171
-  - Legal Counsel, US Trade & Product Regulatory Compliance | United States of America, North Carolina, Morrisville | 2026-12-22 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Legal-Counsel-US-Trade-Product-Regulatory-Compliance/85080
-  - Legal Director, Mobile Business Group (MBG) | United States of America, Illinois, Chicago | 2026-12-21 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Legal-Director-Mobile-Business-Group-MBG/84730
-  - Product Security Architect | United States of America, North Carolina, Morrisville | 2026-12-18 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Security-Architect/84977
-  - Senior Brand Designer, AI Ecosystem | United States of America, Illinois, Chicago | 2026-12-18 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Senior-Brand-Designer-AI-Ecosystem/85142
-  - Server Hardware Development Intern - ISG Intern | United States of America, North Carolina, Morrisville | 2026-12-18 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Server-Hardware-Development-Intern-ISG-Intern/84990
-  - Solutions Engineer Associate | Lenovo SPARK Program | United States of America, North Carolina, Morrisville | 2026-12-16 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Lenovo-SPARK-Program-Associate/84790
-
-##### Google filter=False jobs=256 pages_ok=19 24s errors=[]
-  dates [('none', 256)] dupes 0
-  - AI and Automation Cross-Business Lead, Google Store Fi, Google One Photos, gUP Platforms and Devices | San Francisco, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/137478661841265350-ai-and-automation-crossbusiness-lead-google-store-fi-google-one-photos-gup-platforms-and-devices
-  - Data Center Facilities Technician I, Electrical | Henderson, NV, USA | None |  https://www.google.com/about/careers/applications/jobs/results/106428247314440902-data-center-facilities-technician-i-electrical
-  - Data Center Facilities Technician, Mechanical | Fort Wayne, IN, USA | None |  https://www.google.com/about/careers/applications/jobs/results/117309220541342406-data-center-facilities-technician-mechanical
-  - Solutions Engineer, Google for Education | Austin, TX, USA | None |  https://www.google.com/about/careers/applications/jobs/results/73763577919349446-solutions-engineer-google-for-education
-  - Research Engineer III, Representation Learning, DeepMind | Mountain View, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/92087368692966086-research-engineer-iii-representation-learning-deepmind
-  - Technical Program Manager, Data Center Capacity Delivery | Austin, TX, USA | None |  https://www.google.com/about/careers/applications/jobs/results/119266540217344710-technical-program-manager-data-center-capacity-delivery
-  - Technical Program Manager, Platforms Physical Infrastructure Hardware | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/77915900761514694-technical-program-manager-platforms-physical-infrastructure-hardware
-  - Data Center Systems Engineer, Power and Capacity Optimization | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/137997820308136646-data-center-systems-engineer-power-and-capacity-optimization
-  - Data Center Operations Manager | West Memphis, AR, USA | None |  https://www.google.com/about/careers/applications/jobs/results/111420425241535174-data-center-operations-manager
-  - Data Center Mechanical Engineer, Execution Engineering NASA | San Francisco, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/83237743198380742-data-center-mechanical-engineer-execution-engineering-nasa
-  - Data Center Facilities Manager | Reno, NV, USA | None |  https://www.google.com/about/careers/applications/jobs/results/93265289243697862-data-center-facilities-manager
-  - Data Center Mechanical Cooling Engineer | New York, NY, USA | None |  https://www.google.com/about/careers/applications/jobs/results/90285784531116742-data-center-mechanical-cooling-engineer
-
-##### Meta filter=False jobs=189 pages_ok=30 45s errors=[]
-  dates [('none', 189)] dupes 0
-  - Program Manager, Controls Management | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/2647717112305510
-  - Network Engineer, Foundation & Support (Edge/Backbone Infrastructure Design) | Denver, CO | None |  https://www.metacareers.com/profile/job_details/1854901739028477
-  - Mechanical Subject Matter Expert, Data Center Operations | Ashburn, VA | None |  https://www.metacareers.com/profile/job_details/2781256275574469
-  - Electrical Subject Matter Expert | Rayville, LA | None |  https://www.metacareers.com/profile/job_details/724650760083360
-  - Structural Design Engineer - FEA (Intern) | Sunnyvale, CA | None |  https://www.metacareers.com/profile/job_details/1763344164969127
-  - Facility Project Manager | Newton County, GA | None |  https://www.metacareers.com/profile/job_details/964675182893333
-  - Electrical Subject Matter Expert | Los Lunas, NM | None |  https://www.metacareers.com/profile/job_details/1481937976921461
-  - Electrical Subject Matter Expert, Data Center Operations | Temple, TX | None |  https://www.metacareers.com/profile/job_details/2787411734955554
-  - Mechanical Subject Matter Expert | Los Lunas, NM | None |  https://www.metacareers.com/profile/job_details/935421859289673
-  - Leased Facility Engineer | Ashburn, VA | None |  https://www.metacareers.com/profile/job_details/831663409504316
-  - Software Engineer, (ML Recommendation Systems) - Ads Infra and Ranking | Bellevue, WA | None |  https://www.metacareers.com/profile/job_details/1884947805883133
-  - Commercial Sourcing Manager, Mechanical and Modular Categories | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1521757099831386
-
-##### SLB filter=False jobs=297 pages_ok=3 3s errors=[]
-  dates [('1788159600', 5), ('1790838000', 4), ('1797494400', 3), ('1794211200', 3), ('1793170800', 3)] dupes 0
-  - Manufacturing Welder | Mobile, United States | 1798563240 |  https://careers.slb.com/jobdescription.aspx?id=EF21842-en_US%201
-  - Manufacturing Welder | Mobile, United States | 1798563180 |  https://careers.slb.com/jobdescription.aspx?id=EF21837-en_US%201
-  - Field Specialist Trainee | Williston, United States | 1798132080 |  https://careers.slb.com/jobdescription.aspx?id=EF24676-en_US%201
-  - Field Specialist Trainee | Windsor, United States | 1798131480 |  https://careers.slb.com/jobdescription.aspx?id=EF24494-en_US%201
-  - Storekeeper | Provo, United States | 1798062660 |  https://careers.slb.com/jobdescription.aspx?id=EF24777-en_US%201
-  - Sourcing Specialist | Houston, United States | 1798049160 |  https://careers.slb.com/jobdescription.aspx?id=EF24807-en_US%201
-  - GSS Data Analyst | Houston, United States | 1798047180 |  https://careers.slb.com/jobdescription.aspx?id=EF24779-en_US%201
-  - Materials Handler | Rosharon, United States | 1798042560 |  https://careers.slb.com/jobdescription.aspx?id=EF24776-en_US%201
-  - Chemical Service Technician | Baker, United States | 1798012800 |  https://careers.slb.com/jobdescription.aspx?id=WDR00135758
-  - Machine Operator | Sugar Land, United States | 1797977820 |  https://careers.slb.com/jobdescription.aspx?id=EF24716-en_US%201
-  - SHIPPER RECEIVER | Ville Platte, United States | 1797960060 |  https://careers.slb.com/jobdescription.aspx?id=EF21592-en_US%201
-  - DCN DSX Electrical Engineer | Houston, United States | 1797953220 |  https://careers.slb.com/jobdescription.aspx?id=EF23318-en_US%201
-
-##### Anthropic filter=True jobs=0 pages_ok=1 2s errors=[]
-  dates [] dupes 0
-
-##### Slate Auto filter=True jobs=17 pages_ok=6 1s errors=[]
-  dates [('Posted 30+ D', 17)] dupes 0
-  - Industrial Engineer, Continuous Improvement | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Industrial-Engineer--Continuous-Improvement_JR101712
-  - Senior Manufacturing Quality Engineer, Coating & Bonding | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Senior-Manufacturing-Quality-Engineer--Coating---Bonding_JR101399-1
-  - Process Engineer - General Assembly | Warsaw Manufacturing Site, United States | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Manufacturing-Site/Process-Engineer---General-Assembly_JR101620
-  - Manufacturing Quality Engineer, Incoming - Crew B | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Quality-Engineer--Incoming---Crew-B_JR101224
-  - Manufacturing Quality Engineer, SUV, Crew B | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Quality-Engineer--SUV--Crew-B_JR101220
-  - Production Control SAP Manager | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Production-Control-SAP-Manager_JR101237
-  - Manufacturing Product Integration Manager | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Product-Integration-Manager_JR101624
-  - Senior Equipment Engineer | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Senior-Equipment-Engineer_JR101350
-  - Manufacturing Product Integration Manager | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Manufacturing-Product-Integration-Manager_JR101618
-  - Process Engineer, Vehicle Diagnostics & EOL Calibration | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Process-Engineer--Vehicle-Diagnostics---EOL-Calibration_JR101555
-  - Process Engineer, Body | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Process-Engineer--Body_1904
-  - Lean Industrial Engineer | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Lean-Industrial-Engineer_JR101488
-  - Production Scheduler | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Production-Scheduler_JR101231
-  - Post Production Producer | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Post-Production-Producer_JR101497
-  - Principal Product Manager, AI-Powered Personalization & Discovery | Remote WA (+ others) | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote-WA/Principal-Product-Manager--AI-Powered-Personalization---Discovery_JR101489-1
-  - Advanced Quality Tooling Engineer- Plastics | Troy, Michigan | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/Advanced-Quality-Tooling-Engineer--Plastics_JR101358
-  - Slate Auto Production Control Team Member | Warsaw, Indiana | Posted 30+ Days Ago |  https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Warsaw-Indiana/Production-Control-Team-Member_JR100736
-
-##### Equinix filter=True jobs=0 pages_ok=3 2s errors=[]
-  dates [] dupes 0
-
-##### NXP filter=True jobs=1 pages_ok=3 2s errors=[]
-  dates [('Posted Yeste', 1)] dupes 0
-  - Films CVD Equipment Engineer | Austin (Ed Bluestein, Office), United States | Posted Yesterday |  https://nxp.myworkdayjobs.com/careers/job/Austin-Ed-Bluestein-Office/Films-CVD-Equipment-Engineer_R-10068820
-
-##### Eli Lilly filter=True jobs=91 pages_ok=6 7s errors=[]
-  dates [('2026-12-16', 8), ('2026-11-03', 8), ('2026-12-11', 6), ('2026-12-01', 6), ('2026-12-15', 4)] dupes 0
-  - Associate, Global Health Initiatives - Product Donations and Free Goods Distributions | Indianapolis, Indiana, United States of America | 2026-12-30 |  https://careers.lilly.com/us/en/job/R-117411
-  - Principal Process Engineer - Purification | Lebanon, Indiana, United States of America | 2026-12-28 |  https://careers.lilly.com/us/en/job/R-109171
-  - Associate Director, Clinical Development Trial Lead (CDTL) | Indianapolis, Indiana, United States of America | 2026-12-22 |  https://careers.lilly.com/us/en/job/R-112986
-  - Senior Principal Engineer, Late Stage LNP Process Development | Boston, Massachusetts, United States of America | 2026-12-22 |  https://careers.lilly.com/us/en/job/R-113912
-  - Advisor, Early-Stage RNA-LNP Drug Product Formulation Development (DDCS) | Boston, Massachusetts, United States of America | 2026-12-21 |  https://careers.lilly.com/us/en/job/R-115858
-  - Director, Clinical Biomarker Development | Indianapolis, Indiana, United States of America | 2026-12-18 |  https://careers.lilly.com/us/en/job/R-116966
-  - Associate VP for Dry Products/Spray Dried Dispersions | Indianapolis, Indiana, United States of America | 2026-12-18 |  https://careers.lilly.com/us/en/job/R-94812
-  - Principal Automation Engineer - Site Commissioning & Qualification Lead | Fogelsville, Pennsylvania, United States of America | 2026-12-17 |  https://careers.lilly.com/us/en/job/R-117469
-  - Principal Process Engineer - Site Commissioning & Qualification Lead | Fogelsville, Pennsylvania, United States of America | 2026-12-17 |  https://careers.lilly.com/us/en/job/R-117464
-  - API Production Operator - Lilly Medicine Foundry | Lebanon, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-115169
-  - Global Process Automation Advisor - Drug Product | Indianapolis, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-114798
-  - Global Regulatory Lead (Early and Late Phase) – Neuroscience | Indianapolis, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-117426
-  - Senior Director - GxP Learning and Development Global Process Owner (GPO) | Indianapolis, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-114476
-  - Advisor / Senior Advisor, Analytical Chemistry - Antibody-Drug Conjugates Linker Payload Development BR&D | Indianapolis, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-112661
-  - Advisor - Project Statistician in Product Development | Indianapolis, Indiana, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-112033
-  - Director / Senior Director – Radiochemistry and Radiopharmaceutical Development | Philadelphia, Pennsylvania, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-115998
-  - Advisor/ Senior Advisor, Reproductive Biology – Endometriosis | Boston, Massachusetts, United States of America | 2026-12-16 |  https://careers.lilly.com/us/en/job/R-117135
-  - Associate Vice President – Medical Development | Indianapolis, Indiana, United States of America | 2026-12-15 |  https://careers.lilly.com/us/en/job/R-116976
-  - Director/Senior Director - New Target Validation | Indianapolis, Indiana, United States of America | 2026-12-15 |  https://careers.lilly.com/us/en/job/R-112741
-  - Systems Engineer | Indianapolis, Indiana, United States of America | 2026-12-15 |  https://careers.lilly.com/us/en/job/R-117034
-  - Research Advisor, Drug Product - SMDD | Indianapolis, Indiana, United States of America | 2026-12-15 |  https://careers.lilly.com/us/en/job/R-117180
-  - Principal/Senior Principal Automation Engineer -- Analytical Systems Support | Lebanon, Indiana, United States of America | 2026-12-11 |  https://careers.lilly.com/us/en/job/R-114622
-  - Principal/Senior Principal Automation Engineer – PLC & SCADA Systems Support Lilly Medicine Foundry | Lebanon, Indiana, United States of America | 2026-12-11 |  https://careers.lilly.com/us/en/job/R-114625
-  - Associate Director - Technical Product Integrator | Indianapolis, Indiana, United States of America | 2026-12-11 |  https://careers.lilly.com/us/en/job/R-117069
-  - Director - ADME/DMPK Project Leader - Small Molecule Development | Indianapolis, Indiana, United States of America | 2026-12-11 |  https://careers.lilly.com/us/en/job/R-110508
-
-##### Honda filter=True jobs=0 pages_ok=1 1s errors=[]
-  dates [] dupes 0
-
-##### Whirlpool filter=True jobs=23 pages_ok=17 21s errors=[]
-  dates [('2026-12-17', 3), ('2026-12-23', 2), ('2026-12-14', 2), ('2026-10-28', 2), ('2026-12-24', 1)] dupes 0
-  - Mechanical Engineer-Clyde | Clyde, OH, US | 2026-12-24 |  https://jobs.whirlpool.com/careers/job/34403308233
-  - Process Engineer | Clyde, OH, US | 2026-12-23 |  https://jobs.whirlpool.com/careers/job/34404293295
-  - Senior Process Engineer | Cleveland, TN, US | 2026-12-23 |  https://jobs.whirlpool.com/careers/job/34405013167
-  - Senior Process Engineer | Tulsa, OK, US | 2026-12-17 |  https://jobs.whirlpool.com/careers/job/34405787042
-  - Product Development Engineer | St Joseph, MI, US | 2026-12-17 |  https://jobs.whirlpool.com/careers/job/34404090133
-  - Senior Analyst, Mechanical Engineering | Clyde, OH, US | 2026-12-17 |  https://jobs.whirlpool.com/careers/job/34405087199
-  - Electro Mechanical Engineer | St Joseph, MI, US | 2026-12-15 |  https://jobs.whirlpool.com/careers/job/34400843840
-  - Operation/Paint Production Supervisor - 3rd Shift | Greenville, OH, US | 2026-12-14 |  https://jobs.whirlpool.com/careers/job/34405573532
-  - Industrial Engineering Manager | Clyde, OH, US | 2026-12-14 |  https://jobs.whirlpool.com/careers/job/34405759658
-  - Supplier Quality Engineer | Clyde, OH, US | 2026-12-10 |  https://jobs.whirlpool.com/careers/job/34404338559
-  - Senior Analyst, Mechanical Engineering - Product Delivery | St Joseph, MI, US | 2026-12-08 |  https://jobs.whirlpool.com/careers/job/34402311486
-  - Senior Product Validation Lab Technician | Benton Harbor, MI, US | 2026-12-03 |  https://jobs.whirlpool.com/careers/job/34402564765
-  - Supplier Quality Engineer | Tulsa, OK, US | 2026-11-20 |  https://jobs.whirlpool.com/careers/job/34405297714
-  - Assembly Productions Operator - 3rd Shift - Ottawa | OH,US | 2026-11-10 |  https://jobs.whirlpool.com/careers/job/34401485263
-  - Industrial Engineering Manager | Cleveland, TN, US | 2026-11-05 |  https://jobs.whirlpool.com/careers/job/34404157712
-  - Sustainable Products & Environmental, Social and Governance Reporting Senior Analyst | Benton Harbor, MI, US | 2026-10-29 |  https://jobs.whirlpool.com/careers/job/34404762453
-  - Automation Engineer - Relocation is Available | Racine, WI, US | 2026-10-28 |  https://jobs.whirlpool.com/careers/job/34402517708
-  - Senior Industrial Engineer | Racine, WI, US | 2026-10-28 |  https://jobs.whirlpool.com/careers/job/34403122819
-  - Sr Supplier Quality Engineer | Greenville, OH, US | 2026-10-19 |  https://jobs.whirlpool.com/careers/job/34404294408
-  - Assembly Productions Operator - Perrysburg, Ohio | Perrysburg, OH, US | 2026-10-14 |  https://jobs.whirlpool.com/careers/job/34403601470
-  - Manufacturing Engineering Technician | Racine, WI, US | 2026-09-15 |  https://jobs.whirlpool.com/careers/job/34402905745
-  - Automation/Electromechanical Technician - 2nd or 3rd Shift | Racine, WI, US | 2026-09-07 |  https://jobs.whirlpool.com/careers/job/34398370438
-  - Whirlpool Engineering Rotational Leadership Development (WERLD) Program - Full Time | St Joseph, MI, US | 2026-08-19 |  https://jobs.whirlpool.com/careers/job/34403336122
-
-##### Lenovo filter=True jobs=16 pages_ok=25 53s errors=[]
-  dates [('2026-12-03', 4), ('2026-12-14', 2), ('2026-12-01', 2), ('2026-12-30', 1), ('2026-12-24', 1)] dupes 0
-  - AI Solution Architect - Global Future Leaders Program (2027) | United States of America, North Carolina, Morrisville | 2026-12-30 |  https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Solution-Architect-Global-Future-Leaders-2027/84616
-  - Hardware Development Engineer | United States of America, North Carolina, Morrisville | 2026-12-24 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Development-Engineer/84626
-  - Legal Counsel, US Trade & Product Regulatory Compliance | United States of America, North Carolina, Morrisville | 2026-12-22 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Legal-Counsel-US-Trade-Product-Regulatory-Compliance/85080
-  - Product Security Architect | United States of America, North Carolina, Morrisville | 2026-12-18 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Security-Architect/84977
-  - Solutions Engineer Associate | Lenovo SPARK Program | United States of America, North Carolina, Morrisville | 2026-12-16 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Lenovo-SPARK-Program-Associate/84790
-  - AI Wearable SW Product Manager | United States of America, Illinois, Chicago | 2026-12-14 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Sr-Specialist-AI-Wearable-SW-Product-Management/84939
-  - Production Line Leader | United States of America, North Carolina, Whitsett | 2026-12-14 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Production-Line-Lead/85007
-  - Director, Server Development Program Manager | United States of America, North Carolina, Morrisville | 2026-12-07 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Director-Server-Development-Program-Manager/84728
-  - CSP Customer Quality Engineer | United States of America, North Carolina, Whitsett | 2026-12-03 |  https://jobs.lenovo.com/en_US/careers/JobDetail/CSP-Customer-Quality-Engineer/84681
-  - CSP Manufacturing Quality Engineer | United States of America, North Carolina, Whitsett | 2026-12-03 |  https://jobs.lenovo.com/en_US/careers/JobDetail/CSP-Manufacturing-Quality-Engineer/84678
-  - Hardware Engineer | United States of America, North Carolina, Morrisville | 2026-12-03 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Hardware-Engineer/84411
-  - Manufacturing Test Engineering Manager | United States of America, North Carolina, Morrisville | 2026-12-03 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Manufacturing-Test-Engineering-Manager/84063
-  - Chief Hardware Engineer — Tech Incubation | United States of America, North Carolina, Morrisville | 2026-12-01 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Chief-Hardware-Engineer-Tech-Incubation/84565
-  - Sr. Technical Product Manager, Serviceability & Problem Determination | United States of America, North Carolina, Morrisville | 2026-12-01 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Technical-Product-Manager-Serviceability-Problem-Determination/84373
-  - Hardware Engineer | United States of America, North Carolina, Morrisville | 2026-11-30 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Staff-Engineer-AI-Hardware/84100
-  - Product Security Test Engineer (Ethical Hacker) | United States of America, North Carolina, Morrisville | 2026-11-20 |  https://jobs.lenovo.com/en_US/careers/JobDetail/Product-Security-Test-Engineer-Ethical-Hacker/84202
-
-##### Google filter=True jobs=35 pages_ok=19 24s errors=[]
-  dates [('none', 35)] dupes 0
-  - Senior Staff Product Design Engineer, Platforms | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/98209552515637958-senior-staff-product-design-engineer-platforms
-  - Manufacturing Quality Engineer, Global Hardware Quality and Reliability | Austin, TX, USA | None |  https://www.google.com/about/careers/applications/jobs/results/130454023785325254-manufacturing-quality-engineer-global-hardware-quality-and-reliability
-  - Staff Hardware Systems Design Engineer, Platforms Infrastructure | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/131301180314657478-staff-hardware-systems-design-engineer-platforms-infrastructure
-  - Product Engineer Lead, Silicon Product and Test Engineering | Mountain View, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/139817104030212806-product-engineer-lead-silicon-product-and-test-engineering
-  - Thermal Test Engineer, Platforms | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/138701658073768646-thermal-test-engineer-platforms
-  - Senior Product Quality Engineer, MicroLED Display, Raxium | Fremont, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/78099738246685382-senior-product-quality-engineer-microled-display-raxium
-  - Senior ATE Test Engineer, AI and Infrastructure | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/100548364071772870-senior-ate-test-engineer-ai-and-infrastructure
-  - ATE Test Engineer, Google Cloud | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/124242427333485254-ate-test-engineer-google-cloud
-  - Product Manager, GDM Robotics, DeepMind | Mountain View, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/88601134075126470-product-manager-gdm-robotics-deepmind
-  - Product Solutions Engineer, Health and Home | Boulder, CO, USA | None |  https://www.google.com/about/careers/applications/jobs/results/79491582528496326-product-solutions-engineer-health-and-home
-  - Staff Manufacturing Test Development Engineer, Platforms Infrastructure | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/140335193050227398-staff-manufacturing-test-development-engineer-platforms-infrastructure
-  - Fab Process Engineering Lead, Raxium | Fremont, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/100530673101480646-fab-process-engineering-lead-raxium
-  - Product Deployment Engineer, gTech Ads LCS | New York, NY, USA | None |  https://www.google.com/about/careers/applications/jobs/results/139398065545978566-product-deployment-engineer-gtech-ads-lcs
-  - Senior Test Engineer, CMOS Backplane, Raxium | Fremont, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/135157146118431430-senior-test-engineer-cmos-backplane-raxium
-  - TPU RTL Design Engineer | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/97316731894014662-tpu-rtl-design-engineer
-  - Staff ATE Test Engineer, AI Infrastructure | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/94324325099676358-staff-ate-test-engineer-ai-infrastructure
-  - Senior Silicon Validation Engineer, Google Cloud | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/104659115925480134-senior-silicon-validation-engineer-google-cloud
-  - Silicon Validation Engineer | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/112707541040800454-silicon-validation-engineer
-  - Senior Hardware Engineer, AI for Board Design, Platforms Infrastructure Engineering | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/133093998448255686-senior-hardware-engineer-ai-for-board-design-platforms-infrastructure-engineering
-  - Research and Development Manager, Pixel Biometrics | Mountain View, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/117472137240814278-research-and-development-manager-pixel-biometrics
-  - Senior Product Manager, Legal Engineering, Global Affairs | Mountain View, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/140744572153012934-senior-product-manager-legal-engineering-global-affairs
-  - Staff Silicon Validation Engineer | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/102101136483197638-staff-silicon-validation-engineer
-  - Product Quality Engineer, Global Hardware Quality and Reliability | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/114371823688131270-product-quality-engineer-global-hardware-quality-and-reliability
-  - Staff Site Reliability Engineer, Compute Runtimes Site Reliability Engineering | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/80431549006127814-staff-site-reliability-engineer-compute-runtimes-site-reliability-engineering
-  - Staff Network Test Engineer, Google Global Infrastructure | Sunnyvale, CA, USA | None |  https://www.google.com/about/careers/applications/jobs/results/89506544319636166-staff-network-test-engineer-google-global-infrastructure
-
-##### Meta filter=True jobs=49 pages_ok=30 43s errors=[]
-  dates [('none', 49)] dupes 0
-  - Mechanical Subject Matter Expert | Los Lunas, NM | None |  https://www.metacareers.com/profile/job_details/935421859289673
-  - Commercial Sourcing Manager, Mechanical and Modular Categories | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1521757099831386
-  - Hardware Engineer, Infrastructure | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1670868001495706
-  - Production Systems Engineer, Fleet AI Systems | Bellevue, WA | None |  https://www.metacareers.com/profile/job_details/4385739228344797
-  - Hardware Engineer, PCB Layout | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/29735894042711656
-  - Production Network Engineer | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/3199457596917134
-  - Mechanical Design Engineer: Robotics Hardware Engineering | Redmond, WA | None |  https://www.metacareers.com/profile/job_details/1129435743389273
-  - Network Hardware Engineer, Infrastructure | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1101176992279473
-  - PLM- Engineering Product Configuration Manager | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/1030797856047613
-  - Mechanical Engineer, Infrastructure | Austin, TX | None |  https://www.metacareers.com/profile/job_details/2092291905494339
-  - Mechanical Engineer, Softgoods Engineering, Meta Robotics Studio | Redmond, WA | None |  https://www.metacareers.com/profile/job_details/972250002352214
-  - Hardware Systems Architect, AI Hardware Products | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/3759843327504708
-  - Production Systems Engineer, Sustaining | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1035937879490629
-  - Hardware Engineer, AI Accelerator Power Design | Austin, TX | None |  https://www.metacareers.com/profile/job_details/967592342369492
-  - Hardware Engineer, AI Accelerator Module Validation | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/1405758674776749
-  - Thermal/Mechanical Engineer, NPI Technical Readiness | Austin, TX | None |  https://www.metacareers.com/profile/job_details/2273509843425444
-  - Visiting Researcher, Release to Production | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/2130868564194467
-  - Product Design Prototyper, Human Interface | Los Angeles, CA | None |  https://www.metacareers.com/profile/job_details/1980766752569637
-  - Hardware Engineer | Austin, TX | None |  https://www.metacareers.com/profile/job_details/1085427191009477
-  - Mechanical Design Engineer: Robotics Hardware Engineering, Surfacing | Redmond, WA | None |  https://www.metacareers.com/profile/job_details/3638157606325591
-  - DFX Manufacturing Engineer | Sunnyvale, CA | None |  https://www.metacareers.com/profile/job_details/1820926619136280
-  - Manufacturing Quality Engineer | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/1686130606298232
-  - Manufacturing Quality Engineer | Menlo Park, CA | None |  https://www.metacareers.com/profile/job_details/2620015085187521
-  - Product Cost Engineer | Sunnyvale, CA | None |  https://www.metacareers.com/profile/job_details/1892622688602486
-  - Production Systems Engineer, Fleet AI Systems | Bellevue, WA | None |  https://www.metacareers.com/profile/job_details/1779272886591909
-
-##### SLB filter=True jobs=43 pages_ok=3 3s errors=[]
-  dates [('1797953100', 1), ('1797883620', 1), ('1797869100', 1), ('1797519480', 1), ('1797517080', 1)] dupes 0
-  - DCN Development Leader | Houston, United States | 1797953100 |  https://careers.slb.com/jobdescription.aspx?id=EF23194-en_US%201
-  - DCN Supplier Quality Engineer | Houston, United States | 1797883620 |  https://careers.slb.com/jobdescription.aspx?id=EF21317-en_US%201
-  - OneSubsea Systems Engineer | Houston, United States | 1797869100 |  https://careers.slb.com/jobdescription.aspx?id=EF21073-en_US%201
-  - DCN Manufacturing Engineer | Shreveport, United States | 1797519480 |  https://careers.slb.com/jobdescription.aspx?id=EF21390-en_US%201
-  - Materials Engineer - Development | Sugar Land, United States | 1797517080 |  https://careers.slb.com/jobdescription.aspx?id=EF24358-en_US%201
-  - Mechanical Technician Trainee | Prudhoe Bay, United States | 1797461700 |  https://careers.slb.com/jobdescription.aspx?id=EF23337-en_US%201
-  - Tree Tooling Engineer | Houston, United States | 1797445140 |  https://careers.slb.com/jobdescription.aspx?id=EF21993-en_US%201
-  - DCN Project Engineer | Houston, United States | 1797356160 |  https://careers.slb.com/jobdescription.aspx?id=EF18689-en_US%201
-  - DCN Mechanical Engineer | Houston, United States | 1797355560 |  https://careers.slb.com/jobdescription.aspx?id=EF17918-en_US%201
-  - DCN Structural Engineer | Houston, United States | 1797346500 |  https://careers.slb.com/jobdescription.aspx?id=EF22252-en_US%201
-  - Workflow Transformation Product Manager | Houston, United States | 1796913240 |  https://careers.slb.com/jobdescription.aspx?id=EF24369-en_US%201
-  - Manufacturing Engineer | Sugar Land, United States | 1796907960 |  https://careers.slb.com/jobdescription.aspx?id=EF21588-en_US%201
-  - Mechanical Technician | Youngsville, United States | 1796827500 |  https://careers.slb.com/jobdescription.aspx?id=EF17107-en_US%201
-  - Project Engineer | Freeport, United States | 1796371200 |  https://careers.slb.com/jobdescription.aspx?id=WDR00137325
-  - Mechanical Engineer - Delivery | Sugar Land, United States | 1796248620 |  https://careers.slb.com/jobdescription.aspx?id=EF23189-en_US%201
-  - DCN Asst Project Manager, Mechanical | Shreveport, United States | 1796160720 |  https://careers.slb.com/jobdescription.aspx?id=EF22064-en_US%201
-  - Quality Engineer | Ville Platte, United States | 1796160300 |  https://careers.slb.com/jobdescription.aspx?id=EF23752-en_US%201
-  - Mechanical Engineer - Delivery | Sugar Land, United States | 1796136780 |  https://careers.slb.com/jobdescription.aspx?id=EF23187-en_US%201
-  - Mechanical Engineer | Mobile, United States | 1795628340 |  https://careers.slb.com/jobdescription.aspx?id=EF10797-en_US%201
-  - WEC Drilling Product Engineer | Houston, United States | 1795473720 |  https://careers.slb.com/jobdescription.aspx?id=EF23087-en_US%201
-  - Mechanical Engineer - Delivery | Sugar Land, United States | 1795203360 |  https://careers.slb.com/jobdescription.aspx?id=EF19127-en_US%201
-  - Mechanical Technician | Lafayette, United States | 1795124220 |  https://careers.slb.com/jobdescription.aspx?id=EF21085-en_US%201
-  - DCN Manufacturing Production Supervisor | Shreveport, United States | 1794956220 |  https://careers.slb.com/jobdescription.aspx?id=EF18923-en_US%201
-  - DCN Production Lead | Shreveport, United States | 1794956160 |  https://careers.slb.com/jobdescription.aspx?id=EF18927-en_US%201
-  - PRODUCTION MANAGER | Shreveport, United States | 1794956100 |  https://careers.slb.com/jobdescription.aspx?id=EF15054-en_US%201
+spacex 3642 mention xAI 442 of those ITAR/export 442
+mech-like 22 itar 22
+ - Automation & Controls Engineer, Data Center Facilities | Memphis, TN | ingness to work on site in the data center, including mechanical plants, electrical rooms, and the data halls, for checkout and troubleshooting. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Data Center Operations Technician | Memphis, TN | exposure to noise Available to work evenings and weekends, as the schedule varies depending on site operational needs; flexibility is required ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Datacenter Reliability Engineer | Memphis, TN | l not be considered Must be able to travel to different sites (Hawthorne, CA; Redmond, WA; Cape Canaveral, FL; Starbase, TX) &nbsp; ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Electrical Engineer, Data Center Infrastructure  | Memphis, TN |  minimal supervision Good organizational skills Ability to prioritize and schedule workload Strong written and verbal communication skills ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Electrical Reliability Engineer, Data Center Infrastructure | Memphis, TN |  minimal supervision Good organizational skills Ability to prioritize and schedule workload Strong written and verbal communication skills ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Facilities Engineer, Mechanical (HVAC) | Memphis, TN | vironment requiring exposure to fumes, odors, and noise Must be available to work extended hours and weekends A valid driver’s license&nbsp; ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Hardware Reliability Engineer | Memphis, TN | ising safety or reliability Knowledge of hyperscale compute vendor ecosystems (e.g., NVIDIA, Dell, HP, Supermicro) and supply chain management ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+ - Lead Automation & Controls Engineer, Data Center Facilities | Memphis, TN | ingness to work on site in the data center, including mechanical plants, electrical rooms, and the data halls, for checkout and troubleshooting. ITAR REQUIREMENTS: To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv) Asylee under 8 U.S.C. §
+HONDA {} 326 [('country', {'United States': 326}), ('state', {'Alabama': 39, 'California': 52, 'Colorado': 1, 'Connecticut': 1}), ('category', {'Co-op & Internship Program': 7, 'Corporate Operations': 66, 'Design & Engineering': 52, 'Entry-Level Rotational Programs': 3})] {"ml_skills": ["2d computer-aided design", "3d computer-aided design", "valid u.s. driver's license", "mechanical engineering", "manufacturing operations", "assembly line support", "welding", "tooling design", "process improvement", "root cause analysis", "quality testing", "electrical systems testing", "hvac design", "sanitation systems design", "power systems design", "lighting systems design", "plc programming", "human machine interface", "supplier evaluation", "cost analysis", "failure analysis", "materials testing", "metallurgical testing", "weld evaluation", "destructive weld testing", "technical report writing", "cross-functional collaboration", "project management"], "shift": "1st Shift", "jobPostingSalaryRange": "$27.22-$35.22", "salary": "$27.22-$35.22", "type": "", "state": "Ohio", "siteType": "external", "multi_category": ["Co-op & Internship Program"], "reqId": "13667", "cit
+HONDA {'country': ['United States']} 326 [('country', {'United States': 326}), ('state', {'Alabama': 39, 'California': 52, 'Colorado': 1, 'Connecticut': 1}), ('category', {'Co-op & Internship Program': 7, 'Corporate Operations': 66, 'Design & Engineering': 52, 'Entry-Level Rotational Programs': 3})] {"ml_skills": ["2d computer-aided design", "3d computer-aided design", "valid u.s. driver's license", "mechanical engineering", "manufacturing operations", "assembly line support", "welding", "tooling design", "process improvement", "root cause analysis", "quality testing", "electrical systems testing", "hvac design", "sanitation systems design", "power systems design", "lighting systems design", "plc programming", "human machine interface", "supplier evaluation", "cost analysis", "failure analysis", "materials testing", "metallurgical testing", "weld evaluation", "destructive weld testing", "technical report writing", "cross-functional collaboration", "project management"], "shift": "1st Shift", "jobPostingSalaryRange": "$27.22-$35.22", "salary": "$27.22-$35.22", "type": "", "state": "Ohio", "siteType": "external", "multi_category": ["Co-op & Internship Program"], "reqId": "13667", "cit
+HONDA {'country': ['United States of America']} 0 [('country', {'United States': 326, 'United States of America': 0}), ('state', {}), ('category', {})] {}
+##### Anthropic 7 []
+  - Product Manager, Safeguards (Generalist)  | San Francisco, CA | New York City, NY | 2026-12-28T17:29:55-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5400720008
+  - Corporate Development, Deal Lead | San Francisco, CA | 2026-12-28T16:12:19-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5459016008
+  - Corporate Development Lead, Life Sciences | San Francisco, CA | 2026-12-28T16:12:18-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5358110008
+  - Frontend Chip Design Engineer | San Francisco, CA | 2026-12-28T11:14:28-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5500970008
+  - Legal Program Manager, AI Model Development | San Francisco, CA | New York City, NY | 2026-12-26T10:59:09-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5516474008
+  - Commercial Counsel, Product Partnerships | San Francisco, CA | New York City, NY | 2026-12-23T19:26:12-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5494132008
+  - Product Support Specialist | San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC | 2026-12-22T10:35:18-05:00 https://job-boards.greenhouse.io/anthropic/jobs/5515416008
+##### SLB 43 []
+  - Field Production Chemist | Anchorage, United States | None https://careers.slb.com/jobdescription.aspx?id=WDR00136465
+  - PRODUCTION MANAGER | Shreveport, United States | None https://careers.slb.com/jobdescription.aspx?id=EF15054-en_US%201
+  - Senior Engineer (Research & Development) | Broken Arrow, United States | None https://careers.slb.com/jobdescription.aspx?id=WDR00137300
+  - Project Engineer | Freeport, United States | None https://careers.slb.com/jobdescription.aspx?id=WDR00137325
+  - Manufacturing Engineer | Whittier, United States | None https://careers.slb.com/jobdescription.aspx?id=EF17734-en_US%201
+  - Mechanical Technician | Youngsville, United States | None https://careers.slb.com/jobdescription.aspx?id=EF17107-en_US%201
+  - Technology Automation Engineer | Lawrence, United States | None https://careers.slb.com/jobdescription.aspx?id=EF17255-en_US%201
+  - DCN Production Lead | Shreveport, United States | None https://careers.slb.com/jobdescription.aspx?id=EF18927-en_US%201
+  - Physicist - Development | Sugar Land, United States | None https://careers.slb.com/jobdescription.aspx?id=EF19327-en_US%201
+  - Mechanical Engineer - Delivery | Sugar Land, United States | None https://careers.slb.com/jobdescription.aspx?id=EF19127-en_US%201
+  - Tree Tooling Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21993-en_US%201
+  - DCN Structural Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF22252-en_US%201
+  - Manufacturing Engineer | Provo, United States | None https://careers.slb.com/jobdescription.aspx?id=EF19664-en_US%201
+  - NPD Process Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF20811-en_US%201
+  - OneSubsea Systems Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21073-en_US%201
+  - Mechanical Technician | Lafayette, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21085-en_US%201
+  - DCN Supplier Quality Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21317-en_US%201
+  - Mechanical Engineer - Delivery | Sugar Land, United States | None https://careers.slb.com/jobdescription.aspx?id=EF23189-en_US%201
+  - Manufacturing Engineer | Rancho Cucamonga, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21350-en_US%201
+  - ETO Mechanical Engineer | Mobile, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21495-en_US%201
+  - Manufacturing Engineer | Sugar Land, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21588-en_US%201
+  - Early Careers - Technology Development | Multi-Location, United States | None https://careers.slb.com/jobdescription.aspx?id=EF18884-en_US%201
+  - Mechanical Engineer | Mobile, United States | None https://careers.slb.com/jobdescription.aspx?id=EF10797-en_US%201
+  - Quality Engineer | Odessa, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21983-en_US%201
+  - Mechanical Engineer - Delivery | Sugar Land, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21533-en_US%201
+  - NPD Process Engineer | Houston, United States | None https://careers.slb.com/jobdescription.aspx?id=EF13333-en_US%201
+  - Manufacturing Production Supervisor | Lawrence, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21147-en_US%201
+  - DCN Manufacturing Engineer | Shreveport, United States | None https://careers.slb.com/jobdescription.aspx?id=EF21390-en_US%201
+  - DCN Asst Project Manager, Mechanical | Shreveport, United States | None https://careers.slb.com/jobdescription.aspx?id=EF22064-en_US%201
+  - DCN Manufacturing Production Supervisor | Shreveport, United States | None https://careers.slb.com/jobdescription.aspx?id=EF18923-en_US%201
