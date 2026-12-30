@@ -722,6 +722,15 @@ class SLBScraper(_FilteredScraper):
 
     FEED = '/rest/search/v2'
 
+    @staticmethod
+    def _date(value):
+        # Sent as seconds since 1970
+        try:
+            return datetime.fromtimestamp(
+                int(value), timezone.utc).strftime('%Y-%m-%d')
+        except (TypeError, ValueError, OSError, OverflowError):
+            return None
+
     async def collect(self):
         browser = await get_browser()
         context = await browser.new_context(
@@ -779,8 +788,7 @@ class SLBScraper(_FilteredScraper):
                         company=self.company_name,
                         url=quote(j.get('clickUri') or self.base_url,
                                   safe=":/?&=%#"),
-                        date_posted=str(raw.get('jobposteddate') or '')[:10]
-                        or None,
+                        date_posted=self._date(raw.get('jobposteddate')),
                         location=f'{city}, United States' if city
                         else 'United States',
                     ))
