@@ -730,10 +730,10 @@ class SLBScraper(_FilteredScraper):
 
     @staticmethod
     def _date(value):
-        # Sent as seconds since 1970
+        # Sent as milliseconds since 1970
         try:
             return datetime.fromtimestamp(
-                int(float(value)), timezone.utc).strftime('%Y-%m-%d')
+                float(value) / 1000, timezone.utc).strftime('%Y-%m-%d')
         except (TypeError, ValueError, OSError, OverflowError):
             return None
 
